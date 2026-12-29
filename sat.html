@@ -9,13 +9,25 @@
 </head>
 <body>
 <main class="sat-lab" id="sat-lab">
+  <nav class="lab-nav" aria-label="Neural micromachine laboratories">
+    <a class="lab-wordmark" href="index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Neural Micromachines</a>
+    <div class="lab-links">
+      <a href="index.html">Life Replay</a>
+      <a href="live.html">Life Lab</a>
+      <a href="sat.html" aria-current="page">SAT Lab</a>
+      <a href="sat-replay.html">SAT Replay</a>
+    </div>
+  </nav>
   <header class="hero">
-    <nav class="research-nav" aria-label="Related research demo"><a href="index.html">← Back to the Life laboratory</a><a href="sat-replay.html">Offline replay</a></nav>
     <div class="eyebrow"><span class="signal"></span> PUBLIC RESEARCH DEMONSTRATION <span class="Divider"></span> EXPLICIT, BOUNDED LOGIC</div>
     <h1>A tiny <em>verified SAT</em><br class="desktop-only"> micromachine.</h1>
     <p class="lead">Give a Boolean formula to a frozen language-model host with a numerical coprocessor. It emits a satisfiability bit and the first valid assignment, without training or changing the original model weights.</p>
     <div class="tags" aria-label="Scope">
       <span>4 Boolean variables</span><span>3 clauses</span><span>16 possible assignments</span><span>Recorded model replay</span><span>Optional local live inference</span>
+    </div>
+    <div class="hero-actions">
+      <a class="hero-cta" href="#live-status">Run live inference <span aria-hidden="true">↓</span></a>
+      <span class="hero-action-note">The pinned 269 MB model loads only when you choose.</span>
     </div>
     <div class="fact-grid" aria-label="Recorded model results">
       <div><strong>64<span>/64</span></strong><small>exact coprocessor-host outputs</small></div>
@@ -95,7 +107,7 @@
   </section>
 
   <footer class="footer">
-    <div><b>Scope, not hype.</b><p>All demonstrations concern exactly the fixed finite Boolean contract above. The underlying language model is frozen, and recorded answers are produced with a numerical coprocessor. They do not establish general SAT/SMT solving, intrinsic model reasoning, or a runtime advantage over conventional code. This page publishes a conventional finite reference, recorded observations, and a separate public fixed direct circuit for live mode implementing the same bounded contract.</p></div>
+    <div><b>Research scope</b><p>All demonstrations concern exactly the fixed finite Boolean contract above. The underlying language model is frozen, and recorded answers are produced with a numerical coprocessor. They do not establish general SAT/SMT solving, intrinsic model reasoning, or a runtime advantage over conventional code. This page publishes a conventional finite reference, recorded observations, and a separate public fixed direct circuit for live mode implementing the same bounded contract.</p></div>
     <div><b>Public checkpoint</b><p>HuggingFaceTB/SmolLM2-135M<br><span id="footer-revision" class="mono"></span></p></div>
   </footer>
 </main>

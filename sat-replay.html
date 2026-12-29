@@ -9,12 +9,25 @@
 </head>
 <body>
 <main class="sat-lab" id="sat-lab">
+  <nav class="lab-nav" aria-label="Neural micromachine laboratories">
+    <a class="lab-wordmark" href="index.html"><span class="lab-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Neural Micromachines</a>
+    <div class="lab-links">
+      <a href="index.html">Life Replay</a>
+      <a href="live.html">Life Lab</a>
+      <a href="sat.html">SAT Lab</a>
+      <a href="sat-replay.html" aria-current="page">SAT Replay</a>
+    </div>
+  </nav>
   <header class="hero">
     <div class="eyebrow"><span class="signal"></span> PUBLIC RESEARCH DEMONSTRATION <span class="Divider"></span> EXPLICIT, BOUNDED LOGIC</div>
     <h1>A tiny <em>verified SAT</em><br class="desktop-only"> micromachine.</h1>
     <p class="lead">Give a Boolean formula to a frozen language-model host with a numerical coprocessor. It emits a satisfiability bit and the first valid assignment, without training or changing the original model weights.</p>
     <div class="tags" aria-label="Scope">
       <span>4 Boolean variables</span><span>3 clauses</span><span>16 possible assignments</span><span>Recorded model replay</span>
+    </div>
+    <div class="hero-actions">
+      <a class="hero-cta" href="#replay-title">Explore recorded cases <span aria-hidden="true">↓</span></a>
+      <a class="hero-secondary" href="sat.html">Open live lab <span aria-hidden="true">→</span></a>
     </div>
     <div class="fact-grid" aria-label="Recorded model results">
       <div><strong>64<span>/64</span></strong><small>exact coprocessor-host outputs</small></div>
@@ -94,7 +107,7 @@
   </section>
 
   <footer class="footer">
-    <div><b>Scope, not hype.</b><p>All demonstrations concern exactly the fixed finite Boolean contract above. The underlying language model is frozen, and recorded answers are produced with a numerical coprocessor. They do not establish general SAT/SMT solving, intrinsic model reasoning, or a runtime advantage over conventional code. This page publishes only a conventional finite reference and observed examples.</p></div>
+    <div><b>Research scope</b><p>All demonstrations concern exactly the fixed finite Boolean contract above. The underlying language model is frozen, and recorded answers are produced with a numerical coprocessor. They do not establish general SAT/SMT solving, intrinsic model reasoning, or a runtime advantage over conventional code. This page publishes only a conventional finite reference and observed examples.</p></div>
     <div><b>Public checkpoint</b><p>HuggingFaceTB/SmolLM2-135M<br><span id="footer-revision" class="mono"></span></p></div>
   </footer>
 </main>
