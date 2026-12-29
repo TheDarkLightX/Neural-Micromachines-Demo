@@ -216,32 +216,35 @@ footer strong { color: var(--ink); }
 <header><div><div class="eyebrow">Contract-bound local neural computation</div><h1>Neural Life · Live</h1><p class="muted">Edit a board, program the transition rule, and let the frozen model emit the next generation.</p></div><div class="hero-actions"><a class="button secondary" href="index.html?theme=copper-1">Recorded FP32 qualification →</a><a class="button secondary" href="sat.html?theme=copper-1">Bounded logic →</a></div></header>
 <section class="card"><h2>1. Load the local model</h2><p>This opt-in downloads the public SmolLM2-135M checkpoint (257 MiB). The model runs entirely in your browser using WebAssembly SIMD, with BF16 source weights expanded to FP32. Allow about 1 GB of available browser memory.</p><p class="note">No board or rule leaves the browser. The initial model download is from Hugging Face. No private synthesis engine or server-side model is used. This browser runtime is separate from the recorded PyTorch qualification; it uses its own FP32 operation order.</p><div class="controls"><button id="load" class="button primary">Download + load model</button><button id="unload" class="button" disabled>Cancel / unload model</button><span id="backend" class="pill">WASM SIMD · CPU</span></div><progress id="download" hidden></progress><p id="loadStatus" role="status" class="muted">Not loaded. No model download until you press the button.</p></section>
 <section class="card"><h2>2. Program the rule</h2><p>Birth/survival rule: B specifies neighbor counts for birth; S specifies survival. The default is Conway Life (<strong>B3/S23</strong>). You can enter any binary outer-totalistic B/S rule.</p><div class="controls"><label for="rule">Rule <input type="text" id="rule" value="B3/S23" size="14"></label><button id="apply" class="button" disabled>Compile + check rule</button><button id="fixed" class="button" disabled>Use fixed Life module</button></div><p id="ruleStatus" class="muted">Rule admission runs 512 local neighborhood checks after the model is loaded.</p><p id="coefficients" class="raw"></p><p class="note">The public rule editor interpolates the specified 18 count-center values with a fixed piecewise-linear hinge form. It changes only this small auxiliary network's coefficients. The frozen base model remains unchanged. Every candidate is checked on all 512 local inputs before use.</p></section>
-<section class="card"><h2>3. Edit and run up to 25 generations</h2><p class="muted">Click any input square to toggle it. Choose any 5×5 toroidal board. Model-produced output tokens, not a reference simulation, become the next board.</p><div class="controls"><label for="pattern">Preset <select id="pattern"><option value="glider">Glider</option><option value="blinker">Blinker</option><option value="block">Block</option><option value="six">HighLife comparison</option><option value="empty">Empty</option><option value="all">Full</option><option value="custom">Custom</option></select></label><button id="random" class="button">Random board</button><button id="step" class="button primary" disabled>Run one generation</button><button id="play" class="button" disabled>Play (max 25)</button><button id="pause" class="button" disabled>Pause after this generation</button><label><input type="checkbox" id="compare" checked> Also run plain model</label></div><p role="status" id="runStatus" class="muted">Load the model to begin.</p><div class="stage"><div><div class="eyebrow">Editable board</div><div id="input" class="grid"></div><p id="inputRaw" class="raw"></p></div><div><div class="eyebrow">Actual frozen-model output</div><div id="plain" class="grid plain"></div><p id="plainRaw" class="raw">Not run</p></div><div><div class="eyebrow">Actual model + checked component</div><div id="attached" class="grid"></div><p id="attachedRaw" class="raw">Not run</p></div></div><div class="row"><span id="generation" class="pill">Generation 0 / 25</span><span id="timing" class="muted"></span></div><p class="note">For each of the 25 cells, the model performs its full forward computation and selects its own argmax token. The attached arm adds a fixed numeric residual direction for the cell requested by the admitted neural network; the result is taken only from the actual model's vocabulary argmax. The run refuses if any expected emission or residual guard fails. Plain outputs outside the binary protocol are shown as invalid. The live panel does not run a conventional Game of Life evaluator to select or repair board answers.</p></section>
+<section class="card"><h2>3. Edit and run up to 25 generations</h2><p class="muted">Click any input square to toggle it. Choose any 5×5 toroidal board. Model-produced output tokens, not a reference simulation, become the next board.</p><div class="controls"><label for="pattern">Preset <select id="pattern"><option value="glider">Glider</option><option value="blinker">Blinker</option><option value="block">Block</option><option value="six">HighLife comparison</option><option value="empty">Empty</option><option value="all">Full</option><option value="custom">Custom</option></select></label><button id="random" class="button">Random board</button><button id="step" class="button primary" disabled>Run one generation</button><button id="play" class="button" disabled>Play (max 25)</button><button id="pause" class="button" disabled>Pause after this generation</button><button id="restart" class="button" disabled>Restart from initial board</button><label><input type="checkbox" id="compare"> Also run plain model</label></div><p class="note">Play runs the remaining generations up to 25, one at a time. The optional plain-model comparison runs a second full inference and can approximately double the wait; it is off by default for smoother playback. Actual inference speed varies by browser, device, and generation. Pause finishes the current generation. Restart restores the initial board of this run.</p><p role="status" id="runStatus" class="muted">Load the model to begin.</p><div class="stage"><div><div class="eyebrow">Editable board</div><div id="input" class="grid"></div><p id="inputRaw" class="raw"></p></div><div><div class="eyebrow">Actual frozen-model output</div><div id="plain" class="grid plain"></div><p id="plainRaw" class="raw">Not run</p></div><div><div class="eyebrow">Actual model + checked component</div><div id="attached" class="grid"></div><p id="attachedRaw" class="raw">Not run</p></div></div><div class="row"><span id="generation" class="pill">Generation 0 / 25</span><span id="timing" class="muted"></span></div><p class="note">For each of the 25 cells, the model performs its full forward computation and selects its own argmax token. The attached arm adds a fixed numeric residual direction for the cell requested by the admitted neural network; the result is taken only from the actual model's vocabulary argmax. The run refuses if any expected emission or residual guard fails. Plain outputs outside the binary protocol are shown as invalid. The live panel does not run a conventional Game of Life evaluator to select or repair board answers.</p></section>
 <footer>Research demonstration by Dana Edwards. This is a narrow experimental neural computation interface, not a general model reprogrammer. Ordinary conventional Life simulation is much faster. Public model: <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M">SmolLM2-135M</a> (Apache 2.0). <a href="index.html?theme=copper-1">Original recorded demonstration</a>.</footer>
 </main><script type="module">
 const $=id=>document.getElementById(id);
 const patterns={glider:'0100000100111000000000000',blinker:'0000000000011100000000000',block:'0000001100011000000000000',six:'0000001110010100100000000',empty:'0'.repeat(25),all:'1'.repeat(25)};
-let board=patterns.glider,generation=0,worker=null,active=false,busy=false,playing=false,serial=0,waiting=null;
+let board=patterns.glider,initialBoard=board,generation=0,worker=null,active=false,busy=false,playing=false,serial=0,waiting=null;
+let playEpoch=0,sessionEpoch=0,pauseAfter=false,admittedRule=null;
+const locked=()=>busy||playing;
 function renderGrid(id,b,editable){const el=$(id);el.replaceChildren();for(let i=0;i<25;i++){
   const c=document.createElement(editable?'button':'div');c.className='cell '+(b[i]==='1'?'live':b[i]==='0'?'':'invalid');c.setAttribute('aria-label',`cell ${i+1}: ${b[i]==='1'?'live':b[i]==='0'?'dead':'not available'}`);
-  if(editable){c.type='button';c.disabled=busy;c.setAttribute('aria-pressed',b[i]==='1');c.onclick=()=>{if(busy)return;board=board.slice(0,i)+(board[i]==='1'?'0':'1')+board.slice(i+1);$('pattern').value='custom';resetChain();};}
+  if(editable){c.type='button';c.disabled=locked();c.setAttribute('aria-pressed',b[i]==='1');c.onclick=()=>{if(locked())return;board=board.slice(0,i)+(board[i]==='1'?'0':'1')+board.slice(i+1);$('pattern').value='custom';resetChain();status('runStatus',active?'Edited board selected. Ready to run.':'Load the model to begin.');};}
   el.append(c);
 }}
 function input(){renderGrid('input',board,true);$('inputRaw').textContent='#'+board+'=';$('generation').textContent='Generation '+generation+' / 25'}
 function status(id,text,cls='muted'){$(id).textContent=text;$(id).className=cls}
 function controls(){
   $('load').disabled=!!worker;$('unload').disabled=!worker;
-  $('apply').disabled=!active||busy;$('fixed').disabled=!active||busy;$('rule').disabled=busy;$('pattern').disabled=busy;$('random').disabled=busy;
-  $('step').disabled=!active||busy||generation>=25;$('play').disabled=!active||busy||generation>=25;
-  $('pause').disabled=!playing;$('compare').disabled=busy;
+  $('apply').disabled=!active||locked();$('fixed').disabled=!active||locked();$('rule').disabled=locked();$('pattern').disabled=locked();$('random').disabled=locked();
+  $('step').disabled=!active||locked()||generation>=25;$('play').disabled=!active||locked()||generation>=25;
+  $('play').textContent=generation>=25?'Play complete (25/25)':playing?'Playing ('+(25-generation)+' left)':generation>0?'Resume ('+(25-generation)+' left)':'Play (max 25)';
+  $('pause').disabled=!playing;$('compare').disabled=locked();$('restart').disabled=locked()||generation===0;
   input();
 }
-function resetChain(){generation=0;renderGrid('attached','?'.repeat(25),false);renderGrid('plain','?'.repeat(25),false);
+function resetChain(rememberSeed=true){if(rememberSeed)initialBoard=board;generation=0;pauseAfter=false;renderGrid('attached','?'.repeat(25),false);renderGrid('plain','?'.repeat(25),false);
   $('attachedRaw').textContent='Not run';$('plainRaw').textContent='Not run';$('timing').textContent='';controls();}
 const send=(kind,args={})=>new Promise((resolve,reject)=>{if(!worker||waiting){reject(Error('Model unavailable or request in progress'));return}
-  const id=++serial;waiting={id,resolve,reject};worker.postMessage({kind,id,...args})});
+  const id=++serial;waiting={id,resolve,reject};try{worker.postMessage({kind,id,...args})}catch(e){waiting=null;reject(e)}});
 function showRule(r){
-  $('rule').value=r.name;
+  admittedRule=r.name;$('rule').value=r.name;
   status('ruleStatus',r.name+' admitted: '+r.checked+'/512 neighborhoods checked.','status');
   if(r.fixed)$('coefficients').textContent='Fixed network: q = center + 2 × neighbors; ReLU(q−4) − ReLU(q−5) − ReLU(q−7) + ReLU(q−8).';
   else {
@@ -250,48 +253,71 @@ function showRule(r){
     $('coefficients').textContent='q = center + 2 × neighbors; f(q) = '+terms.join(' + ').replace(/\+ -/g,'− ');
   }
 }
-function endLoad(){if(worker)worker.terminate();worker=null;active=busy=playing=false;$('download').hidden=true;if(waiting){waiting.reject(Error('Run canceled.'));waiting=null;}controls()}
+function endLoad(){sessionEpoch++;playEpoch++;if(worker)worker.terminate();worker=null;active=busy=playing=pauseAfter=false;admittedRule=null;$('download').hidden=true;if(waiting){const p=waiting;waiting=null;p.reject(Error('Run canceled.'));}controls()}
 $('load').onclick=async()=>{
+  if(worker||locked())return;
+  const session=++sessionEpoch;
   worker=new Worker('./life-worker.mjs',{type:'module'});busy=true;controls();$('download').hidden=false;
   worker.onmessage=({data:d})=>{
-    if(!waiting||waiting.id!==d.id)return;
+    if(session!==sessionEpoch||!waiting||waiting.id!==d.id)return;
     if(d.kind==='download'){
       if(d.total){$('download').max=d.total;$('download').value=d.got}else $('download').removeAttribute('value');
       status('loadStatus','Downloaded '+(d.got/1048576).toFixed(1)+' MiB'+(d.total?' / '+(d.total/1048576).toFixed(1)+' MiB':'')+'.');
     }else if(d.kind==='progress')status('loadStatus',d.text);
-    else if(d.kind==='token')status('runStatus',`Actual ${d.arm} model output: cell ${d.n}/25.`);
+    else if(d.kind==='token')status('runStatus',`Generation ${generation+1}/25 · actual ${d.arm} model output: cell ${d.n}/25.${pauseAfter?' Pause requested.':''}`);
     else {
       let p=waiting;waiting=null;
       if(d.kind==='error')p.reject(Error(d.message));else p.resolve(d);
     }
   };
-  worker.onerror=e=>{if(waiting){waiting.reject(Error(e.message||'Worker failed'));waiting=null;}};
-  try{let d=await send('load');active=true;showRule(d.rule);status('loadStatus','Checkpoint hash matched. Model and protocol are loaded on this device.','status');$('download').hidden=true}
-  catch(e){status('loadStatus',e.message,'warn');endLoad()}
-  finally{busy=false;controls()}
+  worker.onerror=e=>{if(session!==sessionEpoch)return;const message=e.message||'Worker failed';endLoad();status('loadStatus',message+' — reload the model to retry.','warn');status('runStatus','Model worker stopped. No result substituted.','warn')};
+  try{let d=await send('load');if(session!==sessionEpoch)return;active=true;showRule(d.rule);resetChain();status('loadStatus','Checkpoint hash matched. Model and protocol are loaded on this device.','status');status('runStatus','Model ready. Choose Run one or Play.');$('download').hidden=true}
+  catch(e){if(session===sessionEpoch){endLoad();status('loadStatus',e.message,'warn')}}
+  finally{if(session===sessionEpoch){busy=false;controls()}}
 };
 $('unload').onclick=()=>{endLoad();status('loadStatus','Canceled/unloaded. Model memory released.');status('ruleStatus','Model not loaded.');status('runStatus','Model not loaded.')};
-async function rule(fixed){busy=true;controls();try{const d=await send('rule',{rule:fixed?'B3/S23':$('rule').value,fixed});showRule(d.rule);resetChain()}catch(e){status('ruleStatus',e.message,'warn')}finally{busy=false;controls()}}
+async function rule(fixed){
+  if(!active||locked())return;
+  const session=sessionEpoch;busy=true;controls();
+  try{const d=await send('rule',{rule:fixed?'B3/S23':$('rule').value,fixed});if(session!==sessionEpoch)return;showRule(d.rule);resetChain();status('runStatus','Rule admitted. Ready for a new run.')}
+  catch(e){if(session===sessionEpoch)status('ruleStatus',e.message+(admittedRule?' Active rule remains '+admittedRule+'.':''),'warn')}
+  finally{if(session===sessionEpoch){busy=false;controls()}}
+}
 $('apply').onclick=()=>rule(false);$('fixed').onclick=()=>rule(true);
-$('pattern').onchange=()=>{if(patterns[$('pattern').value]){board=patterns[$('pattern').value];resetChain()}};
-$('random').onclick=()=>{let a=crypto.getRandomValues(new Uint8Array(25));board=[...a].map(v=>v&1).join('');$('pattern').value='custom';resetChain()};
+$('pattern').onchange=()=>{if(!locked()&&patterns[$('pattern').value]){board=patterns[$('pattern').value];resetChain();status('runStatus',active?'Starting board selected. Ready to run.':'Load the model to begin.')}};
+$('random').onclick=()=>{if(locked())return;let a=crypto.getRandomValues(new Uint8Array(25));board=[...a].map(v=>v&1).join('');$('pattern').value='custom';resetChain();status('runStatus',active?'Random board selected. Ready to run.':'Load the model to begin.')};
+$('restart').onclick=()=>{if(locked()||generation===0)return;playEpoch++;board=initialBoard;$('pattern').value=Object.keys(patterns).find(k=>patterns[k]===board)||'custom';resetChain(false);status('runStatus',active?'Initial board restored. Ready to run.':'Initial board restored. Load the model to begin.');};
 async function one(){
-  if(!active||busy||generation>=25)return;
-  busy=true;controls();const seed=board;status('runStatus','Running the actual model. Each generation emits 25 tokens.');
+  if(!active||busy||generation>=25)return false;
+  const session=sessionEpoch;busy=true;controls();const seed=board,compare=$('compare').checked;
+  status('runStatus',`Running generation ${generation+1}/25. Each arm emits 25 actual model tokens.`);
   try{
-    const d=await send('infer',{board:seed,compare:$('compare').checked});
+    const d=await send('infer',{board:seed,compare});
+    if(session!==sessionEpoch)return false;
     if(!/^[01]{25}$/.test(d.attached.board))throw Error('Model did not emit a binary board. No result substituted.');
     renderGrid('attached',d.attached.board,false);$('attachedRaw').textContent=d.attached.board;
     renderGrid('plain',d.plain?.board||'?'.repeat(25),false);$('plainRaw').textContent=d.plain?d.plain.board:'Skipped';
     const elapsed=d.attached.elapsedMs+(d.plain?.elapsedMs||0);
     $('timing').textContent=`Attached ${(d.attached.elapsedMs/1000).toFixed(2)} s${d.plain?' · plain '+(d.plain.elapsedMs/1000).toFixed(2)+' s':''} · min margin ${d.attached.minMargin.toFixed(2)}`;
     board=d.attached.board;generation++;$('pattern').value='custom';
-    status('runStatus',`Generation ${generation}: 25 actual binary tokens emitted under ${d.attached.rule}.`,'status');
-  }catch(e){playing=false;status('runStatus','Refused: '+e.message,'warn')}
-  finally{busy=false;if(generation>=25)playing=false;controls()}
+    status('runStatus',`Generation ${generation}: 25 actual binary tokens emitted under ${d.attached.rule}.`+(generation>=25?' Limit reached. Restart to run again.':pauseAfter?' Paused. Resume to continue.':''),'status');
+    pauseAfter=false;return true;
+  }catch(e){if(session===sessionEpoch){playing=pauseAfter=false;status('runStatus','Refused: '+e.message,'warn')}return false}
+  finally{if(session===sessionEpoch){busy=false;if(generation>=25)playing=false;controls()}}
 }
-$('step').onclick=()=>one();
-$('play').onclick=async()=>{playing=true;controls();while(playing&&active&&generation<25){await one();if(playing)await new Promise(r=>setTimeout(r,70))}playing=false;controls()};
-$('pause').onclick=()=>{playing=false;controls()};
+$('step').onclick=()=>{if(!locked())void one()};
+$('play').onclick=async()=>{
+  if(!active||locked()||generation>=25)return;
+  const ticket=++playEpoch;
+  playing=true;pauseAfter=false;controls();
+  try{
+    while(ticket===playEpoch&&playing&&active&&generation<25){
+      if(!await one())break;
+      if(ticket!==playEpoch||!playing||!active||generation>=25)break;
+      await new Promise(r=>setTimeout(r,70));
+    }
+  }finally{if(ticket===playEpoch){playing=false;controls()}}
+};
+$('pause').onclick=()=>{if(!playing)return;playing=false;playEpoch++;pauseAfter=busy;status('runStatus',busy?'Pause requested. Finishing this generation.':'Paused at generation '+generation+'. Resume to continue.');controls()};
 resetChain();
 </script></html>
