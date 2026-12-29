@@ -1,0 +1,198 @@
+{
+  "actualBrowserCheck": {
+    "browser": "151.0.7922.34",
+    "cases": [
+      {
+        "elapsedMs": 1453.2999999970198,
+        "expandedChunkFingerprint": "dcc49e57fdbbca86af38d9d80392a500fbd31f945e1e596fa23eb1c0ac445112",
+        "generatedTokenIds": [
+          33,
+          32,
+          32,
+          33,
+          33
+        ],
+        "inactiveLogitChecks": 0,
+        "kind": "actual-frozen-host",
+        "label": "recorded SAT",
+        "maxNorm": 1000.1444091796875,
+        "minMargin": 16.66547393798828,
+        "model": "HuggingFaceTB/SmolLM2-135M",
+        "modelWeightsUnchanged": true,
+        "plainElapsedMs": 1076.7000000029802,
+        "plainText": "00000",
+        "plainTokenIds": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "recordedReplayMatched": true,
+        "reference": "10011",
+        "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "source": "actual-host",
+        "text": "10011",
+        "totalMs": 3702.8999999910593,
+        "wire": "000001100000100010101000"
+      },
+      {
+        "elapsedMs": 1279.2000000029802,
+        "expandedChunkFingerprint": "dcc49e57fdbbca86af38d9d80392a500fbd31f945e1e596fa23eb1c0ac445112",
+        "generatedTokenIds": [
+          33,
+          32,
+          32,
+          32,
+          32
+        ],
+        "inactiveLogitChecks": 0,
+        "kind": "actual-frozen-host",
+        "label": "new all-zero SAT witness",
+        "maxNorm": 998.748046875,
+        "minMargin": 16.674057006835938,
+        "model": "HuggingFaceTB/SmolLM2-135M",
+        "modelWeightsUnchanged": true,
+        "plainElapsedMs": 1441.1000000089407,
+        "plainText": "00000",
+        "plainTokenIds": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "recordedReplayMatched": false,
+        "reference": "10000",
+        "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "source": "actual-host",
+        "text": "10000",
+        "totalMs": 4775.20000000298,
+        "wire": "010000000100000001000000"
+      },
+      {
+        "elapsedMs": 1731.7999999970198,
+        "expandedChunkFingerprint": "dcc49e57fdbbca86af38d9d80392a500fbd31f945e1e596fa23eb1c0ac445112",
+        "generatedTokenIds": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "inactiveLogitChecks": 0,
+        "kind": "actual-frozen-host",
+        "label": "new empty-clause UNSAT",
+        "maxNorm": 1006.6558227539062,
+        "minMargin": 34.07759094238281,
+        "model": "HuggingFaceTB/SmolLM2-135M",
+        "modelWeightsUnchanged": true,
+        "plainElapsedMs": 1814.0999999940395,
+        "plainText": "00000",
+        "plainTokenIds": [
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "recordedReplayMatched": false,
+        "reference": "00000",
+        "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+        "source": "actual-host",
+        "text": "00000",
+        "totalMs": 4519.600000008941,
+        "wire": "000000000000000000000000"
+      }
+    ],
+    "malformedFormulaRefused": true,
+    "modelSource": "Pinned public checkpoint URL redirected to identical cached public bytes",
+    "pageErrors": [],
+    "qualification": {
+      "actualBrowserSAT": true,
+      "admission": [
+        {
+          "elapsedMs": 2234.199999988079,
+          "generatedTokenIds": [
+            33,
+            32,
+            32,
+            33,
+            33
+          ],
+          "inactiveLogitChecks": 5,
+          "kind": "actual-frozen-host",
+          "maxNorm": 1000.1444091796875,
+          "minMargin": 16.66547393798828,
+          "model": "HuggingFaceTB/SmolLM2-135M",
+          "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+          "source": "actual-host",
+          "text": "10011",
+          "wire": "000001100000100010101000"
+        },
+        {
+          "elapsedMs": 1477.5,
+          "generatedTokenIds": [
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "inactiveLogitChecks": 5,
+          "kind": "actual-frozen-host",
+          "maxNorm": 1034.0318603515625,
+          "minMargin": 33.538169860839844,
+          "model": "HuggingFaceTB/SmolLM2-135M",
+          "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+          "source": "actual-host",
+          "text": "00000",
+          "wire": "000100000010000001010000"
+        }
+      ],
+      "expandedChunkFingerprint": "dcc49e57fdbbca86af38d9d80392a500fbd31f945e1e596fa23eb1c0ac445112",
+      "inactiveLogitPositions": 10,
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "modelWeightsUnchanged": true,
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
+    },
+    "unrequestedDownload": false,
+    "verdict": "pass"
+  },
+  "publicFiniteCheck": {
+    "assignmentObligations": 4394000,
+    "attachedExact": 64,
+    "attachedSymbols": 320,
+    "clauses": 65,
+    "directCircuitCoefficients": 488,
+    "formulas": 274625,
+    "plainExact": 32,
+    "plainSymbols": 265,
+    "rawReplayCases": 64,
+    "sat": 260344,
+    "seconds": 15.240252192,
+    "unsat": 14281,
+    "verdict": "pass"
+  },
+  "replayedActualModelOutputsIdentical": true,
+  "schema": "public-fixed-sat-browser-qualification/1",
+  "scope": "Fixed bounded Boolean formula contract, independent public direct affine/ReLU circuit, observed live browser model inference; no unrestricted SAT/SMT or speed claim",
+  "sharedRuntimeModelSourceNote": "Independent Life browser qualification fetched the same exact hash-pinned public remote checkpoint; the SAT-browser test used the byte-identical cached public artifact redirected on loopback.",
+  "sharedRuntimeSHA256": {
+    "life-protocol.f32": "3ea8b84540173ee8a3a12503ce543e3d97d81d0c7c9581221acc791cddb5406c",
+    "life-runtime.mjs": "ffffa1343657f0752a917297321f30deec10046bda4044d02e2b9d8c9e6b112f",
+    "neural-life.wasm": "ed3d93eba9ba7e970c126456d03786a530c13ab21dad3c945054a6a0e69af568"
+  },
+  "staticBrowserCheck": {
+    "customAllZeroWitness": "10000",
+    "defaultReplay": "10011",
+    "invalidPolarityRefused": true,
+    "jsErrors": [],
+    "mobileHorizontalOverflow": false,
+    "overArityRefused": true,
+    "recordedCases": 64,
+    "unqualifiedLiveAdapterRefused": true,
+    "unsatFilter": 32,
+    "verdict": "pass"
+  }
+}

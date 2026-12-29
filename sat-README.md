@@ -1,0 +1,15 @@
+# Bounded SAT micromachine public demonstration
+
+- **sat.html**: an optional local live-inference panel and recorded host replay. Requires the shared public, pinned numerical runtime files `life-runtime.mjs`, `neural-life.wasm`, and `life-protocol.f32` alongside it. Serve over HTTPS or localhost HTTP so the module worker and Web Crypto can execute.
+- **sat-replay.html**: offline static formula editor, exact finite specification, sixteen-assignment proof display, and all 64 recorded actual host outputs. No model download, no fresh model-generated claim.
+- **sat-verify.js**: run with Node.js as `node sat-verify.js` to exhaustively cross-check the independent public Boolean specification and conventional direct affine/ReLU circuit for all 274,625 legal ordered formulas, and recount the 64 recorded outputs.
+
+The live page requires an explicit model load click. The public checkpoint is 269,060,552 bytes and is hash-pinned; the shared CPU WebAssembly runtime expands its BF16 parameters to FP32. The page then performs two actual model-output admissions (SAT and nonempty UNSAT), checks inactive full-vocabulary logits and a frozen expanded-parameter fingerprint, and enables a fixed SAT-only explicit call. The public direct circuit computes the requested answer using actual input embedding-reader symbols. The worker checks actual raw greedy token IDs, never substitutes a reference answer if the underlying model disagrees. The independent reference scores only. Browser-local computation does not submit formula or answer data to an external model service.
+
+The SAT Chromium qualification used a loopback redirect to byte-identical cached public checkpoint assets. Independent browser qualification of the shared Life runtime also successfully fetched the same exact hash-pinned checkpoint from its public remote CDN. External download availability depends on the user's connection, Hugging Face CDN and browser policy; the page handles failed model loads without inventing outputs. The live SAT panel links back to the shared site's Life landing page at index.html.
+
+The contract is exactly three clauses on four Boolean variables. Each clause contains zero to three literals, one polarity per variable. Empty clause is false. The 5-bit result is the SAT status followed by the lexicographically first witness, or 00000 for UNSAT. SAT with the all-zero witness is 10000.
+
+The recorded host outputs are actual prior observed results. They are distinct from the fresh browser direct-circuit implementation. This public release does not contain optimized private synthesis artifacts, private research source, private model data, or checkpoint weights. It claims no unrestricted SMT or SAT scaling, intrinsic model reasoning or performance advantage over ordinary Boolean code.
+
+The model checkpoint is public **HuggingFaceTB/SmolLM2-135M**, revision 93efa2f097d58c2a74874c7e644dbc9b0cee75a2. The exact browser qualification observations and the finite verification counts are included in `sat-qualification.json`. The SHA list binds the public panel files; shared runtime assets are supplied separately in the same deployment.

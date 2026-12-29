@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive four-variable bounded Boolean SAT demonstration with recorded frozen-model outputs and an independent exact reference.">
+<title>Verified SAT micromachine | Public demonstration</title>
+<link rel="stylesheet" href="sat-demo.css">
+</head>
+<body>
+<main class="sat-lab" id="sat-lab">
+  <header class="hero">
+    <nav class="research-nav" aria-label="Related research demo"><a href="index.html">← Back to the Life laboratory</a><a href="sat-replay.html">Offline replay</a></nav>
+    <div class="eyebrow"><span class="signal"></span> PUBLIC RESEARCH DEMONSTRATION <span class="Divider"></span> EXPLICIT, BOUNDED LOGIC</div>
+    <h1>A tiny <em>verified SAT</em><br class="desktop-only"> micromachine.</h1>
+    <p class="lead">Give a Boolean formula to a frozen language-model host with a numerical coprocessor. It emits a satisfiability bit and the first valid assignment, without training or changing the original model weights.</p>
+    <div class="tags" aria-label="Scope">
+      <span>4 Boolean variables</span><span>3 clauses</span><span>16 possible assignments</span><span>Recorded model replay</span><span>Optional local live inference</span>
+    </div>
+    <div class="fact-grid" aria-label="Recorded model results">
+      <div><strong>64<span>/64</span></strong><small>exact coprocessor-host outputs</small></div>
+      <div><strong>32<span>/64</span></strong><small>exact unmodified-host outputs</small></div>
+      <div><strong>320<span>/320</span></strong><small>correct emitted answer symbols</small></div>
+    </div>
+    <p class="balanced-note">64 recorded formulas: 32 SAT and 32 UNSAT. The unmodified model's exact outputs came from the UNSAT half.</p>
+  </header>
+
+  <section class="contract card" aria-labelledby="contract-title">
+    <div class="section-kicker">01 / The contract</div>
+    <h2 id="contract-title">The rules are fixed.</h2>
+    <p>Every question is a conjunction of exactly three disjunctive clauses over <span class="math">x₀, x₁, x₂, x₃</span>. Each clause contains zero to three literals. It may include a variable positively or negatively, but never both polarities of that variable. An empty clause is false.</p>
+    <p class="scope-note"><b>Finite coverage:</b> 65 legal clause masks, 65³ = 274,625 ordered formulas. A separate exhaustive check confirms the public direct circuit on every one of them.</p>
+    <div class="contract-grid">
+      <div><span class="rule-n">01</span><b>Input</b><p>Three legal clauses, encoded as 24 literal-presence bits. Each clause uses eight indicators in the order:</p><code>x₀, ¬x₀, x₁, ¬x₁, x₂, ¬x₂, x₃, ¬x₃</code></div>
+      <div><span class="rule-n">02</span><b>Output</b><p>Five bits: one SAT flag, followed by the lexicographically first satisfying assignment in ascending binary order. If no assignment satisfies, return <code>00000</code>.</p></div>
+      <div><span class="rule-n">03</span><b>Guarantee</b><p>A positive flag must identify a valid witness; a negative flag means all sixteen assignments fail. <code>10000</code> means SAT with the all-zero witness; it is not UNSAT.</p></div>
+    </div>
+  </section>
+
+  <section class="workspace" aria-label="Interactive SAT lab">
+    <div class="card builder">
+      <div class="section-kicker">02 / Specify</div>
+      <h2>Build a formula</h2>
+      <p>Choose whether each variable is absent, positive, or negative in each clause. The reference updates below. The model replay only appears for an exact recorded input.</p>
+      <div class="clause-editor"><table id="editor-table" aria-label="Clause and literal polarity editor">
+        <thead><tr><th scope="col">Clause</th><th scope="col">x₀</th><th scope="col">x₁</th><th scope="col">x₂</th><th scope="col">x₃</th><th scope="col">Count</th></tr></thead>
+        <tbody id="editor"></tbody>
+      </table></div>
+      <div class="legend"><span>Not present</span><span><em>+</em> positive</span><span><em>−</em> negated</span></div>
+      <div id="editor-error" class="error" role="alert" hidden></div>
+      <div class="formula-box"><label>Formula</label><div id="formula" class="formula"></div></div>
+      <label for="wire-input">Exact numerical prompt</label>
+      <div class="wire-field"><input id="wire-input" spellcheck="false" autocomplete="off" aria-describedby="wire-help" inputmode="text"><button id="load-wire" class="button subtle">Load</button></div>
+      <div id="wire-help" class="small">Paste a complete #…= prompt to load it into the editor.</div>
+      <div id="wire-error" class="error" role="alert" hidden></div>
+      <div class="controls">
+        <button class="button secondary" id="set-sat">Example: SAT</button>
+        <button class="button secondary" id="set-unsat">Example: UNSAT</button>
+        <button class="button secondary" id="clear-formula">Clear clauses</button>
+      </div>
+    </div>
+
+    <div class="card solution">
+      <div class="section-kicker">03 / Evaluate</div>
+      <h2>Exact reference</h2>
+      <p class="provenance"><span class="badge ref">COMPUTED NOW</span> This is the independent finite Boolean specification running in this browser, not a language model.</p>
+      <div id="ref-output" class="ref-output" role="status" aria-live="polite"></div>
+      <div id="ref-explain" class="ref-explain"></div>
+      <div class="truth-heading"><b>All assignments</b><span>Lexicographic order →</span></div>
+      <div id="assignment-grid" class="assignment-grid" aria-label="Truth values for all sixteen assignments"></div>
+      <div class="mini-legend"><span><i class="swatch false"></i> fails a clause</span><span><i class="swatch true"></i> satisfies every clause</span><span><i class="swatch witness"></i> first witness</span></div>
+      <details class="all-rows"><summary>Show full clause-by-clause table</summary><div class="truth-scroll"><table id="truth-table"><thead><tr><th>Assignment</th><th>C1</th><th>C2</th><th>C3</th><th>Formula</th></tr></thead><tbody id="truth-rows"></tbody></table></div></details>
+    </div>
+  </section>
+
+  <section class="card replay" aria-labelledby="replay-title">
+    <div class="section-kicker">04 / Observe actual output</div>
+    <div class="header-row"><div><h2 id="replay-title">What the frozen host emitted</h2><p>Every model output shown here is an actual recorded greedy result for a pinned SmolLM2-135M host.</p></div><span class="badge replay-badge">RECORDED REPLAY</span></div>
+    <div id="replay-message" class="replay-message" role="status"></div>
+    <div id="recorded-outcomes" class="recorded-outcomes" hidden>
+      <div class="model-result"><span class="result-label">Host alone · recorded</span><pre id="plain-output"></pre><span id="plain-verdict" class="verdict"></span></div>
+      <div class="model-result attached"><span class="result-label">Host + numerical coprocessor · recorded</span><pre id="attached-output"></pre><span id="attached-verdict" class="verdict"></span></div>
+      <div class="model-result reference"><span class="result-label">Independent reference</span><pre id="matching-reference"></pre><span class="verdict good">Declared contract</span></div>
+    </div>
+    <details id="recorded-details" hidden><summary>Recorded token IDs and checkpoint</summary><div id="checkpoint"></div><div class="token-grid"><div>Host alone <code id="plain-ids"></code></div><div>Coprocessor-host <code id="attached-ids"></code></div></div></details>
+    <div class="live-status" id="live-status">
+      <div><b>Live model inference</b><p id="live-note">This build is replay-only. Custom formulas are evaluated by the independent browser reference, not by the model.</p></div>
+      <button id="live-run" class="button" hidden>Run frozen host</button>
+    </div>
+    <div id="live-result" class="live-result" aria-live="polite" hidden></div>
+    <div class="header-row replay-browse"><b>Browse all 64 recorded inputs</b>
+      <div class="filters" aria-label="Filter recordings"><button data-filter="all" class="filter active" aria-pressed="true">All</button><button data-filter="SAT" class="filter" aria-pressed="false">SAT</button><button data-filter="UNSAT" class="filter" aria-pressed="false">UNSAT</button></div>
+    </div>
+    <div id="replay-list" class="replay-list" aria-label="Recorded model inputs"></div>
+  </section>
+
+  <footer class="footer">
+    <div><b>Scope, not hype.</b><p>All demonstrations concern exactly the fixed finite Boolean contract above. The underlying language model is frozen, and recorded answers are produced with a numerical coprocessor. They do not establish general SAT/SMT solving, intrinsic model reasoning, or a runtime advantage over conventional code. This page publishes a conventional finite reference, recorded observations, and a separate public fixed direct circuit for live mode implementing the same bounded contract.</p></div>
+    <div><b>Public checkpoint</b><p>HuggingFaceTB/SmolLM2-135M<br><span id="footer-revision" class="mono"></span></p></div>
+  </footer>
+</main>
+<script src="sat-spec.js"></script>
+<script src="sat-direct-circuit.js"></script>
+<script src="sat-replays.js"></script>
+<script src="sat-demo.js"></script>
+<script src="sat-browser-live.js"></script>
+</body>
+</html>
