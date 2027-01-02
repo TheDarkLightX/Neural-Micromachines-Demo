@@ -1,0 +1,67 @@
+{
+  "checks": [
+    "Live entry and no remote model request on page load",
+    "Wrong-sized file refused, game disabled",
+    "Same-sized wrong hash refused, no model move",
+    "Actual 317-tensor browser worker admitted exact file and four measured self-checks",
+    "Complete actual live game in role 1",
+    "Complete actual live game in role 2",
+    "Actual moves agree with independent stock observations",
+    "No recorded policy fetch or external network during live inference",
+    "No page errors",
+    "Desktop WCAG axe audit: []",
+    "Mobile live board has no horizontal overflow",
+    "Mobile WCAG axe audit: []",
+    "Unload terminates worker and disables play"
+  ],
+  "actual_browser_moves": [
+    {
+      "board": "000010000",
+      "token": 32,
+      "display": "Actual token 32 \u2192 cell 0 \u00b7 margin 33.088 \u00b7 0.79 s"
+    },
+    {
+      "board": "210010000",
+      "token": 39,
+      "display": "Actual token 39 \u2192 cell 7 \u00b7 margin 4.188 \u00b7 0.91 s"
+    },
+    {
+      "board": "211010020",
+      "token": 38,
+      "display": "Actual token 38 \u2192 cell 6 \u00b7 margin 7.788 \u00b7 0.82 s"
+    },
+    {
+      "board": "211110220",
+      "token": 40,
+      "display": "Actual token 40 \u2192 cell 8 \u00b7 margin 12.780 \u00b7 1.27 s"
+    },
+    {
+      "board": "000000000",
+      "token": 32,
+      "display": "Actual token 32 \u2192 cell 0 \u00b7 margin 33.088 \u00b7 0.69 s"
+    },
+    {
+      "board": "100020000",
+      "token": 33,
+      "display": "Actual token 33 \u2192 cell 1 \u00b7 margin 17.168 \u00b7 0.71 s"
+    },
+    {
+      "board": "112020000",
+      "token": 38,
+      "display": "Actual token 38 \u2192 cell 6 \u00b7 margin 7.788 \u00b7 0.75 s"
+    },
+    {
+      "board": "112220100",
+      "token": 37,
+      "display": "Actual token 37 \u2192 cell 5 \u00b7 margin 10.974 \u00b7 0.81 s"
+    },
+    {
+      "board": "112221120",
+      "token": 40,
+      "display": "Actual token 40 \u2192 cell 8 \u00b7 margin 12.780 \u00b7 0.74 s"
+    }
+  ],
+  "browser": "Chromium actual WebAssembly SIMD worker",
+  "remote_download": "gated pending authorized public release",
+  "scope": "Two complete actual browser games, both player roles; expected outputs looked up in test only after actual response. No recorded-policy fetch. Not an exhaustive device qualification."
+}

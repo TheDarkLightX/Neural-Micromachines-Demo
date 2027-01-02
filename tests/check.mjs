@@ -18,7 +18,7 @@ for (const p of pages) for (const [, u] of read(p).matchAll(/(?:href|src)="([^"]
   if (hash && !['tictactoe', 'logic', 'upgrade'].includes(hash)) ok(read(file || p).includes(`id="${hash}"`), `${p}: no target for ${u}`);
 }
 const T = await import(pathToFileURL(join(root, 'templates.mjs')));
-for (const t of T.templates) for (const u of [t.video?.src, t.video?.poster, t.video?.captions, ...t.links.map(l => l[1])].filter(u => u && !u.startsWith('http'))) { links++; ok(existsSync(join(root, u)), `template ${t.id}: missing ${u}`); }
+for (const t of T.templates) for (const u of [t.video?.src, t.video?.poster, t.video?.captions, t.liveAction?.href, ...t.links.map(l => l[1])].filter(u => u && !u.startsWith('http'))) { links++; ok(existsSync(join(root, u)), `template ${t.id}: missing ${u}`); }
 
 // 2. The SAT files still match their published checksums.
 for (const line of read('SAT-SHA256SUMS').trim().split('\n')) { const [h, f] = line.split(/\s+/); ok(sha(readFileSync(join(root, f))) === h, `SAT-SHA256SUMS: ${f} differs`); }
@@ -45,6 +45,12 @@ const sat = data('qwen-sat/receipt.json');
 ok(sat.cases.length === 24 && sat.cases.every(c=>c.match) && sat.head_parameters === 4 && sat.unchanged, 'Typed SAT results differ');
 const adp = data('adp/qwen-receipt.json');
 ok(adp.cases.length === 20 && adp.cases.every(c=>c.exact && c.actual.score===c.witness_cost) && adp.head_parameters === 180 && adp.unchanged, 'Neural ADP results differ');
+
+// Live browser engine binds the exact edited checkpoint and actual qualification.
+const live = data('tictactoe/browser-qualification.json');
+ok(live.model_sha256 === 'e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb' && live.matched===50 && live.total===50 && live.tensors===317, 'Live model qualification differs');
+ok(sha(readFileSync(join(root,'neural-tictactoe.wasm')))===live.wasm_sha256 && live.expanded_weight_storage_sha256===live.expanded_weight_storage_sha256_after && live.independent_cpu_tensor_expansion_matches, 'Live model byte/tensor binding evidence differs');
+ok(data('tictactoe/browser-ui-receipt.json').actual_browser_moves.length===9, 'Actual live game receipt differs');
 
 // 3. The small move index is exactly the full recording.
 const obs = JSON.parse(read('evidence/tictactoe/observations.json')), idx = JSON.parse(read('evidence/tictactoe/moves.json')), run = JSON.parse(read('evidence/tictactoe/recorded-run.json'));

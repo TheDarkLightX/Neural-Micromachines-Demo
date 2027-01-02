@@ -1,0 +1,7 @@
+.live-work .contract,.live-work .model{gap:18px}
+.live-load{display:grid;gap:14px}.live-load .label{margin-bottom:0}.live-load button{justify-self:start}
+input[type=file]{width:100%;font-size:14px;color:var(--soft);line-height:1.5;min-height:44px}
+input[type=file]::file-selector-button{font:inherit;background:var(--well);color:var(--ink);border:1px solid var(--edge);border-radius:6px;padding:8px;margin-right:8px;cursor:pointer}
+.live-work #unload{align-self:flex-start}.live-work #load-progress[hidden]{display:none}.live-board{width:min(100%,300px)}
+.live-work #actual-token{overflow-wrap:anywhere}.live-evidence{padding-top:72px;display:grid;gap:16px}.live-evidence .intro{margin:0}
+@media(max-width:620px){.live-evidence{padding-top:56px}.live-work .contract,.live-work .model{gap:16px}}

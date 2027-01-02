@@ -1,0 +1,470 @@
+{
+  "model_sha256": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb",
+  "wasm_sha256": "2f9662de9800f65c2f1da4b90f6caa9384a1181d8316b08748b18ce4c35d2894",
+  "expanded_weight_storage_sha256": "eba5114a44b2dcdd0074d235dc17083bf8adb0e61a031abef8091493d56be2cc",
+  "expanded_weight_storage_sha256_after": "eba5114a44b2dcdd0074d235dc17083bf8adb0e61a031abef8091493d56be2cc",
+  "tensors": 317,
+  "scalar_count": 152215488,
+  "runtime": "Node v24.24.0; generic WebAssembly SIMD, fresh 10-token sequence for each board; full-vocabulary greedy",
+  "matched": 50,
+  "total": 50,
+  "min_margin": 4.18798828125,
+  "min_ms": 717.0188119999948,
+  "median_ms": 884.9797010000038,
+  "max_ms": 1333.7431080000024,
+  "cases": [
+    {
+      "board": "000000000",
+      "token": 32,
+      "margin": 33.087608337402344,
+      "elapsedMs": 1274.9398969999993,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "000120121",
+      "token": 33,
+      "margin": 17.16828155517578,
+      "elapsedMs": 971.9522209999996,
+      "expected": 33,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "001122211",
+      "token": 32,
+      "margin": 33.08759307861328,
+      "elapsedMs": 1005.2544429999998,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "002211100",
+      "token": 32,
+      "margin": 33.08760070800781,
+      "elapsedMs": 885.9821519999987,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "012201001",
+      "token": 38,
+      "margin": 7.788482666015625,
+      "elapsedMs": 1075.2324070000013,
+      "expected": 38,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "020010211",
+      "token": 32,
+      "margin": 33.087608337402344,
+      "elapsedMs": 889.2116979999992,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "021001210",
+      "token": 40,
+      "margin": 12.78045654296875,
+      "elapsedMs": 887.8492260000003,
+      "expected": 40,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "022011211",
+      "token": 32,
+      "margin": 33.08760070800781,
+      "elapsedMs": 884.2117550000003,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "100021000",
+      "token": 33,
+      "margin": 17.168304443359375,
+      "elapsedMs": 964.0940140000002,
+      "expected": 33,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "101002200",
+      "token": 33,
+      "margin": 17.168304443359375,
+      "elapsedMs": 1049.4485480000003,
+      "expected": 33,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "102021001",
+      "token": 33,
+      "margin": 17.168289184570312,
+      "elapsedMs": 890.4370419999977,
+      "expected": 33,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "102201010",
+      "token": 36,
+      "margin": 6.3592529296875,
+      "elapsedMs": 1029.2662889999992,
+      "expected": 36,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "110200020",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 1042.4315210000022,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "112022100",
+      "token": 35,
+      "margin": 11.636466979980469,
+      "elapsedMs": 986.1329810000025,
+      "expected": 35,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "112221001",
+      "token": 38,
+      "margin": 7.788482666015625,
+      "elapsedMs": 1059.6594149999983,
+      "expected": 38,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "120021211",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 1114.8056780000006,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "120121000",
+      "token": 38,
+      "margin": 7.788482666015625,
+      "elapsedMs": 1092.142899999999,
+      "expected": 38,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "121010220",
+      "token": 40,
+      "margin": 12.780448913574219,
+      "elapsedMs": 1133.6709599999995,
+      "expected": 40,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "121112220",
+      "token": 40,
+      "margin": 12.78045654296875,
+      "elapsedMs": 1169.9295600000005,
+      "expected": 40,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "122001211",
+      "token": 36,
+      "margin": 6.359245300292969,
+      "elapsedMs": 1005.4072059999999,
+      "expected": 36,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "200100010",
+      "token": 34,
+      "margin": 15.263198852539062,
+      "elapsedMs": 855.2055739999996,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "200211100",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 884.4681139999993,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "201211000",
+      "token": 38,
+      "margin": 7.788482666015625,
+      "elapsedMs": 846.8202349999992,
+      "expected": 38,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "202110010",
+      "token": 33,
+      "margin": 17.168289184570312,
+      "elapsedMs": 951.6329399999995,
+      "expected": 33,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "210010120",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 1053.5252820000023,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "210120010",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 1333.7431080000024,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "211020010",
+      "token": 35,
+      "margin": 11.636459350585938,
+      "elapsedMs": 869.0499189999973,
+      "expected": 35,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "211202101",
+      "token": 36,
+      "margin": 6.359260559082031,
+      "elapsedMs": 822.6717070000013,
+      "expected": 36,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "212011120",
+      "token": 35,
+      "margin": 11.636459350585938,
+      "elapsedMs": 765.8660850000015,
+      "expected": 35,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "212211100",
+      "token": 39,
+      "margin": 4.18798828125,
+      "elapsedMs": 845.2803409999979,
+      "expected": 39,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "220121011",
+      "token": 34,
+      "margin": 15.263191223144531,
+      "elapsedMs": 850.8587150000021,
+      "expected": 34,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "221211010",
+      "token": 38,
+      "margin": 7.788475036621094,
+      "elapsedMs": 858.3933929999985,
+      "expected": 38,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "001222011",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 785.1252460000032,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "022121211",
+      "token": 63,
+      "margin": 34.46022033691406,
+      "elapsedMs": 1010.7396039999949,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "102120100",
+      "token": 72,
+      "margin": 20.621673583984375,
+      "elapsedMs": 875.5262309999962,
+      "expected": 72,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "111020200",
+      "token": 72,
+      "margin": 20.62171173095703,
+      "elapsedMs": 756.7197940000042,
+      "expected": 72,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "112122100",
+      "token": 72,
+      "margin": 20.621673583984375,
+      "elapsedMs": 815.5522710000005,
+      "expected": 72,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "120020121",
+      "token": 63,
+      "margin": 34.46018981933594,
+      "elapsedMs": 766.8237999999983,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "121021122",
+      "token": 63,
+      "margin": 34.46018981933594,
+      "elapsedMs": 776.5795979999966,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "121210102",
+      "token": 72,
+      "margin": 20.621673583984375,
+      "elapsedMs": 792.971037000003,
+      "expected": 72,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "122111200",
+      "token": 72,
+      "margin": 20.621665954589844,
+      "elapsedMs": 789.1036620000013,
+      "expected": 72,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "201210210",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 752.8237949999966,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "211121202",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 752.9511770000026,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "211222110",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 771.0515369999994,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "220121112",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 742.7142030000032,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "222010101",
+      "token": 63,
+      "margin": 34.460182189941406,
+      "elapsedMs": 717.0188119999948,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "222101211",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 833.5629020000051,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "222211110",
+      "token": 63,
+      "margin": 34.46021270751953,
+      "elapsedMs": 746.6191150000013,
+      "expected": 63,
+      "kind": "terminal",
+      "match": true
+    },
+    {
+      "board": "000010000",
+      "token": 32,
+      "margin": 33.08760070800781,
+      "elapsedMs": 884.9797010000038,
+      "expected": 32,
+      "kind": "AI-turn",
+      "match": true
+    },
+    {
+      "board": "000000001",
+      "token": 36,
+      "margin": 6.3592529296875,
+      "elapsedMs": 902.0927410000004,
+      "expected": 36,
+      "kind": "AI-turn",
+      "match": true
+    }
+  ],
+  "scope": "Selected evenly spaced board observations from 760 recorded stock PyTorch boards, plus center and corner cases. This sample is not an exhaustive numerical qualification of all boards.",
+  "independent_cpu_tensor_expansion_sha256": "eba5114a44b2dcdd0074d235dc17083bf8adb0e61a031abef8091493d56be2cc",
+  "independent_cpu_tensor_expansion_matches": true
+}

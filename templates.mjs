@@ -7,7 +7,8 @@ export const templates = [
     video: {src: 'assets/tictactoe.mp4', poster: 'assets/tictactoe-poster.webp', captions: 'assets/tictactoe.vtt', label: '32-second narrated demo'},
     stats: [['0', 'losses in 782 possible games'], ['760', 'of 760 boards correct'], ['2', 'pretrained models, one contract']],
     note: 'One edit to the tie-break moved its opening from square 0 to square 8. Undo moved it back.',
-    action: {family: 'game', text: 'Play it'},
+    action: {family: 'game', text: 'Open workbench'},
+    liveAction: {href:'tictactoe-live.html',text:'Play actual model live'},
     modelRepo: 'https://huggingface.co/danaedwards/SmolLM2-135M-Contract-TicTacToe',
     links: [['Recorded run', 'evidence/tictactoe/recorded-run.json'], ['All 760 outputs', 'evidence/tictactoe/observations.json'], ['Path checker', 'evidence/tictactoe/path_check.py']]
   },
@@ -96,9 +97,8 @@ export const templates = [
   }
 ];
 export const upcoming = [];
-// The release links are verified private repositories, awaiting the owner's launch.
-// Flip only after the intended repositories are publicly accessible.
-export const modelRepositoriesPublic = false;
+// The model repositories were verified publicly accessible before launch.
+export const modelRepositoriesPublic = true;
 
 export const claims = [
   ['The default Tic-Tac-Toe model never loses', 'A checker followed every legal human reply, using only the moves the real model made. 782 complete games, 0 losses. A Lean proof covers the same result.', 'Other model files, compressed versions, other hardware, or boards that legal play from an empty board cannot reach.'],

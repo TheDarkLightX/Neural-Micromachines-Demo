@@ -1,0 +1,8 @@
+{
+  "scope": "Controlled opt-in network transport, actual exact checkpoint served by loopback fixture, public repository not contacted. The shipped configuration stayed gated. Public CDN/CORS requires testing after authorized publication.",
+  "before_click_requests": 0,
+  "after_click_requests": 1,
+  "model_bytes": 339867520,
+  "self_checks": 4,
+  "actual_move": "Actual token 32 \u2192 cell 0 \u00b7 margin 33.088 \u00b7 0.71 s"
+}

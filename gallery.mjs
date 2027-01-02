@@ -52,7 +52,7 @@ $('gallery').append(...templates.map(t => {
   return h('article', {class: 'tpl', id: t.id, 'aria-labelledby': t.id + '-t'}, left, h('div', {class: 'side'},
     h('h3', {id: t.id + '-t'}, t.title.split(/(Tic-Tac-Toe:?)/).map(x => /^Tic/.test(x) ? h('span', {class: 'nb'}, x) : x)), h('p', {}, t.summary),
     t.stats && h('dl', {class: 'stats'}, t.stats.map(([n, x]) => h('div', {}, h('dt', {}, n), h('dd', {}, x)))),
-    t.note && h('p', {class: 'small'}, t.note), extra, t.action && h('p', {}, h('a', {class: 'button primary', href: '#workbench', 'data-family': t.action.family}, t.action.text)),
+    t.note && h('p', {class: 'small'}, t.note), extra, (t.liveAction || t.action) && h('div', {class:'row'}, t.liveAction && h('a', {class:'button primary', href:t.liveAction.href}, t.liveAction.text), t.action && h('a', {class: t.liveAction?'button quiet':'button primary', href:'#workbench', 'data-family':t.action.family}, t.action.text)),
     t.modelRepo && (modelRepositoriesPublic ? h('p', {}, h('a', {class: 'button quiet', href: t.modelRepo}, 'Model and reproducibility files')) : h('p', {class: 'small'}, 'Model repository release pending. Evidence files are available below.')),
     h('details', {}, h('summary', {}, 'Evidence files'), h('div', {class: 'files'}, t.links.map(([n, u]) => h('a', {href: u}, n))))));
 }));

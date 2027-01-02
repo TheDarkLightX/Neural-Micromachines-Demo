@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play live — Neural Micromachines</title>
+<meta name="description" content="Load the exact edited SmolLM2-135M checkpoint and play against its actual neural model in your browser.">
+<meta name="theme-color" content="#0a1424">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="tictactoe-live.css">
+<script type="module" src="tictactoe-live.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#live-game">Skip to live game</a>
+<header class="top"><a class="brand" href="index.html">Neural Micromachines</a><nav aria-label="Main"><a href="index.html#workbench">Workbench</a><a href="index.html#templates">Templates</a><a href="index.html#evidence">Evidence</a></nav></header>
+<main>
+<section class="hero">
+  <h1>Play the actual edited model. <span>Live on your device.</span></h1>
+  <p>This is not a recording. Each model move comes from the real 35-layer checkpoint: the original SmolLM2-135M plus five contract-compiled transformer blocks. Every answer is its raw full-vocabulary greedy token.</p>
+</section>
+<section id="live-game" aria-labelledby="live-title">
+  <h2 id="live-title" class="sr">Live Tic-Tac-Toe</h2>
+  <div class="bar"><p class="mode recorded" id="live-mode">Model not loaded</p><a href="index.html#tictactoe">Recorded demo and full evidence</a></div>
+  <div class="bench">
+    <div class="work live-work">
+      <section class="contract" aria-label="Opt-in model loading">
+        <h3>Load the exact checkpoint</h3>
+        <p class="soft">324 MiB file. The standard-model WebAssembly CPU runtime expands its weights losslessly to FP32. Allow roughly 1–1.5 GB free RAM for loading and inference; a desktop or laptop is recommended.</p>
+        <div class="live-load">
+          <label class="label" for="checkpoint">Select the edited model.safetensors (stays on your device)</label>
+          <input id="checkpoint" type="file" accept=".safetensors,application/octet-stream">
+          <button id="load-local" class="primary" type="button" disabled>Load selected local file</button>
+          <p class="small soft" id="remote-note">Explicit opt-in: download the 324 MiB edited checkpoint or load a local copy. No network model download happens without your explicit click.</p>
+          <button id="load-remote" class="quiet" type="button" disabled>Download model (324 MiB)</button>
+        </div>
+        <progress id="load-progress" aria-label="Model loading progress" hidden></progress>
+        <p id="load-status" role="status" aria-live="polite" class="small soft">Choose a local file or explicitly download the model. No model has been loaded.</p>
+        <button class="quiet" id="unload" type="button" disabled>Cancel / unload model</button>
+        <details><summary>Checkpoint identity and scope</summary>
+          <dl class="hash"><dt>Expected SHA-256</dt><dd id="model-hash"></dd><dt>Weights</dt><dd>317 serialized tensors; 35 blocks; original BF16 weights copied exactly and F32 added weights unmodified.</dd></dl>
+          <p class="small soft">The browser checks the pinned bytes, every tensor shape and format, and four actual reference-token self-checks. These checks do not constitute universal numerical proof or qualify all possible devices. The original stock CPU run exhaustively checked its recorded policy separately. No policy table, external solver, hidden model hook, or host move chooser is used here.</p>
+        </details>
+      </section>
+      <section class="model" aria-label="Actual model game">
+        <h3>Tic-Tac-Toe</h3>
+        <p class="small soft">Model uses the fixed normal-play contract with lowest-index tie-break. This public live page runs that exact checkpoint; to change contracts, use the separate workbench.</p>
+        <div class="ttt live-board" role="group" aria-label="Tic-Tac-Toe board" id="live-board"></div>
+        <p class="status" id="game-status" role="status" aria-live="polite">Load the model to play.</p>
+        <div class="row">
+          <div class="switch" role="radiogroup" aria-label="Your side">
+            <label><input type="radio" name="side" id="human-first" value="1" checked disabled><span>You go first</span></label>
+            <label><input type="radio" name="side" id="model-first" value="2" disabled><span>Model first</span></label>
+          </div>
+          <button class="quiet" id="restart" type="button" disabled>New game</button>
+        </div>
+        <p class="mono soft" id="actual-token">No actual model output yet.</p>
+        <p class="small soft">The host encodes board trits, verifies legality and displays winners. It never chooses a model move. A nonfinite, ambiguous or illegal output stops the game rather than substituting an answer.</p>
+      </section>
+    </div>
+  </div>
+</section>
+<section class="live-evidence" aria-labelledby="qualification-title">
+  <h2 id="qualification-title">Evidence and limits</h2>
+  <p class="intro">The actual 35-block checkpoint is pinned by its content hash. The browser executes a separate standard causal attention and SwiGLU numerical runtime, not identical operation order to the stock PyTorch engine.</p>
+  <p class="small soft">See the <a href="evidence/tictactoe/browser-qualification.json">actual WebAssembly comparison receipt</a> and <a href="evidence/tictactoe/observations.json">original stock observations</a>, plus the <a href="evidence/tictactoe/browser-ui-receipt.json">actual browser game receipt</a>. The live engine does not read these files when playing.</p>
+  <p class="small soft"><a href="TICTACTOE-LIVE.txt">Rebuild and reproduce the live inference runtime</a> · <a href="index.html#tictactoe">Recorded demo (does not load a model)</a></p>
+</section>
+</main>
+<footer><p>Research by Dana Edwards. Narrow contract and pinned checkpoint; other hardware or arbitrary prompts are not guaranteed.</p><p><a href="index.html">Back to the workbench</a></p></footer>
+</body></html>

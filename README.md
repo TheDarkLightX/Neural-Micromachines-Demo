@@ -3,6 +3,7 @@
 Write a behavioral contract, compile it into neural weights, check the result, run the model, then edit or undo. Research by Dana Edwards.
 
 - **Workbench** (`index.html`): two contract families. *Pattern rule* compiles, checks and runs in the browser with the published runtime. *Tic-Tac-Toe* replays a real recorded run on the public page, and runs live when the page is served by the private local workbench.
+- **Live Tic-Tac-Toe** ([tictactoe-live.html](tictactoe-live.html)): explicit opt-in local edited checkpoint loading and actual full-model WASM SIMD inference; see [TICTACTOE-LIVE.md](TICTACTOE-LIVE.md). Visitors explicitly opt in to the pinned public model download or select their own exact local checkpoint.
 - **Templates**: Tic-Tac-Toe, bounded logic, 4×4 Sudoku, Nim, Dots & Boxes, Circuit Claim, contract edit/undo, and Qwen3.5 typed heads for exact arithmetic, graph reasoning, Boolean SAT and neural ADP. Actual recordings and measured qualification panels have matching evidence in `evidence/`. The new Qwen heads are typed custom compositions, not ordinary-chat abilities.
 - **Earlier labs**: [Life Lab](live.html), [SAT Lab](sat.html), [Life replay](life-replay.html), [SAT replay](sat-replay.html).
 
@@ -20,7 +21,7 @@ python tests/check-gallery.py
 
 The additional recorded evidence and media are pinned in `DEMO-SHA256SUMS`.
 
-Model repository links are gated in `templates.mjs` until the verified repositories are publicly accessible.
+Verified public model repositories are linked in `templates.mjs`.
 
 To add a game or video, see [ADDING-TEMPLATES.md](ADDING-TEMPLATES.md). Inter is used under the SIL Open Font License (`assets/inter-LICENSE.txt`).
 

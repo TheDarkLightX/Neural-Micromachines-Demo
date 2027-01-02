@@ -63,7 +63,8 @@ try:
         page.wait_for_function(f"document.querySelector('#{id} video').textTracks[0].cues?.length>0")
         ok(f'{id}: caption cues loaded')
         loc.evaluate('(v)=>v.pause()')
-    ok('HF model release links gated',page.locator('a[href*="huggingface.co/danaedwards/"]').count()==0)
+    expected_links=10 if 'modelRepositoriesPublic = true' in (ROOT/'templates.mjs').read_text() else 0
+    ok('HF release links match configured visibility',page.locator('a[href*="huggingface.co/danaedwards/"]').count()==expected_links)
     ok('All evidence links local files respond',page.evaluate("""async()=>{let links=[...document.querySelectorAll('#gallery .files a')].map(a=>a.getAttribute('href')).filter(u=>!u.startsWith('http'));let r=await Promise.all(links.map(u=>fetch(u,{method:'HEAD'})));return r.every(x=>x.ok)}"""))
     ok('No page script errors',not errs)
     screenshots=os.environ.get('GALLERY_SCREENSHOTS')

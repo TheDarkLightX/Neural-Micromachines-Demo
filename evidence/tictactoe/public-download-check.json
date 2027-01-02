@@ -1,0 +1,20 @@
+{
+  "revision": "16f99391739c23b4cf3c280428093f1ce08a4435",
+  "model_hash": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb",
+  "bytes": 339867520,
+  "anonymous_cors_head": {
+    "origin": "https://thedarklightx.github.io",
+    "initial_status": 302,
+    "initial_access_control_allow_origin": "https://thedarklightx.github.io",
+    "final_status": 200,
+    "final_access_control_allow_origin": "*",
+    "final_content_length": 339867520,
+    "linked_etag": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb"
+  },
+  "isolated_external_browser_attempt": {
+    "success": false,
+    "error": "Network request failed before HTTP response; full external browser download not yet verified in this isolated environment"
+  },
+  "controlled_actual_streaming_browser": "browser-remote-transport.json",
+  "scope": "Anonymous immutable URL headers verified, controlled real-byte transport and local exact file browser inference verified. Full public-CDN browser download requires a successful network test."
+}
