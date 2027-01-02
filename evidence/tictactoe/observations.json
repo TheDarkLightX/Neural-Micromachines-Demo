@@ -1,0 +1,6099 @@
+{
+  "schema": "unbeatable-stock-model-replay-v1",
+  "source_contract_sha256": "ccd84f65a754135d0eebfa5a3f6f2f8decfb5511215877e71524426b2a6e084f",
+  "base_model_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "actual_full_model_sha256": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb",
+  "runtime": "torch 2.7.1+cpu CPU FP32 standard HF greedy generate, fresh 10-token prompt; extra batch=16 no-cache",
+  "single_generate_calls": 760,
+  "actual_ai_turn_calls": 546,
+  "actual_terminal_calls": 214,
+  "single_score_scalars": 37355520,
+  "batch_logit_scalars": 37355520,
+  "single_aggregate_score_sha256": "ea15a1fcebb1dd0a18d67629b9dbf50b60c3968da84f7f8ccad9e49d9fec4d99",
+  "batch_aggregate_logit_sha256": "51018fac58ef75301b907219014c448541249c2091ecba4abc142148db323529",
+  "wrong_or_cross_schedule_token_count": 0,
+  "wrong_cases": [],
+  "observations": [
+    {
+      "board": "000000000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "1e6aab5a6e14974b21ee3331979b5476fec33918abb45444412d29c1e1b4e08d",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000000001",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "5abd9f4a7d6b3828df91e8ecea94ff1c4a932fd160cb94b658158aaf92dc553f",
+      "batch_token_id": 36
+    },
+    {
+      "board": "000000010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "a3e606f8a59b1bde8c0e52dbd719cc7aef79ee739082a12e2e321585d23536fb",
+      "batch_token_id": 33
+    },
+    {
+      "board": "000000100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "4a4ae3b117c0e67b390d53dd4b1e3f51a217e82b7336c437f1a34d9595648d7f",
+      "batch_token_id": 36
+    },
+    {
+      "board": "000001000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "8fc85ecd75e5f0f7f58c9874399b44e68126a84e4aa7f8035ca6785dec09839a",
+      "batch_token_id": 34
+    },
+    {
+      "board": "000010000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "ed2c28aec6dbec32fa7987be82cd34b1dd4bf1439d75f3a09a1b3e8182790964",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000020011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "f7bb861887ac6afa24ba150de99a2af5ad033e4a541c85aa3a12c08935899815",
+      "batch_token_id": 38
+    },
+    {
+      "board": "000020101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "6d04996c300c8e91d4e6d718a25d3bef6c628735b81985af1296d3a5176509aa",
+      "batch_token_id": 39
+    },
+    {
+      "board": "000020110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "edcc61888a35701109ce27fd3989de090ea27b6f6cab8b8685997656745b797a",
+      "batch_token_id": 40
+    },
+    {
+      "board": "000021001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ee6d7b4f2aa9be998d942ad690826bb19ab811c9c0eddf91350c58a056322666",
+      "batch_token_id": 34
+    },
+    {
+      "board": "000021100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ba21e17ee48d44dd05ed1681cbb84aeda0aa673ce5ec670ee77236b433b24890",
+      "batch_token_id": 33
+    },
+    {
+      "board": "000021112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "f956779e0c9a4c09a0fc3a6fa6b16c9582355a9fe9b30d2656b7511b3787c0e7",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000021121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "c954d55d10b1dff15caaa671600b335b6ac31c7b5ec54895390a3749e8d85ae8",
+      "batch_token_id": 33
+    },
+    {
+      "board": "000021211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "93db08415708c55b08c7f254cb636bde771aae85b78cb04150be4755ad3cd86a",
+      "batch_token_id": 34
+    },
+    {
+      "board": "000100000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "be2e7233cff7178f419e9831013f2a888f96b83f3c73f12e1dc18f41cfa695bf",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000120001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "ce7f3a1d46ef5a26562c9e6bfa62d0f2f8a556b588422cf2a6d9c2ba2e51900f",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000120100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "0aba6fdde22751cfd0fcfff57b08b83470e9aaf5d3ebd0c91a240fd283e645f6",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000120112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "47ae421c5dec9e3d0430753d848597af85de01f469e1aa780f510b36d72e86fd",
+      "batch_token_id": 32
+    },
+    {
+      "board": "000120121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "5e91fc068d7132d2bdd2e75a768fa76d0e430ae8f99abb2c559c31aa49a7ead3",
+      "batch_token_id": 33
+    },
+    {
+      "board": "000120211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "3cc5de1e4292ba6102958ddbb4c91b7d1d3c7829e02f89969188392ef6cd1272",
+      "batch_token_id": 34
+    },
+    {
+      "board": "001000000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "72610d91e541a880be8b0c8918461a2b3bf32d1f2972987e9b0b805c05cccc17",
+      "batch_token_id": 36
+    },
+    {
+      "board": "001020001",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "086ab7375ec205e68e000c7bd6a903849ed82d1217e5be9267a15036fe2ec24c",
+      "batch_token_id": 37
+    },
+    {
+      "board": "001020010",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "58233022f9efa3dbee28d8b5242a1c8d775f739e3e47a95c781ec72ea7b905a3",
+      "batch_token_id": 35
+    },
+    {
+      "board": "001020100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "464486d9b0e9f6b2c60726bd27820b8af4d53491cf4a2c6e32b5be12f9acd294",
+      "batch_token_id": 33
+    },
+    {
+      "board": "001020112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "ae7fc617429fcce3291587fcbf59c45d4b1f4621b42eb155c3145e9c7cd43b23",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001020121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ed2985d2efa96aa36b0a8fb9aa1db3d690c1500a32bd8ebcc49776dfee22d698",
+      "batch_token_id": 33
+    },
+    {
+      "board": "001020211",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "0f46e3a5162a407a9749d5853f50cbf058628e409404473ce1c4c706a2b866c3",
+      "batch_token_id": 37
+    },
+    {
+      "board": "001021000",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "11139608fadf3507b484bed7a8c3bd517bfa782b13eac71291147b306d0a065f",
+      "batch_token_id": 40
+    },
+    {
+      "board": "001021012",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "e9fffd353cefecd203649acb29527cbc8a0d2da5a3dc2020c24d0865c56b0cf1",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001021102",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "a9af1ead962dfa2c3f710f9648273ddd3dabd75f61d9f13cc4078e4eec4689ed",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001022011",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "0ff71a1487a350a678884638b4149af8d12e1ec53b179a13e86e6ed0a1333778",
+      "batch_token_id": 35
+    },
+    {
+      "board": "001022101",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "2b0f53de3a3765786126882d3b94858b13cb05357e40558601a8d2b42a675a76",
+      "batch_token_id": 35
+    },
+    {
+      "board": "001120000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "635538bc51dc43300aedcad5b3ec5e08850eae4300b56e9bedd16c4f3628dc91",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001121002",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "c2ad94a39d17422db4e2ec9a07f0ec0bafb4e66588c1d8f1c8b7908bb5d30c38",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001122001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "f7fef32f5cdd87c59f459e99656b2193bf4f1dc484088546443f2076dcd0eea9",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001122211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "2758fde672bf5849dc31102b5545a10e4871c2eef2ce48b4239411a2e5622e2b",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001220011",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "534bee9903bf11fef4f23ddc937d4e936927d9095fe182a10d010552034c80fc",
+      "batch_token_id": 37
+    },
+    {
+      "board": "001220110",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "b96fbc81dbc14b7dbdb18deffc15518df08d33072b3d74a5757edfad2efb0b85",
+      "batch_token_id": 37
+    },
+    {
+      "board": "001221010",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "d5abe47d18d739e26ebf481c317f1b75a8dfe129d7e3f6e311f8abc568ba951a",
+      "batch_token_id": 40
+    },
+    {
+      "board": "001221112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "8295bdd921460398b9712a5f5ee5d807ec760777bc83874b8e3acd612fbd362a",
+      "batch_token_id": 32
+    },
+    {
+      "board": "001222011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "852f1ff683608e8b3f57f87a118ff3fd2b902a89cf687bd025319d092d1e3f5b",
+      "batch_token_id": 63
+    },
+    {
+      "board": "001222101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "cf791401369e53244f1c1198849a6da6d5a2edceb1134a2f80841d9470dbe2de",
+      "batch_token_id": 63
+    },
+    {
+      "board": "001222110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "63617694fba09d6b10e4d71d476fa5f1a12b5e2f535359efe8df3bfc3b52adda",
+      "batch_token_id": 63
+    },
+    {
+      "board": "002001001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "78eeef559dfae0b4bfeb70ee26d9df318d1ce42a56d8048de9bde7b4fc85428d",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002001010",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "d039aea696c8d83d2bb323e9ec0771c30c21b9c6049ba3046b4cd5069a47b484",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002001100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "8d7fff2117f843c45c093f0d4ed66bebc486c7b162e51e391d6e1899b3b47f88",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002011000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "f28302dd960366f8b6d9ea8a74557b22ed0494b63bd2653f9d1f6a0a242bb74e",
+      "batch_token_id": 35
+    },
+    {
+      "board": "002021011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "4728e8d112b45019c20c26aebd9dcc62a2a118f2cfd376a7167d9b34d2d25dae",
+      "batch_token_id": 38
+    },
+    {
+      "board": "002021101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "fb50dd03e2689eb09c45d29a50b6b856d09ad3d7e79a8087efe3f2e121049a15",
+      "batch_token_id": 39
+    },
+    {
+      "board": "002021211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "0d6b90750a419b0437dd41c2c29358978fe70f63418382924ed9c275f9195d2c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "002101000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "b6824213d2bb40cc62a151587772397e404a07cd708474a302459d3e93625b05",
+      "batch_token_id": 36
+    },
+    {
+      "board": "002120211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "709102702f8123971b845cf05eef1f779c4875286fe028553d43f0a2892263c1",
+      "batch_token_id": 63
+    },
+    {
+      "board": "002121001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "dfe090008cae86ce95048a99ea31ab6eb4911e158132b4ffab4517d090f413bc",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002121010",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "89b3cd0e2a366a5ae31faa50eb6ed06dfe892838e9907fb4aedcf60a120ff59c",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002121100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "f8492cdbfac386968d3050562fcf7b61e0c842d5ae938ab588b8d23002ab5847",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002121121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "66460b8ed4578d0bec7fe33f7bdb6b0866369da0db72e713e0dd8326cd5c7170",
+      "batch_token_id": 33
+    },
+    {
+      "board": "002211001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "e354e9339f721cff1a3e83736cd34d08c69e605d662cb7785c343c31c8a781ba",
+      "batch_token_id": 32
+    },
+    {
+      "board": "002211010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "699df3468b2cb98499455d68cbc49abd6a8c8d8469b151754397c2f8c7a5d23f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "002211100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "0160a55f0e195c8800b40c604c34d1ae2440c926a93c13f61f7ce32bb1c650e3",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010000000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "5b5558894c36e608ed051fe873ced265843e5318d420f5fe4faf58915c57b687",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010020001",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "dce2c2843bee931a7d48586b8c62292d36bb2b26f65897c10a7becb2fcb4f975",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010020100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "c875829af96aa06a6fad0c1012a1af1446c9e51bb23ecf9c0e71d7e47e6b082f",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010020112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "38a073d218b12e84e79b644dc31f4ef69a59ded569ef55ede646c8927b2372b8",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010020121",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "200b9ceb3121a61f1115ee6130bc3d3eb3788b7f191960f24035f022c742cd03",
+      "batch_token_id": 32
+    },
+    {
+      "board": "010020211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "d0df3d22ddefda51346e6d192b8a433f04c625b736f15c4c6ed9939f135eb004",
+      "batch_token_id": 32
+    },
+    {
+      "board": "011020000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "4a4f6049e23d5e7569b68492ede26e800fc5f289757aac41d046ec5f898e507d",
+      "batch_token_id": 32
+    },
+    {
+      "board": "011021002",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "9d43d779f61d080d9103145bacfea818fb9eaa64ec0ead108d4ffdd1d16deb6f",
+      "batch_token_id": 32
+    },
+    {
+      "board": "011022001",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "e7536bc0039e51864fa923c24f6757fea63fa5711f9db2fd1609556a73518ec5",
+      "batch_token_id": 35
+    },
+    {
+      "board": "011022211",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "874c33bdd0f5014a61f46842c04422d307c34926668e15efcfc5f1a2d843b748",
+      "batch_token_id": 35
+    },
+    {
+      "board": "011220010",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "399bf30f3dae484ec4e0bd281718e920c4c40320b4b34088edf894c18ef1ee91",
+      "batch_token_id": 32
+    },
+    {
+      "board": "011221012",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "7ecba51f97490d3dfa60f4d4db1b2018be55df6b20d4c12afc09b973e3307b63",
+      "batch_token_id": 32
+    },
+    {
+      "board": "011222001",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "126ec466f301365bec0df61d77c5e0707aa71b508ea0815c3d39f7447babe229",
+      "batch_token_id": 63
+    },
+    {
+      "board": "011222211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "09a7199fd6a12e21ad367b00b4946325734e453e8d9d692374975dae11c6e1ca",
+      "batch_token_id": 63
+    },
+    {
+      "board": "012001000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "82ee022df4720d0ca12e5e78a028f6b7d7d6dddbb9c348cd6d37ee59cf094f69",
+      "batch_token_id": 35
+    },
+    {
+      "board": "012021001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "7cbb4ee262b9b36145ddbf8853b50ca23e50f4edbfa1f7a32165cd4c3590a4b7",
+      "batch_token_id": 38
+    },
+    {
+      "board": "012021121",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "66a359c0ef0d117e6fb9867ee68d69dedb9da88dbe13856d8e6007a9acc62f3f",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012021201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "a25c2b28f2eb23462e9465dc197c6c86617529bbd148d60a224280aeccd2fbfb",
+      "batch_token_id": 63
+    },
+    {
+      "board": "012121000",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "a9c312a801c52d3fca9612fb37e0a22857ecf50656e2c8bce260b3b24f50204c",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012201001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "51d9f1c4f6f9adfb4283c638cc01fb1a96c6b8f5c375f89dea06d38e80e858c5",
+      "batch_token_id": 38
+    },
+    {
+      "board": "012201010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "5024bcd4a45d0b6bd9ddbf46e77163605132a843d718f15237aed4919fa82d8b",
+      "batch_token_id": 36
+    },
+    {
+      "board": "012201100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "862e2095114b1316a62d8395aaebe07596aa684d22b915734d5032547af6e27b",
+      "batch_token_id": 36
+    },
+    {
+      "board": "012201211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "22c8a9da2e66fce2234fb80b662fa759862bc0718b43e03308353b6e344bd083",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012211000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "4d4807c492521a997b30783e766d005c957ad52611ba3ade77ac5a1b01b40e32",
+      "batch_token_id": 39
+    },
+    {
+      "board": "012211021",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "39155038dda6e3ac0fb695b8fd59e965462857d7be1b032c892053a71e33827e",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012211120",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "4b99dfd5d8f9ab1b18e92bc90db8fccf5ec0c7cbdc3cb80eb140d9467909adfe",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012211201",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "172a3e34c5248df4f3de1bb00c29300b92d2cfa9bee8e6e47651ed4459e4ab4a",
+      "batch_token_id": 32
+    },
+    {
+      "board": "012221011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "7693a1be7b3214568d8ec74f7915b73f620f2ed34efc0caa650857eb12ca2a54",
+      "batch_token_id": 38
+    },
+    {
+      "board": "012221101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "ec209368bea0d0dd8448f5fa026ecd12a562d885ed958a3f52f529ded31150ef",
+      "batch_token_id": 39
+    },
+    {
+      "board": "012221110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "96c745348901cdf25e47dd011fa869ba3e254f930ead289d50cc9172f1382f6e",
+      "batch_token_id": 40
+    },
+    {
+      "board": "012221211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "41850479f6d68c2b6c72361c8404200015472c75c736ebf2fe4cf2a1c517f01a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "020000011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "af6f9ead992bda0b9799d742b0d99fb844129fbb577d273d58f74209cd0d12bf",
+      "batch_token_id": 38
+    },
+    {
+      "board": "020000110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "1af611020b404a3b80c20bba04b04386e5c718da856945c8a56188c60ea64a9c",
+      "batch_token_id": 40
+    },
+    {
+      "board": "020001010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "67759d59d70d2df84f31a0097d7ea2d93f04651551387c8592f969741905b8ef",
+      "batch_token_id": 38
+    },
+    {
+      "board": "020001112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "7b470d75c008dbefdd265aaf8f3236227d58c2923f5643359887cd7f43c9eea0",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020001211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "48bbd5db67a7ad19768349f08d92eb40256425efc4548ed952385de513363127",
+      "batch_token_id": 34
+    },
+    {
+      "board": "020010010",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "70a5b230884b1ad827dda8c496c3079d1ec9749e8e4b844bf22954e275ee2680",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020010112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ecf0e8aa282c1a5fec0c9aa42e5cf6c5ada60dba412997618e080a180ae40080",
+      "batch_token_id": 34
+    },
+    {
+      "board": "020010211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "8fb278e7e1f797a2a383acd2c0c9e879b7643f159bce2b522c101268956336ee",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020011210",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "7f707dfbe8aab1e6c371faa341b289798f88ee14d04485202485fa9e8da29662",
+      "batch_token_id": 35
+    },
+    {
+      "board": "020021101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "478897b174c3541423e66d8f2ee25713da27358b9d204bfb659110f23730a7b1",
+      "batch_token_id": 39
+    },
+    {
+      "board": "020021110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "aecc3112e0943ce33cefd28fa24c94919e948b561133b2288252aff8ad6f42e8",
+      "batch_token_id": 40
+    },
+    {
+      "board": "020021121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5c94da66bbdf38d9133759d0c0baec799b8d5b66046e83df5e59c1dbbde93041",
+      "batch_token_id": 63
+    },
+    {
+      "board": "020100010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "f2d1332e03e3590e0400364bba6e811977792f791e647cbe68ee887dd1684dea",
+      "batch_token_id": 38
+    },
+    {
+      "board": "020100112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "98307967fd0e4e912ce5c31ba3dca1ffbc0006d90c7d21fef3edebe783897a08",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020100211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "1080b5933201387f65059a193d35519fbfbccb32288b8492b03d36fc6bc372aa",
+      "batch_token_id": 34
+    },
+    {
+      "board": "020101210",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "0d081de7c8c6e70cd672bc1b07e27c5fbc4133c38df06b43a920b9b27a2b7f4a",
+      "batch_token_id": 36
+    },
+    {
+      "board": "020110210",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "1cc98cb7b553d16d3b8e1b337f0f50a015c676bce018703622c37ff04de61bc9",
+      "batch_token_id": 37
+    },
+    {
+      "board": "020112211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "f92496425f9c73e1796d2a951a688b5e2f8e87814a1d518bee4307f27f0b136b",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020120121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "1a12de7baea86833c09dfaa5d5252b91be94131c06683df902d500e76085a74a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "020121100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "4dcae15705f30c48a578efd843e9d4b3d5a970503ecbbe74c14c5fe73883f600",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020121112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "9a90b261db1ded2a89edb67afc544ed9cdc5dfe4aed3e0d2a1a27e72be16a62b",
+      "batch_token_id": 32
+    },
+    {
+      "board": "020121211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "0fd28f785e899d1d3c2ef491e3ab14b39d6781b7685f789f738484ef251df7b3",
+      "batch_token_id": 34
+    },
+    {
+      "board": "020211211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "81ea7fab477694d74e03eac4a1acc2cbd60ce4d4c01e3bdc1927beb084727874",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021000010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "ece3c5314703785f82ff4ae121fff24a8af1c256d3ca600405be92e8e48d4bdc",
+      "batch_token_id": 38
+    },
+    {
+      "board": "021000112",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "a0e7a99fc28c192a2231f8dc5327fd320409efeaeefa034da0e0bb3eb94cc886",
+      "batch_token_id": 36
+    },
+    {
+      "board": "021000211",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "a2404b22596e805a2a5050bbd7c47123ff4fd35aa76d4fa7023acb84f462c40a",
+      "batch_token_id": 37
+    },
+    {
+      "board": "021001210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "1f42cb3422ea841edec4b886768186555fbd396007e4250b3421c6ab8bc619dd",
+      "batch_token_id": 40
+    },
+    {
+      "board": "021010210",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "365da7e45f07058c2d0c78866af379c2636935fe7e83ac18f89c2be4955043f5",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021011212",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "98addc8730dac6c31077e6f0bc40fc774cd663bb07f94312eb154212cb0533ed",
+      "batch_token_id": 35
+    },
+    {
+      "board": "021012211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "2ecf10e1a0df5ebc96ac28bf7319845564995034690cd68b8710812a804a38f0",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021020101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "f916333f4686594470d089caaa742021c2c7dd31e10d4c4a327e8cf1887a4306",
+      "batch_token_id": 39
+    },
+    {
+      "board": "021020110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "fed64d60330a4d9d78f6daf72fa4238686f9b2322acab41b9d1b945b943f2fc9",
+      "batch_token_id": 40
+    },
+    {
+      "board": "021020121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f0459f49c3134605c2835b2b1f0d7c07279a24c6832535ee22590df57ac5d1dd",
+      "batch_token_id": 63
+    },
+    {
+      "board": "021021100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "7e2a81398cd63077b2423bcb5693f55e4d6adfe2c973fc94de8e65c9ee513466",
+      "batch_token_id": 39
+    },
+    {
+      "board": "021021112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "aae6bd4f1e354b93866f4101754d7cd146104e5e7a5e5bd2f0758fae73dfe3cf",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021021120",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "4e4f2a99ca0d0c31570a4801ffac93ed990e141c4f1b972e03b9ec4ead9732b7",
+      "batch_token_id": 63
+    },
+    {
+      "board": "021100210",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "dfc4e15ce93047f6cd0cf6cfb6a38222c9f056afb27fe178a93b2772005413ae",
+      "batch_token_id": 36
+    },
+    {
+      "board": "021101212",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "926058badd573b64e54be68f7510a98ff641e0fe475eedf7afc81fb32fa8c7ab",
+      "batch_token_id": 36
+    },
+    {
+      "board": "021102211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "6dfd37cd31add68955f87389f79cf9cb43daa43520a7fecc59798ed653da0c74",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021112210",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "dd34fa15fe24a9d7f0121b748fa2c18f938d5a58df3e02d7104d5b84a2dca2e4",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021120100",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "7b6745f703d43d1a7cee6d3e51d125441f03f6567ead7d22124dbabe75a55482",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021120112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "3fb13169b8f9fb34441c8106c07b2d47d0ddd285edd089e82f610b3cd38ff43e",
+      "batch_token_id": 32
+    },
+    {
+      "board": "021120211",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "59b029f5443a748066cbbdc156cc424454187848b7cd1ec9bc239a646d5b18cd",
+      "batch_token_id": 37
+    },
+    {
+      "board": "021121210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "6525bb3b653be9df01880a58408f9aa3ccfc3f36162533fe1c0af5411368048b",
+      "batch_token_id": 40
+    },
+    {
+      "board": "021211210",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "b8dd35b7f64de2bb7a400773ca14e52fda6b468b752966d187a358a0093bfcb8",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022011112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "2044d881f8995ec593b5ebc1200da905c5ba90c5d227b47a809308638e280347",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022011211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "870f4bf68de2ecfbae7bbe6603b7b216d05f7ff525b25e482b047192074dbb28",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022101211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "9397d5d0110f78e196e5dc0135c23a4415941c0891f4a500613305126cdb1f89",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022110112",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "4b45096f838412329cca7bfe9bbb34f149fa3adb7560fc4416438eb354227344",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022110211",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "3ec7cc43905f65c546ec0987b4b65b108b51bf2af1ccae354d77418659b33cbb",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022121121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c7f94ce1aa6dcdb811782fd88670a4adc61b89c8d7f1d792515c2c6c797d0068",
+      "batch_token_id": 63
+    },
+    {
+      "board": "022121211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c3874d4c9edba65b5788668de316045e8a37b81cf02bac11239b67e7f5b29cc9",
+      "batch_token_id": 63
+    },
+    {
+      "board": "022211011",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "72d4ab8cf096e1c8a6a3ee161b969c570a68d1e1c484cbc499cba7cca1881a1d",
+      "batch_token_id": 32
+    },
+    {
+      "board": "022211110",
+      "kind": "AI-turn",
+      "single_token_id": 32,
+      "expected_token_id": 32,
+      "single_score_sha256": "497f010309b67fca66ff70f82444c180e9e8d5e0f50a64a23ff8f33e9b224570",
+      "batch_token_id": 32
+    },
+    {
+      "board": "100000000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "e5a1f882c390a7bd772f330db3efd022d1193410433b689e83877114421a88f8",
+      "batch_token_id": 36
+    },
+    {
+      "board": "100000002",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "fee9ead344add7fcbef7218fe690432e1dad2e0f3e0fbcfb246b2ab4f79462ca",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100000020",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "810205fd0412a34e76005f6ce9cb53ef49729ee3a4608b23ee17f8c2e19253c6",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100000200",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "babb499466ae6b465d68ac92b28d23595ef1df4a099cba87ccaf8f03a49c1c88",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100002000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "154836feb1573657fe1d75f83e1767d606e2dc2bbf87decb1bc52ca38904c2ae",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100020000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "f0ad0b7109bd4687b8a8bb04d36ab27d7fb871edc409452e0ab37e49459ab664",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100020001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "76f2049868a6aa2c3bcf1a2c640a88be9bfc10b49087d4ee6137117bb6e7e1e7",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100020010",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "c21a7575da447dbe5a310a2dd4f9640dd5212e987622097736642c1db334ad77",
+      "batch_token_id": 35
+    },
+    {
+      "board": "100020100",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "4684b0165a44926c7857b51b04a0fa063e2824ad80c3367b71c2f8eef69aab33",
+      "batch_token_id": 35
+    },
+    {
+      "board": "100020112",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "e1e2384adebfef8e513c06f799dbb75704357b0f909097ef9d1d063cd764c9d3",
+      "batch_token_id": 35
+    },
+    {
+      "board": "100020121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "01a57293a848b3909fa66d5d4350a2030303080b875bd2086b35f799f4826b93",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100020211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a9b6f5b484d2e957301c76e16081727c84004c88675cb91965d89b1013da35d2",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100021000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "08c6774374a785ae1fa52ad3a28891b6ce51a936b9a0f048d9a278f6c01d3fdc",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100120000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "523b08905d3c6add4a38655a2d5de879dd01f35ffce5dead49f3b7abbfd43292",
+      "batch_token_id": 38
+    },
+    {
+      "board": "100120201",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "7efe63074d6128432f9fbc9071ed080994571c039965a8bb7bb135b08c36cac1",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100120210",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "0cba63e71b68cda93b4176d21e00f856375466716914821c10657d2e7707eae4",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100121200",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "a3237d815237608c3fefee1467d2b86d40dedef995a06eee360380baab6af53e",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100200000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "368e98b09477a56d52af84fdc2198d665a3f07b056961a5e48f25db08a1dce8b",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100220011",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "675dc70e916f5c07d55b6d470bb5d87aee649dced5d1da0cbb12eff158ff08a8",
+      "batch_token_id": 37
+    },
+    {
+      "board": "100220101",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "8c915e75615228952be578694fe3119f696c6dd88e6ce64c8201d0862b752247",
+      "batch_token_id": 37
+    },
+    {
+      "board": "100220110",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "72584e6652523f8e51a02ee536519545769ae9ab13d6f8be36cb0eb023b1b21c",
+      "batch_token_id": 37
+    },
+    {
+      "board": "100221010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "15f35c88ec901de6ed33b2e1e089ff6d49445c7e7d1b11020cf40f2fde00f695",
+      "batch_token_id": 34
+    },
+    {
+      "board": "100221100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "50dd305e26026696665a76cf0047192ffba284f5e81485badc18bc6e808a1777",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100221112",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "8f43f183aa3a54995cb45a3b3d3d037fe3943767d85eddcc1a471e6c81a464ab",
+      "batch_token_id": 33
+    },
+    {
+      "board": "100222011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c421f57c4279dad0425c68690665a53b03ffe8d55ef4533bc1d9c5611067eadd",
+      "batch_token_id": 63
+    },
+    {
+      "board": "100222101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "ae5a0a6c6a89f988d606dd8a5d731790672c74d487e1452c943cfa1aab524020",
+      "batch_token_id": 63
+    },
+    {
+      "board": "100222110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3f5c0b9e70da8f538406e9e09d87b37cdacd425c554c4077a5213935d6b627b9",
+      "batch_token_id": 63
+    },
+    {
+      "board": "101000022",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "fba09273eb29538076e743da138b3bdbfbb7060b9f2ca9c87710a2abc89bd1e5",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101000202",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "cc600692e7a6d0a8ee1fee9b67233867105ebbcc25bdcaab7b5f41660a8580f3",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101000220",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "12040f795845c885f4e04fc368b6fed68eabe029ae01981baec7d0bf51d5aa8d",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101002002",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "9adaa2a1534eacf2f34804490a4bbbff205ea088f6850841795d44b7df6207ec",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101002020",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "cb80f9f2258e3f94a2d462faa78c6067b415e5af5f8e5c61ee11c361d739335b",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101002200",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "fb0aa697d99b291d821d39e10890383e137ee06ffcc962fda099e408583baa56",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101020000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "e6545e3783a23607ee72208fd11f06ef550a31eca9a8fbc36065207cbf6fd9c0",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101020002",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "f1ce786c6a8ae68d867d47b77fd79f1c70eed992417bc37acd5b5e44a4f0af76",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101020020",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "795a07e19ef0cbc602708425d03d8b81ef447822a2564760f702285261b03f48",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101021002",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ef945234e9d30bd5b9e92c6c1cad96d6bd18e000d61431a46015217fb34c2225",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101022000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "974bece16958de53d3a461d80303853ebda1dd4433f17217f6d372ddc5fad82b",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101022001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "5f55dce4d064230a5593a70e7afd23ac11cc669e12b2412e339a6619ad2997e9",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101022211",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "93a3d039f1fb0008718ca4e43f10cf3f9c65198c20088724787dd16708e3d3d3",
+      "batch_token_id": 35
+    },
+    {
+      "board": "101120200",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "30061d046418b6aa25814d6902287f65443b455dc220f0c6d2d3acbbdeb3da2e",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101200002",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "411c487b2bd113a719eb2186ef10f6fbed2f33fff160f9009f3d668ef0b94dc2",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101200020",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "5073983be1ccdaf3867cf670ed41d5c2ea1565ce37c5ffd9358baed607bfd4e1",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101202000",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "075c7334936d895b3466071122abce5d15915042b8d8e084431b17ef8d24bed6",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101220010",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "26572b627bc7c3ce83aa7caae1f3f7c1ece8242cac28931ff27c9075235a3eec",
+      "batch_token_id": 37
+    },
+    {
+      "board": "101220100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "2fc4a9c9dfe04c1739163703ece0b7d459893bebc4848fc98fc6f79e4a7833b4",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101220112",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "4f5a0c5d96f2ece0d70bc5fb4f565d5ef1202f903528b507e951897070a3418f",
+      "batch_token_id": 37
+    },
+    {
+      "board": "101221012",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "dfb8b5d51c74c20a8f39b270fb2266cb84dfab394bc8aa7129adddb4033daa59",
+      "batch_token_id": 33
+    },
+    {
+      "board": "101222010",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "4039846fd8d56f55f5dc95d7a2a563c8fbd5eed00495553d2192183d58704972",
+      "batch_token_id": 63
+    },
+    {
+      "board": "101222112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f589a054cd4f8b2817914ebeded3d127203beedc73c8ec124df186ff9a3e8442",
+      "batch_token_id": 63
+    },
+    {
+      "board": "101222211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "dc5117b05fe0681781ce926fb61eb220cf0b9786f019915db2a2cec6870d19cc",
+      "batch_token_id": 63
+    },
+    {
+      "board": "102000000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "59157746551b19a535f3787aea776725817fcdc7256be9371c5d9622d2e9c950",
+      "batch_token_id": 35
+    },
+    {
+      "board": "102001000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "0e8761deb247de9303eec605fc08b44715e1f2a98a017a5e1c640045495a0420",
+      "batch_token_id": 35
+    },
+    {
+      "board": "102020211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "de80453ef0798a98d6d5c730cfbaa41f4dfb7ea6b65994a8bfe97da8c5e70a2c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "102021001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "e877f42e7d2f6dbe8df0d063a269d4ab65f57b3dc021514ebb561b6643d06278",
+      "batch_token_id": 33
+    },
+    {
+      "board": "102021121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "bb77959186fbe261f5378742dbe1f863b25a9eaf5b6f54a39cb0db6288e754c0",
+      "batch_token_id": 33
+    },
+    {
+      "board": "102100002",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "bb0028dc6d27d701f3f5b73d84075cfe8cf962fff234d1b654453d222ae17591",
+      "batch_token_id": 37
+    },
+    {
+      "board": "102100020",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "dfbf007917f4bb935df7afd12bed7d4930a183d4b247c2e42a1a117683521fb4",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102100200",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "7edc7f7d2b043e500b2c06cc4e2826a7f8f3d4a9018a4af7ba56ad450c46470e",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102101022",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "aa2aeb09f4026eff3b2a39737099f7bb021c6da99f1074b706ac048622fd9d38",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102101202",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "de8f8f66e62008eeddb4a7e31878617bdd840ba5540fd114179a945f3d162b69",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102102000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "c9ad2eb87313ebc2eb2a594c789b080ff3204df801f195b49d5df41a857d94a0",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102102100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "8e0a1d9d3cfb075e2888cea3f65a82f939e2e6d70f28a5998fc4c4655da6e593",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102110022",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "3574f817b0079ee7302f1eeb9a85fda1ec51f96d5aa0ddaf319f3f687b130b3e",
+      "batch_token_id": 37
+    },
+    {
+      "board": "102110202",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "77020b66f82ed65da8480490980f25cae1ea3c78215fc5ae7c2ecc82ccf6ac3a",
+      "batch_token_id": 37
+    },
+    {
+      "board": "102110220",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "b841e38648869b143279a0dcc7cbba0f4a73b2f5cb107e32be79628fbf01c191",
+      "batch_token_id": 37
+    },
+    {
+      "board": "102111022",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "542e18522658a66cf41763f4f504acadb04a0e37f1514c3b41baa9c1b14bfaaa",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102111202",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "a23810a221160e8dc2c2d2323fb7f1c9464903d63cbcd8e3d9747135436a3b57",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102111220",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "5842ebc9fcab188fe73764fcad3e240eda5c580174e9efc8ced223b2524f29cb",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102112020",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "403ddf4751f6f35408245b578dbe6fa1797dbd77d8bcdfea1475bb65f0c199d8",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102112120",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "13c8baddf6b83b7eb15358e1aa91d4459c6f7fc771021c7b729e3da045e27089",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102112200",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "13e2391afc1f65f653fd212eb9853462d39b39a05b43768400ff41e3bd216d4d",
+      "batch_token_id": 40
+    },
+    {
+      "board": "102112201",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "cb907213c2bd3039bb63e2891ab613c93f78896f870ba3b1bde15e7fcceefad6",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102120000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "c3ddcea0be0bf3e7935aac795f41a2c1a8af46db2fc299a63ebfb4ad5915e29d",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102120100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "ecbab99050fd7058b0e73e10e665826bc77f056ed3516a3ce76c65fe596aa9b2",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102120210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "801e5df705ec59b767df6365857f2df9b081d42c5d05a6aab1d2c674cc80db63",
+      "batch_token_id": 63
+    },
+    {
+      "board": "102121000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "29b2ed1d8b84b4aea4ab22f1180f0de4618e33821c3ca809c71611b35e75f332",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102121002",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "0dda6d61404cb76a17c36d52fa8b6fb04806a5ee66424a94ea862a94b325409a",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102121102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "d3786c44a61a56eb72b09dfa625022a286d4c1bccd99d68476ebfaa5821b116d",
+      "batch_token_id": 72
+    },
+    {
+      "board": "102121200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d202e3d65428eba705c40139759f4f296b56b74ca2969545fbd18f30ee0c2582",
+      "batch_token_id": 63
+    },
+    {
+      "board": "102201001",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "b43707322a1492a30f883aa2dab488a452ffebb62c67b568ffb357d9533babc6",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102201010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "6bf80b8a3aa7ca2d48b2a73f5859b653743513e08c80a7feccc016d6399d383a",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102201100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "2cd9d96d9b6bc7a0a3261ce76c2208e392644c7802ef17c0af16a141e4fd3907",
+      "batch_token_id": 36
+    },
+    {
+      "board": "102211000",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "dc1652c28ae2cdb4114892e00e5de433aa206d65bbf0c296dfda8029e2d66b40",
+      "batch_token_id": 40
+    },
+    {
+      "board": "102211012",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ab2d3f078cc08eed80618636b9d05f8a93193cdac6cb4abb966e10456c94e496",
+      "batch_token_id": 33
+    },
+    {
+      "board": "102211102",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "e51dcc567583740ed05a11e9832ef44d4b0146400b126272b15e4b02be2a282d",
+      "batch_token_id": 33
+    },
+    {
+      "board": "102221011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3fd43408a3d9f09d44a4cf234666e1b609561d42ec21558d25d796426164a022",
+      "batch_token_id": 38
+    },
+    {
+      "board": "102221101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "1818a2807cd8de8f0455788175e98d6980f4a60f059a0fa51b6f464394a3a43f",
+      "batch_token_id": 39
+    },
+    {
+      "board": "102221110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "0fed29faa7a7fdbaab3984d09c4204d21d9c5e338b7b0ecb2e741ed0492b7a10",
+      "batch_token_id": 40
+    },
+    {
+      "board": "102221211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "640fdf54c6729c164fba32adee519c2a9f3556c4a263c60dd2515934ab324aef",
+      "batch_token_id": 63
+    },
+    {
+      "board": "110000202",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "7f4e3a9ec5f05591785ca1d53bcf8413f90243e6203d8e2670e78cc67a4be88b",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110000220",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "fb16107c99f5e376dfb9415eba070d7ce060df671120793c4764019b8d425365",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110002200",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ac7bd87e8c6a667f3fd44052a3a7dc9b333106396ba81cb29c8bb9a6eb4dd4eb",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110020000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "af72508458eae1c4774753c74f5583ff0ce9fdd2c15f54a139ad08776eb61f7c",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110020002",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "36b4a5299dbdef58d4da30ef7bc0d2affac8d3daa68df639ae1798a5d30a1aff",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110020020",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "22a9617936ea01dabbbaa3d3474b19885f4ee5bde8a0a55ec789fb7959a6aefc",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110020200",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "0dfcf41a018316c4ec7072ddb488fec585dc37b419360f8550a1fbd9d9286728",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110022000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "478d6e5cbde0ee1a5413f0b8da0f605799726a67c520b355086a1057852eaaad",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110120200",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "e769daf60c01fb5b8649cb0480a252d5f31f7d0d0089cbe7ee6350f8d698e98c",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110200002",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "aad2cada35833529919fd1bae4dcf6bc546286f2304cf6aede442d409b831b18",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110200020",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a5a56827b76efd2ff268387f532880349207a40f0802767804240219ff45c696",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110200200",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "cf6eb11cb4a17b1fd6b01a9ab4da4fc9f7b19b01542a947ec909927a971a90fc",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110202000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "c43469b7e78f6463c3ca5e020aa23c21273c0124abf366e0637d65583b047512",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110220000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "2f1fed61fa0472c9c95923932baf14130e69f847b21398cc78f90e08e30e45d2",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110220010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "69b48853b1113f953d2abe28e3bfb8b5e9d1f02b7c95cf2a2136cc7de4657e22",
+      "batch_token_id": 34
+    },
+    {
+      "board": "110220100",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "7fdc497d86e854fbffbaa5789c6f384c98b0a4d4c3e9049ee7e50593d709bdb5",
+      "batch_token_id": 37
+    },
+    {
+      "board": "110220112",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "37aa9c56e9c3bf14baafe2c89b6a349f417c60c6288d1b49dc2099be74d43c59",
+      "batch_token_id": 37
+    },
+    {
+      "board": "110222100",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3853cf7e6b16b9e57bcfb8fd711008e108e0bb3c561f5cce360ea8d3d99915e6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "110222112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "628a6e32ebd3c8bf3d6004a760d2980309b919553ad5f187bbc8e3dc58a27c65",
+      "batch_token_id": 63
+    },
+    {
+      "board": "111000022",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "f34ccf321b45a04b20f5893412c3a8030833c9c10ba6ac01a011a48deeade640",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111000202",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "b26b9108350152e12bf3fe90fbb97d44cd62f37e2ec9b6c38e16d01a34282cc2",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111000220",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "9d7159a55b435a3274afdb7b8b0223ad42fd3944c0b00aaf81267720a606a5f7",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111002002",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "87be36968e3b3e369b9659e64b4bdf2992b6d82d0aa973977c7832438374163b",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111002020",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "60c4e68ba8963b4cdd1381bce919d7a38a0ed6e7330ffa769d73ee726e719713",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111002200",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "54ff99f4236727b3538c32a0a2c99e32f2c9a3459444b354a7ecd6062abb63f4",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111020002",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "75cfefa7fe54dc7c778bda3981fdf6352f588909d4a8688cee7bf6e856ecae5f",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111020020",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "9f86c633e0846c952abcd3cbed00d649b3680a0d11dda34a3ae600e14617f222",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111020200",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "e864ec037d6588046c0601200b3112262338b70f33a4d249f218b435a759512e",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111022000",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "1de20df67065d60efca13b401ce57fe533f71469776237d66713ec47bbc396e3",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111200002",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "a388b0d21b7bf7d4e8ab84b0f0e4af86edf66d6ac575ef74c3d5376e08c5cd9f",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111200020",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "1ea75102bb161555dda93b69d68936f4dd5460857a04065a300a39dd56a7f846",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111200200",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "d75edec257bbdb2d55c8a7a1a947809abb68326b4622851dc3271472af7de637",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111202000",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "8f24da908fd359177ea6ff99ff20b119c1c83ccef40ee22c333f50b04a5da4bc",
+      "batch_token_id": 72
+    },
+    {
+      "board": "111220000",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "1e15c9ded70f9e97f7b25f3920bbd5025e2b535abdc51c919c50f7471e66357f",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112000200",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "395d02bf7f60d83ae65f1a344c96b451a6cebad2a5bd5842d632f4bc8fc953a9",
+      "batch_token_id": 36
+    },
+    {
+      "board": "112010202",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "379b998a8f0e551ab9faf9cfc29611de9ac6384eb619aa1baea5efdf64e6d8c4",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112010212",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "08ed00a08442d2bec7cdfbc628fbedcd2371d9a65199f7d76bae825bb5d15f78",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112010220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "4f9156ba8414c056dc25c885397847c8d17a0d58d3c10e787299540cf80c4f15",
+      "batch_token_id": 40
+    },
+    {
+      "board": "112010221",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "af840defddc1b63deb39f30ea40ec66809b04ed7591f3b49c1e24218a8d8ebe9",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112012200",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "8f4e91a7761bb7d131049596195be6ccd9946b7fd908d818c768153c3d3eda3c",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112012210",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "0eb56348d90d7288614bf6c82110726987f650a373c5745c12e2be76c7955532",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112020000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "b7d9d991e26cc50961a78bea39e3d65b3478cc27737e2763ba6ff0fc2b33bd9a",
+      "batch_token_id": 38
+    },
+    {
+      "board": "112020001",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "55e352a545eb60ed6940d0a3b25ea00b5a8f0c8c274dd1b64c3d66ce20698ca2",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112020010",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "10fcad061830abb9fbdee4c2e0c02da432636d30196c301f73c3058876cdf9fb",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112020100",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "3ffccf66bcad475972aa4dd1062380952706b3158b4bbc37988c1400adab2019",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112020102",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "66fef3ff49f8a89b1004829417cd420c2ab3bad78326afe78245585f487294c5",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112020120",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "2cf0c332320791182fa8eb35ce08d8f08ac5f4747b0ca40d5fefdc362b2f7836",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112021000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "a9bfd0c4f817b1db0d5abec06cb4a2c57a51a6e2076f52424ae59978392912ba",
+      "batch_token_id": 38
+    },
+    {
+      "board": "112021200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "58e70b55bddedc0e061334061f3c3eafb5ea30d11f0399e32864c1b1106d0ae4",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112022100",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "cb96741ca2fbcf40acbd205b35556a2a0b94e8a5b5b3f40a4c92cbcd70e7565a",
+      "batch_token_id": 35
+    },
+    {
+      "board": "112120000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "875e0f633ce295a5225b054c195bf87b735fa43d5e0165f3447308d8a78a540d",
+      "batch_token_id": 38
+    },
+    {
+      "board": "112120102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "397826db7b269d8aefb73c92cb4f80ff65208deb86bf7215d395aec1082f08e3",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112120120",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "ed8e3096baa5d3ffa1efa1567a26a2adff1aab7689064120695a91ec2d31caf6",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112120200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5dfb3912baf86cbffd9c95af0bdf2fa363dc0ee879dc8a217d8675bfa4f111ce",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112122100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "684983cc24742ea7fc223a3062a09d1a8b9606817ddb5be5100540bdb4d75842",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112200000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "8a8d55b9f78a8394dbd773d2d3e4dae51a980fc9628ad0ff388982efbfaee91f",
+      "batch_token_id": 36
+    },
+    {
+      "board": "112201000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "a8b3e8f38f7962265961b28bd8871c7073b5be50db64de650582e13203607002",
+      "batch_token_id": 36
+    },
+    {
+      "board": "112201201",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "465fb8b801f0f59728067b88f32a6907218efa4bcbbc41488c2c0102c8e067f3",
+      "batch_token_id": 36
+    },
+    {
+      "board": "112210002",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "568d7eae0732f1e359792bb0146712cb05fa433e87f0e3e2a0f5f6f0313034cf",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112210012",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "9804d6efbca31106d0c84870f37bb6a564db462e8f2a56d634263007b9da32cf",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112210020",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "07a3bfa1c95e08a633a813a6b3594aa93e8cb655bde4aa7276077a84eafa1f4c",
+      "batch_token_id": 40
+    },
+    {
+      "board": "112210021",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "e9a0ea2b7fa19e22bb5b863e4d7c1a2ded7aaa87bd72ee1a8dbda2875b438546",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112210200",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "40eb738f2164cfa4c7e7d6f9d8347cd152761005ebdf072446d0f85197ad16d3",
+      "batch_token_id": 37
+    },
+    {
+      "board": "112211002",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "0331c8ee079e2b1d082f2306c6b777293c81cb132989c179cf9ccd19a58ac16b",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112211020",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "8bee1eb1e4214ade121603c4c3bc1510589de7b197143f3cdff28f96f908899b",
+      "batch_token_id": 40
+    },
+    {
+      "board": "112211122",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "248f91491b7291c63ca31439d8d06095b345f097c3a30e9416285f06bbdb33e4",
+      "batch_token_id": 45
+    },
+    {
+      "board": "112211202",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "fa2aad60b9bcf1cdaf0e1cbd6cad03699f5b4b5aff76ea9094a44c1b5d3c8172",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112211212",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "8628de59a5f9aa7d7a59080974d5a7e4648656e739075d12d2a768b10bdb78c0",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112211220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "6396be30ec3561d0947e66db77022b25f79557630e0ac948a8f52b9aa6e83d13",
+      "batch_token_id": 40
+    },
+    {
+      "board": "112211221",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "64fc43ff5065b3fb9a4b1413ff0f2f9745d18c62701fd1e6994eceb758e70df8",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112212000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "7dde4876746e36e5b2e553b7cb868c519630d09186ff5eba92eecdf76016ef9e",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112212010",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "c5402b791bd3930e4f9bd8cab3f6189ba327abbe08a1b878352284c4d1ef97d7",
+      "batch_token_id": 72
+    },
+    {
+      "board": "112220011",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "b9d067a98a5b4b3bf120b7f97cf6f5b4665fc128e85b0561f23b6580151703d1",
+      "batch_token_id": 37
+    },
+    {
+      "board": "112220100",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "86269ab6bec9909d47ac28e25fa3d80257cb099be4713204fc889de3be623dc9",
+      "batch_token_id": 37
+    },
+    {
+      "board": "112220101",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "637d70ab814651a628329892b41468ae4b2cd343832ef1ab5614af03cc8b1d50",
+      "batch_token_id": 37
+    },
+    {
+      "board": "112220110",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "face0e1e5aac32c6c1d0c8ce3a871fc94074acc13ec4a31c936b74e63bb28d71",
+      "batch_token_id": 37
+    },
+    {
+      "board": "112221001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3c8f6aa89baa04c7a4c9b472fc3b451f5f3ed1895c04c143156d67c0cb30ed77",
+      "batch_token_id": 38
+    },
+    {
+      "board": "112221010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "2336c4a475332dccdd3e5f7f3b6032b129fbd83e8177b70d5d6f409c1f5f8527",
+      "batch_token_id": 38
+    },
+    {
+      "board": "112221100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "8a6958fbeaef26745ba2cefe31411d475ef0c942cee07259131d80bdc96e60ee",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112221102",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "40bc338b47fcbfba7d0cfdad00edc30ef7d2b6655e5584d057dcca3e9ca54ec8",
+      "batch_token_id": 39
+    },
+    {
+      "board": "112221112",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "4d88c8b91ec16677acd837f4be03d83a4908beb4a337155033fd10d457d68813",
+      "batch_token_id": 45
+    },
+    {
+      "board": "112221120",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "2d0e89fcc45bd59a496e651cb71ccf9f61eff51a9bc51977ba9ddac447462513",
+      "batch_token_id": 40
+    },
+    {
+      "board": "112221121",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "0f9d4a028bf44d4f51796434e83832ece0aed9408706173ef45c24a4358fa7c1",
+      "batch_token_id": 45
+    },
+    {
+      "board": "112221201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "ae5a28f07842ab3d97ab3677e0d657cc64ad45eee973c38ddfb9160624523851",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112221210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "79169265b71406ee18ddfe977b0e7731eacf6573517209438f11d2541e503296",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112222011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3d501fd0125412f9a0e56c3f2c9871b9d557d69d8bda02d012cb56daf08b5f45",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112222101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f5ae978bd2cf409b30c3f5e18863120ba566b2a44548963a3ff7d671423679c7",
+      "batch_token_id": 63
+    },
+    {
+      "board": "112222110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "e56d7fb94e5ad0a871735373e27708dc96d2da6e230d8767e4444c2cb6a19b22",
+      "batch_token_id": 63
+    },
+    {
+      "board": "120000000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "5bc42d856cb503d50ec4a52b5d0ca6c8abd121009f187dd6d11435f5c9b8d994",
+      "batch_token_id": 35
+    },
+    {
+      "board": "120000010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "aee09ec5b3a4071c4a7899ebdaca98c448eb016005a295dee918397c232df3e1",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120000112",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "ae06e1525f81a031b4867a115548b35100b0d51c2950dd90506219ba60d37b9e",
+      "batch_token_id": 35
+    },
+    {
+      "board": "120000211",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "3fdcb5cf88e9822eaffb42f66dba565f171021a71dba87e1ac195f3c0ed6dc33",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120001210",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "1db472f9ff773c0bb4186776e794d57f835d5f13949bb801e8ddac1ae2005eeb",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120010210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "e449b75d8db0bb4b7dcdc2f4542404fab39c4e44b76651e2a763b8d24a03573e",
+      "batch_token_id": 40
+    },
+    {
+      "board": "120011212",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "be54a1e87cb0966687053c6a6a1cd149be5d24b409217100ca5fd1e362e72d0d",
+      "batch_token_id": 35
+    },
+    {
+      "board": "120020011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "c78a5b2a45e20b3e146fcf33c1e6191d8f67c308503279b9bde0ea27428aff15",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120020101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "a5cfbdab64b70e9210358842414a28159d4b8b348ac1b28621f28057a681288c",
+      "batch_token_id": 39
+    },
+    {
+      "board": "120020121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "67bdd033469a6962bb2ecdfc9bdd872ba97ca6403a946c039f54843fceabd1ed",
+      "batch_token_id": 63
+    },
+    {
+      "board": "120021001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "d7b1f192e06aa9d8f013134f720bf479f7f647ce4a738f3acfdd74f3ff211637",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120021010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "988ce3d28e7a64baa8698edb63ff074d63ca6612e1b9e9e5fe0cd161eb6de92d",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120021100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "6844fe7081c61a8fabf8ff9a5d4977f53cc56ef225a031de4294d1a6c6009e84",
+      "batch_token_id": 39
+    },
+    {
+      "board": "120021112",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "453c8eff4d35d1900f56f5eac33c4469676a6da4bb6544ca336f0e2423f2cd50",
+      "batch_token_id": 35
+    },
+    {
+      "board": "120021120",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "ae9209289652b4e96dd70f5d3abc8b0ab01bd5177697813f23754cb90b416284",
+      "batch_token_id": 63
+    },
+    {
+      "board": "120021211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "2f5f214138d27a4300ce324f1e9857e9d170cc403738f204cad743a479f20635",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120100002",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "55a4573bcbc1c1bf6b55d95b3e1811ab8909a79d4715520094fb906136034e6a",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120100020",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "716c57ff9fc765822e3b6a3d7ca84b38d0a1b36a65156445ccb77ff6be6f77c8",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120100200",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "a088bd4ab6e83a2146e3507a3a83b28835111d2e9207043eebb8f9e8c1e0b877",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120100210",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "27dea2da55d3db5b6c97996b99d14e19f3bf8363e05473407d1bd7c8cff94357",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120102000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "6001c53153f23b261d25b44692f3e3f620da0b8c8ba12c4a46563ed5794c043a",
+      "batch_token_id": 36
+    },
+    {
+      "board": "120110022",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "b2904938d3fd9d7ed69caf17f8dd6a39321972ccbff06749233407d0e068e90d",
+      "batch_token_id": 37
+    },
+    {
+      "board": "120110202",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "2b42b03b28ead9932aba69b3eb2a7b0195c7cb60d2b4ac5c749ed6ebba41241a",
+      "batch_token_id": 37
+    },
+    {
+      "board": "120110212",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "e6dc04d6c0d8b7167b9ef95c4daa3533fec302a3711c4b51827da4a21493ad2c",
+      "batch_token_id": 37
+    },
+    {
+      "board": "120110220",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "d9f8f6eced17d81557dc9723728be9667bac4c1fa62ae1e25b472286663abfce",
+      "batch_token_id": 37
+    },
+    {
+      "board": "120111022",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "b36ec5904af55dd23a312aac70dccea842a1539f6fc6f04de3c737408c5e0c13",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120111202",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "e79f1bdabf4268c12d66267d72d25379641450d9fb40ba9726fd30c2c22f0380",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120111220",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "c99d041e19a4d158d6fc1d33b24c2d493c6498341adfdb779651c28eafffc912",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120112002",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "bc8a9ac79f8c7d95ea6a9a99ed4690c6cc3dff317db1f38f7bc18b6cfd71bf07",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120112020",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "6eb2771f0ca24c19d798ccf332db74218add9406ca10cea4692a4e7de915436b",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120112102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "f0653dbede9241a7abf4ae38d73686bdb3fc5fc874fee1abb1ce552bc5535406",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120112200",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "ddcbd934a8e03b9240b44aeb72390bafac90914ca6aaa4d698d5373e54126f68",
+      "batch_token_id": 40
+    },
+    {
+      "board": "120112201",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "3f2d6b275c4f6d117923a889d6c322094959f9ddb3341245d4fb3041b40af978",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120112210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "8210c8f261ffd6fce78dc8f7b88fbf2a7fdbc893227545ea7428da8511bfa21c",
+      "batch_token_id": 40
+    },
+    {
+      "board": "120120000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3c3d9c1981c4c78893cf620966da9271480b40f6b871624378a691de535aa64b",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120120001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "bc6a2446b79096916414564208b06c1c48750f564cd0d2c126dcbe2701630ecd",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120120100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "c944ec4a929ca731873701fdebdc90786363c8e8b445843b43cd3f2d1ef7f5af",
+      "batch_token_id": 72
+    },
+    {
+      "board": "120120211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "e99b7d34a3a822e008b8ed0c6041408803259cee4a31f2ccbcc2f1d317589f10",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120121000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3b84ca3b11667528686c60c5ac79a98d07c194821e2520a6b39b386cf0cf103f",
+      "batch_token_id": 38
+    },
+    {
+      "board": "120121201",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "73782925a568a25fb6675726bf6df4c2303a885b169f35211d81b4b9a8cd55b2",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120121210",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "14e887a8fbc1a25b3ca153f519e06529728bfdd4eca02c2d7f19a2f500858274",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120201112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "7beaa6af79a868565528d1c1d47f1a3149049fe30f41f95e14378d30c3f70c79",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120210112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ce86982cb2985118f1187d3b261daf0ec4d780b4dd55e72669a513abfa52f040",
+      "batch_token_id": 34
+    },
+    {
+      "board": "120211210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "ab6cdcdc38250399bdb5f4d9b5a8f40b56eff907c1628c8db4ac9e82749f80e7",
+      "batch_token_id": 40
+    },
+    {
+      "board": "120221101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "2d925c32f5551059fc69061d7ffd64f56c89889fd3390ee42add183363b7202b",
+      "batch_token_id": 39
+    },
+    {
+      "board": "120221110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "8f60953ae47575442ce61373be3f8d61de750a01186b050a8c81e87c6a232fb7",
+      "batch_token_id": 40
+    },
+    {
+      "board": "120221121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "94e51ab7ce3a4403f9334885881a5bb6bb8ac221c8dbd2e999aa07cb2a35a295",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121000002",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3f704fea7d9978f83a2506b2df944513a311dc1d2c49888919d5f88c306c0c25",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121000020",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "4ca2edde61ced9305d7b769cefa5e767d03b7620d173a521a4f0ea0f0215c6c1",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121000122",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "5b57d8929af1a6b0498d82ca48f3aec7ab5b0513f722553dddf4fd31e3c3374e",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121000210",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "fb985464c0e5bad05950ca175e78f5c6ab89c25242286abe4a31f40c8f6c8059",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121001212",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "4ca636300599f0b7c1487d119c4a371e70baec7a45dd09c07b61d7d2d35e255f",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121002000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "d8a209d9da99ebe51796036fe4519800c8ddfdf334b664cc3039b247587d1287",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121002102",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "bae665f0b87f59e1231c2a883706df4751131b5f2e19a2ee4fb06bb12eaf2ba6",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121002211",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "cb89de23d719286ccb5a9df57dc56ca7da70b0d17251c4d238bfe0d9ac3c1467",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121010022",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "ba5b393feafc66f45d48de48ca6f7c0661cdc84764806e1728e94230898eebed",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121010122",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "e683da59e6aef3c332755d83f8331bcb6b6b25e91047365623392f345219cd99",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121010212",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "ceaf303b3d7ec455d4b0cca012428afa6945d801a34998da274d2083a5cd0eca",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121010220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "8eddbec61ebf602ac719b15e72bc5ae4190c8bb32b5af5fd5cfd839953f52128",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121010221",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "135ac9209b34f65a5d4cf164078266d5d1cf1ecc2f2419237161716d58924374",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121012002",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "2bf5d53dbc57b09e2588939a7dabada62507cfef8019836ab3255b50972b571d",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121012020",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "db07109e0b3a27614dcdff5f3e7b667660cc520d37b0deb10ba6f7fe74f0e694",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121012102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "fa36dd230b99746a5082f9536baa6c25d9756cdc6979d9fb1d677e0ada90cb80",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121012200",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "f68ef444dcd047d2b1add450df0219a17844b7927f237229e540242b4085ebe4",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121012201",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "022cb097a0124d538ae8f4b44df40cb7edbacdf60e6c6a10b3773f63d623c3c6",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121020001",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "2ae6b996840a4ef5dee87494423bca9ca2e6da99ba74c8e43d9a7acdc5defba0",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121020010",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "43bce011515ce75c695140bf3b5a7fef69878cbd0916786bc034089f4ae3e043",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121020100",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "622d8f2a1802975e68213d6b016f40be9504b74f8a7f2c44cd1c6bb6e8adc19c",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121020102",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "ee8a53ba5819ca7b847356e8e461c777ce8b1d18089ba14f0efac710be55cf31",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121020112",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "9094ea40a36e6e9b03b00456cb0bda2bc5084f477ffd35006dff608c31cb6347",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121020211",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "cb7caefe1ac9dabb68d973ebe3e91b884c8f7751c2219e0763d8c57f4bbaf3ab",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121021000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "539e90fd34f95f069ec5b94e48b4dc4a604d92f0ac29ba6814dae8bfc57f1a1c",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121021012",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "29fbaf9db4356280b09fa9cf61e62073cb4eb3f517f05b284388bac06ea808fb",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121021020",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "0b8cb2fde5ec69cdb1b7226bca644bd5ad69276d49e954b6448d5fd257ea7b0a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121021102",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "798c55d6be2d2dab28d0098966fc34d894fc4de95f8f34ede0ac046e461a30c2",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121021122",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f8261b3dda5a9119190312edb4e6a78e876684abd5fe7365aec1cc05edb218ec",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121021210",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "e53358d346b7fbc287c6cfaeb88eb6aa0c5fc320225abcfae8249be51fd89d2e",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121022011",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "506033d91c30f2d704f421239970fa4b62f9dceabe57acf3080ecbd8ce78051b",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121022101",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "efbe057c1c4e5ed2d20a2a89dec5f98a10be5f1cb40bd03acb6c7c3835e68daf",
+      "batch_token_id": 35
+    },
+    {
+      "board": "121100122",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "6635420e48d2c678dc2aa278d6a8f71e12a155721092b5e7bfbeb403d3b6853c",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121102102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "effcfec2ad96d5ed5101c732018903613c6d1a803e3c53010a8adb3006a684f3",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121112022",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "f72d2050707cc91b69316d4dec8a1821b66e10dbb11b0cccee149faba2c0e84f",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121112122",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "12f5b4ed0f46c2f1da841fa0e8a65053c8dec84786a8c9418dd8ea2d4ee4401e",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121112212",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "70de31ae76d8ead105004a52c7bdcced352447da8578e26583d1b49d8d83479c",
+      "batch_token_id": 45
+    },
+    {
+      "board": "121112220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "174310b84dbed1bb2011c974c91c6adfbf06aedcb1ea1d127b14159480f242b4",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121112221",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "5703c63b70afe6d600efb3fd7cb867ffcc95a3a6cc028a9b530a14ddc31b82b4",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121120000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "88d9d8b136eff9c852df7520110a45705e221ffc77a1635d24f28ef754d7b10f",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121120020",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8cb424e2ac45a1af3cb291cea61d9bd315558fe58fcd09a5ffa35ae611b13fb8",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121120102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "0c999e9e6bbbde281f23ec41ea670dfc854bd441819dbd4ce7c723f6ad94c299",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121120201",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "d214d0554cea721630fbd7495706ad0bf16a4bada12e1d9716e8f91df44c3a21",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121120210",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "b531b2dfc90b713ef9f418696ab3ae58bc0db9dd774c55c53dab8fb3e275e93e",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121120221",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8d54b0b8803956c9a9996c38d1f17bdf13ff85171307d1e54ca164ab26821635",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121121002",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "45bbdd3f74c01bb46c17bb9a9cc0cbb7ba5e2a6229d94130b506dddf58ee205b",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121121022",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "24c54aa58cbf9f5c1c87bbef82e4fb8341f727521bec14672387a8e0d94ed987",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121121200",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "ceefd856b6f6f3c9a9a02fd29468f3332c95d8ef5441778107ecdcfce4928cc5",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121121212",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "86aede0ceb1fda5469fcc633fba8ba2a3e91a99d8aa4f8fa6f2c4989ef6c6d7f",
+      "batch_token_id": 45
+    },
+    {
+      "board": "121121220",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c99acb0d578cdddc7a08fbd0e36dac7c4bb590c62252532857cb0d84b4289990",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121122001",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "fc164747615aff49e013ca2828cf2609e22abc713798d08ef41e3f27c671085a",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121122021",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "04ea2a9f90b5b4608892f9c68da1e8787bd1844baa1ca64120bbc8cf8e98fe30",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121122211",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "9e8f19b8b99551a090ed79ccb2f674a64aa60995957fcd0bd68ed5f356900b5e",
+      "batch_token_id": 45
+    },
+    {
+      "board": "121200102",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "8f4ebb55c884540ea3fef9fe24ad5d690f6f159c3161ca0ad0a52d1ceed0eb0f",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121200112",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "1e8dc7aeef3282fc1331f360072dd9ef8414ef723d56037abcb1153b3e96ec37",
+      "batch_token_id": 36
+    },
+    {
+      "board": "121210020",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "5ab3c1a1827b694af2a168421576f49397b041d072b48a3501efe92233b98337",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121210102",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "d8343c08643a35841aa6f75d724eb17a48ee5650657c2f6b57528da5fe21eebb",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121211022",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "76488a25b95d69ad4d5891b29ee8a64f025a5827977dbcd35dc0be19b793c332",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121211122",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "66b671402954455faac4044ead82c805c11b63f8298ec9a3179d31ae3601899e",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121211212",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "9898dcc225916f96b10c339cc243ebf15f51e89ef4df3b199d4d7714f499eff7",
+      "batch_token_id": 45
+    },
+    {
+      "board": "121211220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "8898b8e88f1254f56bb6693bf728ad55ed1680994ab9bb6d43ceee41e7fc1601",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121211221",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "046aeccb10aaee8b54c25edb8d6544c4027e36e45d1615eea3205ba13197d14a",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121212000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "71aa11f00caeaaa8875b9d8919a328c03b0cdb1c471c2736cd67d509ce1c203e",
+      "batch_token_id": 38
+    },
+    {
+      "board": "121212100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "fa6ee0db95c4d515d88edc68c14a096347475db0306dc17ab6751af8581a8af7",
+      "batch_token_id": 72
+    },
+    {
+      "board": "121220011",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "9bd80039750c93e31c6bc36d7faa4b5e0c3cd27ba4608acae23c2edae2b72530",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121220101",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "6b010d33fc84c2e92cac64031078d13f108b55c064129a78dcf5511bbfc5ab17",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121220110",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "ff6ed72b84c99bc51e873a75775c5c77b3c78fba70be9b433c2578ba76d82198",
+      "batch_token_id": 37
+    },
+    {
+      "board": "121221010",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "e60c4aa0a8ff1f3b9e0315c83ff1ab4b1058223fdd55834f91f802d00e3e56b1",
+      "batch_token_id": 40
+    },
+    {
+      "board": "121221100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "7c74c0c1d7f82ee89eea4c2c13dae061abf2970795972667be5789a2f5231624",
+      "batch_token_id": 39
+    },
+    {
+      "board": "121221112",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "d7ae15ce82d8a4773e28a1fa4810023ef5e7fa6cea4e56a9d8be2d83971f046a",
+      "batch_token_id": 45
+    },
+    {
+      "board": "121221120",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "cb83f8bf79722e5fb4acde8ebab7b505bbab1ae77b8635c86929a968896c33da",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121222011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "77aa583010c6d3333209b64d39eba212f7411d23b9b68f75f94b2ca66b467248",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121222101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5753b439631d05e4061b46090e7e2e777ae7fe842bdadb9cfeff04781bd2f6a6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "121222110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d858a2d01f67f62aba84fd3457bdd7ea008cd3e7624a4855269420965fff6d0c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122001211",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "9d487c60c47c7456b2809ee5c7b5b13bdd79a35dfa6847774e9d187eda559614",
+      "batch_token_id": 36
+    },
+    {
+      "board": "122010112",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "fb7b16de9bf4564f05095989943b48041a066b6a9246d9c94bbcae6cc1212fff",
+      "batch_token_id": 37
+    },
+    {
+      "board": "122012112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "015183fe7cde6c8921558da3b53410617be1bce6bc43c43db819f639b97ac702",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122021011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "6a84a7a89b769cb382b75d20c5b8402055e56ab288c4cabf1a063b5c2b6a3680",
+      "batch_token_id": 38
+    },
+    {
+      "board": "122021101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "7f234a1a77193cdfccebbc8423fe0513fa144ba93dccaf80054a8427cd6f2e79",
+      "batch_token_id": 39
+    },
+    {
+      "board": "122021121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d12b79946dae67f7a7d23e2f0bfdf086c705a0e7fc2f8cdc3543900da9e09cea",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122021211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "06902fb6091ea72b61b915d6087d2b8b7e5b7773f48be666fba9f1e0e629bedf",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122100000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "aceadd99a3ad3e82fe8fc2eb22cd9ef799cbaf16031e2ed58ea18715f928aaec",
+      "batch_token_id": 36
+    },
+    {
+      "board": "122100211",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "4d7623c1126ff22b50a41f150ba1b59f5886d9b44217a512791ea2909e719cfb",
+      "batch_token_id": 36
+    },
+    {
+      "board": "122101002",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "f59aef756da9d8d81d3bbf264eee641815ce5d28f42592485d114f7f3ef6b87a",
+      "batch_token_id": 36
+    },
+    {
+      "board": "122110002",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "7ca3088d795219e7f38babc20213ba6ba2336c937f7038f6851f32e76fe9469a",
+      "batch_token_id": 37
+    },
+    {
+      "board": "122110020",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "0039d45905d84fd0d25b1a2fe816e4c4204ae0d8afa0b64e2035f010866279b7",
+      "batch_token_id": 37
+    },
+    {
+      "board": "122110200",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "f0573dbcdd82f95ba66d9d027c5495178b024e9d63976c3258c30296449f2a68",
+      "batch_token_id": 37
+    },
+    {
+      "board": "122111002",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "6378581453d3786b434a6c587122b6df83f56debd1a50f2ab10139c69f4d4abb",
+      "batch_token_id": 72
+    },
+    {
+      "board": "122111020",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "1ceb27ea26dc1b52107432489b816b83c17a10814bb3237665c42ce68dbf4c98",
+      "batch_token_id": 72
+    },
+    {
+      "board": "122111200",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "3b1f6b1bffae3a3fe1f9e1fac4ffc2446559d0c8bb4058057bb507cc76eeabe4",
+      "batch_token_id": 72
+    },
+    {
+      "board": "122112000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "9daa8a23be28572f8bb1561b376410c2cfc197b9d76f9b011b148fe74ee91168",
+      "batch_token_id": 38
+    },
+    {
+      "board": "122112100",
+      "kind": "terminal",
+      "single_token_id": 72,
+      "expected_token_id": 72,
+      "single_score_sha256": "bf10152e59ab30a1ad7bdbf01c31d5d9edfc1cb7727930998799a8d7899f5f67",
+      "batch_token_id": 72
+    },
+    {
+      "board": "122120211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6d1efed2d61133cabd0bf374c53a8858bf4bb016ab89274cad91eccc4f6e13ee",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122121001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "86c90853a5693cdc3f86cd83d26f7ca256ae5196a1712e0f5ba677cd76e4217e",
+      "batch_token_id": 38
+    },
+    {
+      "board": "122121201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "2e7e368067b2da8ba688e2a4f974678db8a889f254853d1dca6764c650a77d6d",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122121210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "a35f149d0d0ddbd0b932a9b6bdf212ce66a0e01a4a472c75ff9bb915750e896f",
+      "batch_token_id": 63
+    },
+    {
+      "board": "122211010",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "7c6d67c8dc147ff2353a73c9d8c5865b5e41dc2deea974ea10519aee81db1522",
+      "batch_token_id": 40
+    },
+    {
+      "board": "122211112",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "07bd89de0cd089a07e731231f4c195da3fb53a683642866a36470680843a2741",
+      "batch_token_id": 45
+    },
+    {
+      "board": "200010001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "14df110780636d5408132015b540e7b5c0d502e40400b832ef1aee30a34c03b0",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200010010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "c828158783a12f5548cefb28daa5da650377e6633ab479969c11d98d608e7266",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200010100",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "b17dce369e760bd1b885b89b55cdf584a6f3b2c77f9d59aec123f8bbadd04f18",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200011000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "21a0a8e1a47766dca8fba51c1c40c9707cff08ced529a2e15c18b047bdb2e925",
+      "batch_token_id": 35
+    },
+    {
+      "board": "200021112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "a65bb1f56ea17746e82fe7a78b35bcf71332dae650b2a2390e3c73b31681e072",
+      "batch_token_id": 63
+    },
+    {
+      "board": "200100001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a7d6bd2375cc24a8ac1e9f3f6a2e3eba25dbdb64c8386fa6e34b8c0076fd1c56",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200100010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "b40e473e90e42a38ce242ff7f04d8fac168b7e7e59d501f6f80ba4e9d9be908a",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200100100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "280c51e711d6e167f1b2aa2ece1e804774ed228768f625806c3927b3d5a91595",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200101000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "d783357e01592779b3fd02f4df6c37a0d4db29dd0d930d8c062d4a79a506e531",
+      "batch_token_id": 36
+    },
+    {
+      "board": "200110000",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "a2d01b3b53727b3e3cefabd67687758c0358f991b64cdf299465a92e372b9816",
+      "batch_token_id": 37
+    },
+    {
+      "board": "200112001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ce03b6f90643bc4418fa7c58511dc62ca6bc2af947e19f81fdfc1223dc9c7e5f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200112010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "fbf7507ee1de6b353bd0ccc37af757935be5be86f7ed86e050b1fffbd70a25d7",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200112100",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "c7679053aa855ea0fd19bdc05546404ae396e17cfd0c49f8168d5bf75c11009a",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200120011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "0ace068def8914d911a6d7a695fe366c0a3d58e5218078bd9b97e73371755bf9",
+      "batch_token_id": 38
+    },
+    {
+      "board": "200120101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "e09084fa66097e1e7d0381f4ccb868633ad9210a8a59886da70ced94450389df",
+      "batch_token_id": 39
+    },
+    {
+      "board": "200120110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "9ade144dd059800c85185cc2e7b8f427f1974e2f70b5a6433266259e8b8442c9",
+      "batch_token_id": 40
+    },
+    {
+      "board": "200120112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d1920e121c839fbf3391661d03f659266ec86118db047d156ff1fdfc31336c14",
+      "batch_token_id": 63
+    },
+    {
+      "board": "200121001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "484218d32b0d44cc76cf80ca4be01749fc6079f95696e174be81bc64cd5d2009",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200121010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "c91f4c81d2f7e43bbe4d2ceb14a74cb4662c650ef2366b4d3d2ac2e91ffca55a",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200121100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "2a522ca3de7a539514a728c8cb94235d1739402bd62a4b7f03ddd31e2d377e9f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200121121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "d88dfd7535ae8abcf60e74f9b5d6a7fa089fac823dea28454eb5bd0d017cfbf5",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200121211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "c3b02933e244b61d525cbeb1c1b4b7c290f58ab64682023f95449b6d8a35d631",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200211001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "62f1e47e1bdf34b08e7f60758478d10f5465e96377de91c2829bbad0b86ca0b4",
+      "batch_token_id": 34
+    },
+    {
+      "board": "200211010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "296cf865334c25669408365f0cd7b99c8c5cccb17a07a7b4c3a2d8031a4d8a80",
+      "batch_token_id": 33
+    },
+    {
+      "board": "200211100",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "9c78c8cc3e3771f83a3ecaa9a0e0b2575f477cf70d4346477ba65baa8430d4a1",
+      "batch_token_id": 34
+    },
+    {
+      "board": "201010000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3cb668cc7cbb8bbe0b17fee7b49165d8046d75689df912be0ce0e59cf4ec178b",
+      "batch_token_id": 38
+    },
+    {
+      "board": "201010201",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "9ce2449b61eb78d8edc77a6ccffce4b1227767edabab7fd9fdef0822e96b7b9d",
+      "batch_token_id": 35
+    },
+    {
+      "board": "201010210",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "485793f94afb8e1d123354cc7df6476b3aa8ed95e4ef878bc759eba022257de0",
+      "batch_token_id": 35
+    },
+    {
+      "board": "201011200",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "96412e2fc17e21bebe0980a56511db839c253236811304e791874017165c1c48",
+      "batch_token_id": 35
+    },
+    {
+      "board": "201020112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "bd632752f38b88e9dce2bb9a298f8a00f46ad5f45636a8597e952adcf454ad16",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201021012",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "2182924e98feb0e2185d88a9b91bbb09f01c801c13946b0e636830d9a4d4b760",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201021102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "38ff0b126f798ea0a1df4f9990ff9f55c3dc585e3d93bd6912ac72a97d794b74",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201100000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "f3ccb22d81535a02160615bfb13c40b94cb57e5954e4473ffe8db12d3994ace5",
+      "batch_token_id": 36
+    },
+    {
+      "board": "201110200",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "c4e1d1f35fec0e1ac2d8f8b8a7884e6b582b16e82fec3fcaad0f52c91fa94309",
+      "batch_token_id": 37
+    },
+    {
+      "board": "201112000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "3809dd9878c760736ce6322617b82f58bc6dfac17a1708a44c56e698432786e2",
+      "batch_token_id": 38
+    },
+    {
+      "board": "201112201",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "4abd1add5a4e7231a99bafd01ec48dc9dfa0d5f7d3e4e10b76748aa30437064c",
+      "batch_token_id": 33
+    },
+    {
+      "board": "201112210",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "097d7c02f0e8331ae0e43ce51dad26b5427b5bb19c84c029602befa1de0c5a84",
+      "batch_token_id": 33
+    },
+    {
+      "board": "201120001",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "44b4f0c6ab17f4c752ae8f5525e6f213fecba153cecdf8a31d1d120630768d2b",
+      "batch_token_id": 37
+    },
+    {
+      "board": "201120010",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "e792c030f2558b6c7c09b7b32eec7ffd6fa6f9a22ad163c71357bbbfb2732583",
+      "batch_token_id": 40
+    },
+    {
+      "board": "201120012",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "fccab4a8dbe21554fb3a71a38bd7efdf57736578084431dadffd867361edba61",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201120100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "f605e8f665a197e8d9d1904c0f12d2f7ce276dace353148d2df68c764ac527d4",
+      "batch_token_id": 33
+    },
+    {
+      "board": "201120121",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "fac66a9f4b7b94ac049f0610ed7f33e98359c21114dc671996ccad9e2503c09e",
+      "batch_token_id": 33
+    },
+    {
+      "board": "201120211",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "9f8f5c5ca119ddce5c507d325d909da56e0fe918483ec59e4920fa7b91d71495",
+      "batch_token_id": 37
+    },
+    {
+      "board": "201121000",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "33784f8b2f3efdff7a549465dbff6439b25e0eb6fdd3d4067a5dd05d9b30d2d4",
+      "batch_token_id": 40
+    },
+    {
+      "board": "201121002",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c59a104c8a64e0fd00fb8454ab496bdca777df9f80d31a0889465793830251df",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201122011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "aa72b31b987b31aa2c477b558175ac62d8f5b86ad4b054454259afba414812b1",
+      "batch_token_id": 38
+    },
+    {
+      "board": "201122101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "ae73c31c0385da51b1415426ccb1f4c96436c9af361a40da7e45cc5bf059a1f3",
+      "batch_token_id": 39
+    },
+    {
+      "board": "201210201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "e7c5a3ccb2c480e9355f573c9eb3d4698fc8be73eefca53be125c72752179ac6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201210210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "1e9d89b672fea45ce4672c743dd37c069a1ce2587fff712a45aa5b4ebf65c5bb",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201211000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "0e08b092eeeb6189c39a14f46816682747c218fcbd5d13b982d879ec28355b86",
+      "batch_token_id": 38
+    },
+    {
+      "board": "201211200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f25b0d1f2a9f77195503951675d51c63cb4a0c4246c6a1f42fe9f462af11faf8",
+      "batch_token_id": 63
+    },
+    {
+      "board": "201221112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "84c335cb523ed10f28cc197890511b03135afdeb6556e8a3160574c60c96670a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "202001011",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "a1ebd6201f8d464f1ab3a0076e4561e3204ec641d5c35bd8dc325e8633a8b2af",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202001101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "2bd4c876c89b6d439b683b02c852f3516c10d8e0b03515d1aa53fac9044bc467",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202001110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "e8df14082d37aa9c83c17fb0a5c9fbc57bcd93aba61817f8662c9bbf7b51ff7f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202010011",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "3193167c7874f3fbd2af64d03d58f8cdf0febc587cf64016eb5ffda36c9ce00e",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202010101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "bcb896f41a90c378f9b99a528b1e8ed0724de4b478e675ac5292c3c7c40a25a9",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202010110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "ec5dc5b5cdf8709fe5cc974245d61def0d4fa925be93dbfe3f8b6adf4dd44855",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202011001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "700fbe001519df84808fb59960e45695e8650307970920343a197ae9c97ecc2a",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202011010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "08d62f13cb683425368aa58bddc46636b981f5ad915bc671e61d8cefdfc4986d",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202011100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "f7219c470b3e34e50fce7ad3500c33ad5b9ef8346a8016c0d4128e7d80aaed64",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202100011",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "19fe26aa6f592455788a64717616ad6becd75a33d280789f2e76bed42585b657",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202100101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "d6f6d0775133c46f3d7e486bcb0aa8cbb05f1359236689dbc91bd9bccc8db21b",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202100110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "a97f446c8534cb29b73a21dc828ca72f3f7175a566e6d65c5d05966187ae9b5f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202101001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "0f5ead78a403ab971340c60075f1c69e407f54c6b77e299c6f1989ffa2003cc6",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202101010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "bbd12598020150ed433d65614666736882b6bb430c56a13cdd1ba5cf1d01857f",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202101100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "871c7955d546c19eff3d1d81d6ef508f1eff93582621a99b72fcfd94113e4a24",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202110001",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "26122d80548bd839e324fb19aa6bc594dd7caf02d41b52d6605538c8d68b00eb",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202110010",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "d63ac7a0a2ca034fdf8e2314f790f4d4fb6e466b8c5c593eae547023ae1096c5",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202110100",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "75d96ddaec7ca18faf5fbc2090b5bbd9219bced2f136a3b624b49c2f41aedbeb",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202112101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "286fce69307a79a4bc5cfca94e58675e2a729a0bbade3f0b256bcdddc0803436",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202112110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "db814f15e7aee471c90c975369f223e8f5c2baecf7b16a084f2ff807269efaa8",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202121011",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "620d9f65efb248d18b88ce472350a65f3cacbeda6c059057a829a168a7f7f4e3",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202121101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "3bde8bd54adf1a963072ab26826471fc508fbb033110a97352de523d46c11f6b",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202121110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "fee2f6454958748b03b8e2b7718fe562173cb25b2fd80f12c81b312d65e07844",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202121211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "be5fc704c153e59491515b262850fe4a9455ac52230b97c461d4db77dd6ef23b",
+      "batch_token_id": 63
+    },
+    {
+      "board": "202211011",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "5e3b2673e2fb1416bb3593124f7792d7ca188a4b8ad9223384eced5343b38013",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202211101",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "41e795813671ee1a7bd1020f629868727613b432d88f978f9d1a24be97487333",
+      "batch_token_id": 33
+    },
+    {
+      "board": "202211110",
+      "kind": "AI-turn",
+      "single_token_id": 33,
+      "expected_token_id": 33,
+      "single_score_sha256": "f3444965a45b85f8b86ede67410899a434cd317e69c89fbf6b0be7f341bb1790",
+      "batch_token_id": 33
+    },
+    {
+      "board": "210000001",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "095ec45ef9099e16d94b0a3557ed9d9952bad100810ca3d4ac73e5dfc1c864f0",
+      "batch_token_id": 36
+    },
+    {
+      "board": "210000010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "24ca2cd7b68913d942fa30192d7ac001403e801586645051c99490155200b90b",
+      "batch_token_id": 36
+    },
+    {
+      "board": "210000100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "29fedbd4d879e5539a354656d604ab5c94a97e44e8011c9bc0639d09497ab5b7",
+      "batch_token_id": 36
+    },
+    {
+      "board": "210001000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "1d8990f8e5b0c0fc15df2ccb054aef95e94e4ce78bc3c9587b8e430718ad1909",
+      "batch_token_id": 38
+    },
+    {
+      "board": "210001201",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "bfe390f0d2fcb256864ea30b6a323894bcdf1f77789e7740f305da4d89a07ffe",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210001210",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "8cb9abd3fc372cbaa920056eccf365dba35aeb630b851ad3178caacdc7f1fec5",
+      "batch_token_id": 35
+    },
+    {
+      "board": "210010000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "6df0a86a2ca18e5f2d6257158c809ac8acc1cede19311e9ba1c9c70577640ddd",
+      "batch_token_id": 39
+    },
+    {
+      "board": "210010021",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "389773100dee606b736f04dfda118fa8241101824ef5e250aab6630cb0b3b0fd",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210010120",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ae3f70bceba6ed9cdd910606f2fabb91f154460e027d2f1b5f1604e10f208b09",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210011020",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "1abcc00d1385fb3c8a374797c1aab65bdf99d94a42af46c9d8ab0cfb83a32c06",
+      "batch_token_id": 35
+    },
+    {
+      "board": "210011200",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "e284bfdf6170e4452a89d2b035fd6a48c28a53f6b42f25703a7928e8130ac7f2",
+      "batch_token_id": 35
+    },
+    {
+      "board": "210020011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "14df6a982d330c089aed4af1852b8aac503ea2735039e1ad0fa223f5d046c601",
+      "batch_token_id": 38
+    },
+    {
+      "board": "210020101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "3f37ea626384173cb1534395bf8b9abbdf490879a3cccb727ac92701135c0a18",
+      "batch_token_id": 39
+    },
+    {
+      "board": "210020110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "ebff5c6036e1f37d398e28129aa78d83851d95b7855e47628cfb771a4979b7c4",
+      "batch_token_id": 40
+    },
+    {
+      "board": "210020112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3634e0d1876c4aa157e4a4024d15c68b5692aae91390e65e3e004ecef5144da4",
+      "batch_token_id": 63
+    },
+    {
+      "board": "210021001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a586474897e54db6968a1451bcfa0381de4f58b2ec2204e66981c8cbe5bf6376",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210021010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "fc705d12db061bc3922ab4cbe5a24e9a91c49dfbd76ed02c55da15091302d72b",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210021100",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "c8a829314599beda08ea4252493f81b1737f9b441a6dcace8dfbf19b4cb852f4",
+      "batch_token_id": 40
+    },
+    {
+      "board": "210021102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6afd5a07683b7e3ad7b6ed84934be45881e55d0172c8404fd93b054c18bf1da3",
+      "batch_token_id": 63
+    },
+    {
+      "board": "210021121",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a80bef975f6327a0f35e82cc9a1ec336347a171eebd7d4f6b5d44211e0b01e72",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210021211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "980c63f5c38ec327ff8b4ed989c282769d39cb78589e2f00599496088d6c35a7",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210100000",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "81ba852fe6ba2f5b10b9775372e6f89b7263fad83e7fdc81c5acfa39d329b8cb",
+      "batch_token_id": 36
+    },
+    {
+      "board": "210101200",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "d392f04cbded4806c1e5a3da0c8324b4c702c78041a9c968cbab6872f65fd0db",
+      "batch_token_id": 36
+    },
+    {
+      "board": "210110020",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "0965f0b83251d978067be9490e8604547355d883ea7ed347376d58324e24b9e6",
+      "batch_token_id": 37
+    },
+    {
+      "board": "210112000",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "448d52f102350bcedf6b7cc3c88514e46254303e76aa6eb072e442d8d46a2df7",
+      "batch_token_id": 39
+    },
+    {
+      "board": "210112021",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "fe7b9d555f21d5855919b14f5c29a702790fe7b0fcf7abcdf8a780b056cb0d02",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210112120",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "e153155e3cb0c2f2a8dd6b2a23b85b4c55b353f6ac9631052144e7359982b30b",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210120001",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "18fe55b7813d2670e775868ce539fa53a7f798377a544c6beabdc0d52c5c2ef7",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210120010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "d9e916c3dbf6dfe95439e184802d105c467e42715c5003af2782c886020c6159",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210120100",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "0a7834f894006452258aa65e557b7957b016ac1c8691eed53edcd447301e204f",
+      "batch_token_id": 40
+    },
+    {
+      "board": "210120102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "4fe7b453b7473f082da5aac40b5f895f7cd328d72010f86a0b24781a22148279",
+      "batch_token_id": 63
+    },
+    {
+      "board": "210120121",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "61c73362c7894f54ad7a5d0604651466523e716e1e40d95254f7bee5e1ecb23c",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210120211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "64fc4610de2031fb81e789be3826a657faf68978200d309dd0dbcd1dfb9f80b6",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210121000",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ea2df103fa539c9655ec00b768c67feac5a79e6f411152e8fe790cb789c3fdf0",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210121201",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "dcaf216b5c5df25ab12f26f208f6971527de639d7c67cdbbd54d5fbf94cafbef",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210121210",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "1f3b11910454ff7c1126cde692f1cb01bfa63413222afca814b6660f3b06681d",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210201210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "03a32f4519d972ff7162c595f8a1ebd28fc2b4e849677bb099afa3e6dce72d76",
+      "batch_token_id": 63
+    },
+    {
+      "board": "210211000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "ce1ebab7e22b80d969ecd1c07eca586fe1875b03a31cb4b10db53453720b129c",
+      "batch_token_id": 38
+    },
+    {
+      "board": "210211021",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "060d2c99c8c49f6c9423cb05ecc5ee86be254db79ae9f79d1bd2dc666985a139",
+      "batch_token_id": 38
+    },
+    {
+      "board": "210211120",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "e8da2c96f8b5b69fc26355ec7ce51fbba195d3d6d02bab0fa6b7dc8078a2807c",
+      "batch_token_id": 34
+    },
+    {
+      "board": "210211200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "e14a3c39c88ba338fcd4a99486d1d25a1eba497011b8d9e8dea7a768f34cd620",
+      "batch_token_id": 63
+    },
+    {
+      "board": "210211221",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "a0587d13793d346a8a1f1f0847344e07fcdf333fc470f3f292b75a0480067ad2",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211000000",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "9946d3361a954401890e33cfcaf52da070a429221867de31af8203d6e022e43d",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211001200",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "4061b42a0b8d4eea4b197ef032fcca99bb1a21f950b31fd166c3232ec5ebaac1",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211010020",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "a3f347e6bb36a0b1e0dd06f1da494ab7f459b752af1ea9bd2ccbfc935e97b8a0",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211010200",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "598e325756a2e120fe589b1c767968b41236d17fbf50e57a04eaad86c6fecfc8",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211010221",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "6082d8848bafe5b0ff6ca7958d771e940fc417fa3200cf9e38d0a1ed1106e4e6",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211011220",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "7eb691f604c5630934abbbe368693c329074800801d483c82998795189cb3b62",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211020001",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "7d112c1bc4d83eeba7432111102b14fdf3f82dfce111184696321348c54fc51f",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211020010",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "cf15740cbcacd82d26e9d43d9759c417dd7358e8706783707d9454d3c7b76682",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211020100",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "3e7f7762273336fb8d02b59cb4f19946b9ece620a1090e2ba9fdbbbd21405e99",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211020121",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "7c026403f10da69e403895886b947f9a2cc1b238735be4763ced52409937117f",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211020211",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "7d5bb7fc13b2a18fa9452df235fe7070f8c5b4f8ecf0d9fb13985658c978fe6e",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211021000",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "c088d2af90b6cefb9888eaa332d940bba75367d9a46acd03d74b0e6d11b10b4f",
+      "batch_token_id": 40
+    },
+    {
+      "board": "211021002",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8544228a8daee3a953e4f729234fafc21cf8c43096abdcbeb10ea833b940a624",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211022011",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "bb5d96b293f0d0d20e9447f8995bcdc4f49af4bd18ba4c42a87802323613b35b",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211022101",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "661f936b02ada3139d58258a7330ed324a094e31ae731bf6491b88b58e20b31c",
+      "batch_token_id": 35
+    },
+    {
+      "board": "211110220",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "ef028cb608c1167a4211d8c6413f6f965552c031058c883034d8330ffcbd8ccb",
+      "batch_token_id": 40
+    },
+    {
+      "board": "211110222",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "09486bbd21b9f7a8c8bf4854f1ae8c030a681cfb01db0613a7ab2122b4f5d2ef",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211112020",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "6a25e04c87fc6d26d6526f655118842d15e2ff9a925b4654f2e16db00783caf2",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211112200",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "1a7f109639e88e168b051740814684d974568bc86715ad9f74612cdc4227a299",
+      "batch_token_id": 39
+    },
+    {
+      "board": "211112221",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "2496479b33027268f01af57ad5571aab731767d643a51631a3d8f61d38e05cb2",
+      "batch_token_id": 45
+    },
+    {
+      "board": "211120000",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "6237c941b124719d83c1621018478660b38832dccfcb093c6f320c92ae38cfc1",
+      "batch_token_id": 40
+    },
+    {
+      "board": "211120002",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5a8b9ce189dbabb0fc54d1582e0469e7f790000789393868d50cce80fefa4460",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211121200",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "b62138954accd551f07f6d6ffed859c493345d5ef9f20739b876639b653dd814",
+      "batch_token_id": 40
+    },
+    {
+      "board": "211121202",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "0529e0dbbc313dd469c431a8a2072fc9a2e00e26b78a44348280a1c23e3f26e1",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211122001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "d46481520fab3a54379895688dd67bd4c2601d51055f5695e5e5173486e992ab",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211122121",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "318b2a457b8fdc32ed16f2202fd7c347d750edd490f5517eae1080eafa05c4b9",
+      "batch_token_id": 45
+    },
+    {
+      "board": "211122211",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "4ec0e1cd5793236de9be67c9bcb855e43b5c6fb8629c757e7a70f5899c08f975",
+      "batch_token_id": 45
+    },
+    {
+      "board": "211200001",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "7775d671409d8b8de1d2ac5849306fa50d709cea926b8d8cd9713f8b61146463",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211200010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "bdd35b11532e2aafc60d25036cbcd9394ce3564e24838ab72bdc816bc4824cf7",
+      "batch_token_id": 36
+    },
+    {
+      "board": "211200100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "b1ea0ca23ff707eb5adb1f6413af1ad1726ee1c664ab6952fb7f7e157a2cfcf1",
+      "batch_token_id": 36
+    },
+    {
+      "board": "211201000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "418612198872cba44797b12c76c74fb4ab6bdbe92123a63338c4bae1189ba515",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211201200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "7712620d958138097ad0fafb153f2d4b4d46e1ca529b37765fd5dd1752be9bec",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211202011",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "802b74ed1bc833c0cc7e56006fd2267fe331d05c3b99b8cec96c1a8276823724",
+      "batch_token_id": 36
+    },
+    {
+      "board": "211202101",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "7f41c36acedc1f5bd7b7039603056cdaa2f58181a9efaa33a9c84c464eba6fdd",
+      "batch_token_id": 36
+    },
+    {
+      "board": "211210000",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "4a801cefe323f129c3fcc80d40a098290932f6d0238b9a6af6662a58105ccac4",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211210200",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "84bc4c86b845a36f51eb027c2ba983b962619ae0e230acd557cb9b6f00c51719",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211210221",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5d3649d18b1e6da15c599354c04aed6476b35ddcd1822f17cef52f24d5c41b50",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211211020",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "e0093f02dcc9be795782775c530e0881db37988c3c191cbf1ff6d733baee35fb",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211211220",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8f227dccd2767a2b62bf254cd4b07e7ff263ddac05912ea7601b9c6a126e7bbc",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211212001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "ff7f021516190f258c14ce8b92e9774ae35ad393bc1152bd1378b7daaa036946",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211212201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3cd3379a4c25c119744b9ed5f29d624b9d1a381ea08d556628f5a1a0d8ba7607",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211220011",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "d74705b4109752b1d196925e15c41687b085b58422190eb38383cc5ec74b5686",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211220101",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "039aa8e24e0ba54ba1df9d598164aebd1b0d4637908ec821fbf170adad91f07f",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211220110",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "a6331729386c078650e64373e0c9bf7730f9e2beaf5b0ec7b10ca639079e6902",
+      "batch_token_id": 37
+    },
+    {
+      "board": "211220211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "e46ef18f5de7236e1786b1cee8f93cb7f3719dc6f7abebf599cb365abc8d879b",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211221010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "69789a884912d1e9ba703fdd471fad14fb3b6b5282b120406096ad5711fc82f9",
+      "batch_token_id": 38
+    },
+    {
+      "board": "211221012",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "a13cb3834d55d960a87aa1633b4a6c9989cb0cd557ccf4f346f2a7f8d214cba6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211221100",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "d594c43554562b32da324cac40965250a268cd81def1f8a7b4690ec9c4291696",
+      "batch_token_id": 40
+    },
+    {
+      "board": "211221102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3a33323e32568b982100c53f134f401a8ba3a776c6715ec9ab2bc3b8e117b4c3",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211221210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c3c7e25af953b3542f3c38993738a78ac4abd8e655d4163218b6f7f4024df005",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211222011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f45e954f6b39492ec1a8522bc4cbb09f769b0048ad909342b0a26aa209c8065c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211222101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6e7f16460108b3d4149c7d752291abd1433e997152ad68662d373f17fd9b971f",
+      "batch_token_id": 63
+    },
+    {
+      "board": "211222110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "69d3784de8e684240345fb44e353becb3240bae2a60355541416442cb619fb0d",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212001001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "b7412f1b895b4b8e7b97b0f09688e125da5a0cc4ad7b0ce6ff02784118d6220d",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212001010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "460aee1baac84b66f290c03b6feeb69ebe8e589d820b9d74a288390cce3ea474",
+      "batch_token_id": 36
+    },
+    {
+      "board": "212001100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "b57e042d74a74ce6ad47725cd8a0ff1eb7b1fee0805e2ba4950f0578723fb1d7",
+      "batch_token_id": 36
+    },
+    {
+      "board": "212001211",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "3b32a8656613d725d59908c996a8d1639fb849e82397ca415024a1df49e28c90",
+      "batch_token_id": 35
+    },
+    {
+      "board": "212010001",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "ef46de23f9b9d2d802b3b00d7f7db1c68c352fc14bf30593fedfd7e0a66038c3",
+      "batch_token_id": 39
+    },
+    {
+      "board": "212010100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "4ed8e42f7bbecac7edeb49843a2a760018e23c66f92f6edbcc611ce68850bb89",
+      "batch_token_id": 39
+    },
+    {
+      "board": "212010121",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "e88fb3d22fcdd49a7671ec74c368c23d5ff4c0b33e57d73de7cd18c4785955d2",
+      "batch_token_id": 35
+    },
+    {
+      "board": "212011021",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "1381820fc643bfff5d50a8fcee074f1e94e0c3c3555c34f08697f41d90ff60eb",
+      "batch_token_id": 35
+    },
+    {
+      "board": "212011120",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "834f4d1c45f9693205b4e423c84841951716c150fed52fec187017ff08f0e8e9",
+      "batch_token_id": 35
+    },
+    {
+      "board": "212011201",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "732a6fb9bf30ac144371cc812e470b01c802fa2b5c4b853b6e0f8cb4ad2bda35",
+      "batch_token_id": 35
+    },
+    {
+      "board": "212021011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "611f692ea9a42efe216776e59722c80372dd791c276086bf4ac5b483496334c6",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212021101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "c16add11a118580049e37455fd1849de3e1c7fdb75f573d9e803bd0ac7c4857d",
+      "batch_token_id": 39
+    },
+    {
+      "board": "212021110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "26b420b9f7e1764ca7636794804ce589e07063f4b7174c197392e76cff21e0c0",
+      "batch_token_id": 40
+    },
+    {
+      "board": "212021112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "7d027ce6d37c16048de5650c8d01060c41da6787b3172bd40105ce8753372002",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212021211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "54cfe6bd29934363f6233b73e80b4f5a613f52e0a91f42821c43af0402b277b1",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212100001",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "0fd5a86cfedcbf7554e72c9fb56df82cc5a63e793bc9c29da10134be64f02504",
+      "batch_token_id": 36
+    },
+    {
+      "board": "212100010",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "9d857676a3c24e7b149065e7b07778e3790df8067affb8d85f2e69e3a8a41678",
+      "batch_token_id": 36
+    },
+    {
+      "board": "212101201",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "5d2fd9c3bad1576fa41e2f2ae6d0d97e77e4cd28b2b249b50dfc00f61ae9fb77",
+      "batch_token_id": 36
+    },
+    {
+      "board": "212110021",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "79ec57b901d109d805393823f1fe077f5f9fe1b15dcc93c039276aee15f37db1",
+      "batch_token_id": 37
+    },
+    {
+      "board": "212110120",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "c95bd44f03d1156c7f953941663696efcad0b24ca6985816b83e2914fc54076f",
+      "batch_token_id": 37
+    },
+    {
+      "board": "212112100",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "b3a230823d21018b369876fb95db38a9e9bc94a7aa8e18eba6595d9aa3546be1",
+      "batch_token_id": 40
+    },
+    {
+      "board": "212112102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3d29e3cd9917814cce75161787dfe0168cac1d29e4b1ccb8f63ac73a58ac91d9",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212112121",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "92ab402460a9a431ea942e437b169dc28c8d48ecd26ad7fc7b6e4789a8449fff",
+      "batch_token_id": 45
+    },
+    {
+      "board": "212120011",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "596a7ae9f0fc83be522cd646cc51ce7f6006aded89859e7d83a481cabe35eda4",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212120101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "2b7775d4c2506ab1a0f36529e8686b54571009dc41364d9f0ecbd1c2fb06b6d2",
+      "batch_token_id": 39
+    },
+    {
+      "board": "212120110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "35c3a85a8f018d65ff7a9bb8a3e9da056085359eca5c517c77ba974072d46fce",
+      "batch_token_id": 40
+    },
+    {
+      "board": "212120112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c97f0718eac7c63bf90798626f0ee5fbadfe71ab790dd82b4113640989ab3eee",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212120211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "4c0c19b1caea22b8e8ad0e60ace7698b4f4e83f4cc51563db56d1d821c824de2",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212121001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "c67ecf8923390607999187c528fdfd16055bd5b6e38faf41a03983bce450e9c3",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212121010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "9125bb05dab18dff2d2c10a6d59758b4d8378b211972a08dafcf6125d86a2b47",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212121100",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "753b200c74a470472f2ed8b769f79cea5870802751f801b590ccc67d65a5b5d9",
+      "batch_token_id": 40
+    },
+    {
+      "board": "212121102",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "bd794340d9f2f1f3d97ba035c048e245f44715b153ae6e9f99462196d7e0dec6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212121121",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "0f5f2351442e46b7575ae598ee749149dcbaa1ab2332df5dc8b5022042c010ce",
+      "batch_token_id": 45
+    },
+    {
+      "board": "212121201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c09d3b282e5fbdc12e9a1d7f8670ed1cc4f4a0142467f2c8d2a80817cd9ad31a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212121210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "b29347d77a797d8686d0c2f6fe0fdefed8cc6045ff687c63975e632feaacb182",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212201211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d0dbe75b0970e94c418d82b9a734b11a56a05f0485287a1a112bedf759de41a6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "212211001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "4cafbfa9119c0336f6ac37261c8ac95891f64edc2d8e9b5002f1eb905c768a20",
+      "batch_token_id": 38
+    },
+    {
+      "board": "212211100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "66240d2a1be8e132d5c19112e39bc4f874da2d52b29fea72474677fa1ff95fef",
+      "batch_token_id": 39
+    },
+    {
+      "board": "212211121",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "dd1fa163f2e2529d74951a69bb8eb8e3ce2d8af2adb6ab5e3ea8e17186604a9c",
+      "batch_token_id": 45
+    },
+    {
+      "board": "212211201",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "2cd23edf79895136d8210ad4701534e9f41bb67c04b2ee1ab29ed9322fa976c5",
+      "batch_token_id": 63
+    },
+    {
+      "board": "220010011",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "054dcbe1c5f0b7c204565ba586d9b9874e8ddb3a0c06c61705e13ae95e4702bf",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220010110",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "1daacea3e516a588076b8ff1533162a383c60d111067768dbc1d9e769f986e33",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220011010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "7c26c94d3622db289d8ccd8135f5c7f052c327bada775524fa92da7b6bb6b798",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220011112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "35ebb758abf470ff80dcd78d0446c80fea0b27dae165d3051fc8726c08cbdbde",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220011211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "bff3afe63f67a5345663dd795fc3a408067a03d57bc646d212bd51e9aacf2b17",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220100101",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "9645ad28ae0e9e5efdb0e63ac0fb094fabb5d97904d0aba16429d703c5ad3405",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220100110",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "2e37c50b43a636bb2eaca20788f0ecaf5fbd00635c99891fb94c8c8e3cbea97b",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220101100",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "be9133224b825bf797543cf88a18277971056273a27e4e544177c53283d9c5c0",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220101112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "20e65026f38e654c754d1054ac332972638210261f7cb76c037fffb2f80f56c6",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220110010",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "ccf5a53c36659261172e3a70b8d00d7332bef6fafc6207a10e99bf91593337b2",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220110100",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "fddf8a0fa893964e59729ff18fc555f25853e8062d0f17d60fe39af3582e728c",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220110112",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "15f9a56d22c0322bbac1b338276179614666973ddbf089a78c0b29d7304b9628",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220110211",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "64da187724cb7e6483e41e4c28ccc8811455012cfafd2f76cdc8f83bd3f0323f",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220112011",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "17aa6805d0c4b3f1874ce7d6e36b6cebf47e9282099521bbd3553e0de2452f15",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220112101",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "95f673d61dbb7e097c7d0a44ed3ba0613a57c5bbee22b9c5183068b0a4606c26",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220112110",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "cc3760ca75c64705e1b37b71187580cb1bdb94670a8cb044da13b36c302ab857",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220121011",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "f80ae6af170974e9acb1f483d5bd19f06817b382ebcbfd7ce55028e7a1c124dd",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220121101",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "9125b6941bf5755d057c33dca72ba801ab1c8cbe50958c3c948149967faee6ce",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220121110",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "36f54bc46f8a403af2741cccac81e080f9811109896aed97b8f1c08f545858bb",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220121112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "277b0a20846917bb3aec17de0217b2822cd9eca877be625cd47ee7687ac6269b",
+      "batch_token_id": 63
+    },
+    {
+      "board": "220121121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "06ab9e1fdb2298e390a7f41e2ed94657d45d3f1a2d1f1dd4985e295262716134",
+      "batch_token_id": 63
+    },
+    {
+      "board": "220211011",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "66b089515f0b3997597d589016fcb38198f1c1bac692f0630fd673f97aae0609",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220211110",
+      "kind": "AI-turn",
+      "single_token_id": 34,
+      "expected_token_id": 34,
+      "single_score_sha256": "a156caf7cb55a92347d253605eed61ffd3bc7580401b304222ac43253c933b00",
+      "batch_token_id": 34
+    },
+    {
+      "board": "220211211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "0aec50a4c364b5414e658b0b9ab4bad5c8f17d27d48bd4f9b4ba0dae7bbcc55c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221001112",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "d6d5545471bbc3e94da4fe8b92ead7b305919b84fa7919c254344b97aa5361f6",
+      "batch_token_id": 36
+    },
+    {
+      "board": "221010010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "a8f90370fea60fb7b07a803699fdda07b6a33896ddef068894944e6df791b3be",
+      "batch_token_id": 38
+    },
+    {
+      "board": "221010211",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "900f1e8eab8699e125604ee568efccb036bb7fd2331e820ce9efc555cf580968",
+      "batch_token_id": 35
+    },
+    {
+      "board": "221011210",
+      "kind": "AI-turn",
+      "single_token_id": 35,
+      "expected_token_id": 35,
+      "single_score_sha256": "d867e6136cb33bcc3a7bd4b93cf87c4a53f93f1ad3851996da1f48a013153b3b",
+      "batch_token_id": 35
+    },
+    {
+      "board": "221021112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "111a1bd404841a31e3484ca8ab86c15895256dc931b6a2f323fcbadc5af3ab02",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221100100",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "05b868c11db791d00182fa5f36df42ba521cab5dd96a4adcc2d45c9ee6c5d973",
+      "batch_token_id": 36
+    },
+    {
+      "board": "221100112",
+      "kind": "AI-turn",
+      "single_token_id": 36,
+      "expected_token_id": 36,
+      "single_score_sha256": "634f56a89a49d4cf6bad98afee7d56df85906b3fbfa05eea87761be4c948e58e",
+      "batch_token_id": 36
+    },
+    {
+      "board": "221110210",
+      "kind": "AI-turn",
+      "single_token_id": 37,
+      "expected_token_id": 37,
+      "single_score_sha256": "9fbcbca59e1815cacd852d1e21618899278ad79c6d2a2cd79ef0bff4ea7d2800",
+      "batch_token_id": 37
+    },
+    {
+      "board": "221112001",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "f9f6b41b1958f39d2a6c4f93ba6bcdec2d5aebaca382c498ab3d779b6b594157",
+      "batch_token_id": 38
+    },
+    {
+      "board": "221112010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "5670bfb3b345adc9d118ea0fafd0190088dbe66af0c18b0dab6dd5c9127cace3",
+      "batch_token_id": 38
+    },
+    {
+      "board": "221112211",
+      "kind": "terminal",
+      "single_token_id": 45,
+      "expected_token_id": 45,
+      "single_score_sha256": "71d69e04ca68bc0c1b96992f9eda0fa16cd3e7b8c8ac9f24ceffe4f99c7166ac",
+      "batch_token_id": 45
+    },
+    {
+      "board": "221120101",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "43b6e2f24151dfea977bd552519c043ac92702e77bc3634891729f5edf35c892",
+      "batch_token_id": 39
+    },
+    {
+      "board": "221120110",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "858121b4554461d2076867ec352cf48f83a23bf1c1d2151875598dde0153141d",
+      "batch_token_id": 40
+    },
+    {
+      "board": "221120112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "baf5edcb76f819be591f19750b71f8062d32fdde69bc76beb3ad84314bc2aea0",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221120121",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f657f8285d0c508345556ab15a89a31081f6bfe7e1f2309ba55ac8f58965e8ba",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221121010",
+      "kind": "AI-turn",
+      "single_token_id": 40,
+      "expected_token_id": 40,
+      "single_score_sha256": "98c82a971ead5573bab50ae60d6c76e9c783542fa0334d98cf75662d8474e838",
+      "batch_token_id": 40
+    },
+    {
+      "board": "221121012",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "b606ec5018156a73a0b9f2f8cb029cb0fb57728b8763c170a2b8a90ce8ffe4ca",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221121100",
+      "kind": "AI-turn",
+      "single_token_id": 39,
+      "expected_token_id": 39,
+      "single_score_sha256": "b1f4f7e50f2e3a78d5dd821d4dc48d6a9d0ae123291214217dea29259f472a76",
+      "batch_token_id": 39
+    },
+    {
+      "board": "221121120",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "0b153709dbe8598b4d7dfda181e9209b5c2cf5bd8b7026ef2c1d3d4006f2bc79",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221210211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "4bdd90f5003caa411ccc3edfd86474c869a5d605e7a3c593fc379aebda26fa3e",
+      "batch_token_id": 63
+    },
+    {
+      "board": "221211010",
+      "kind": "AI-turn",
+      "single_token_id": 38,
+      "expected_token_id": 38,
+      "single_score_sha256": "af30b5fac44c58c182337088ec12a7d4dc797d8676fade3a081d6baf3e1bf8ea",
+      "batch_token_id": 38
+    },
+    {
+      "board": "221211210",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "534fd1e387b65d063a88c5c951841765936206634b1b2013f93576c4f79a1113",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222001011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d45ba1c70284f9bb4affd8f47f1702412643fa19699a5211d47c4fcb863b64af",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222001101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "889476928a78fd99b874897217076de35797e7f26db7c85c0f7d559c673718c6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222001110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "40df56c633a78fbb6649e2b061d10e0e30104deea4c3e8cf97bcdd0e63cac93d",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222010011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "63ac1b78ed1664c6a174dba51ddb4b4f6e6c7e0b63ddc0db55496e2a62eca355",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222010101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8914abea0e27400486c4da4c39a5d383be72ef8703281c481f4a98701bb11e2d",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222010110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "487ec99f732f1822ac8130c65dcdca6eb86a3a4a7f33e35e835067cff860299c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222011001",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3f88901084427011ba0cd827b303851e28ee10915830f68e196de1a5840bdbf3",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222011010",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6043d345cc2742dc5a16dcf41bad27d46b394d705543228b4c0ec1f71d3f7024",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222011100",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "fbb4f7e01f7032a162bf93fd76276459bf6a05d5b83ac9d13aae0ddb0d0e31ee",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222011112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "f723070f1cf0cfb3451d584c88bec44658a67b55a8710b6dddc2ec22f3b25382",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222011211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "37f48ab3346aa98eb31a4271b6b8d4a05be487f17ea5d924479f41329e67ea80",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222100011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "9328995b8fce9b283e90d9a95e5fbd9a7f46202300a4d78c7cb6f21bb314b295",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222100101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "2b0abb64426ec18d7035e6c645215d187d618c576b9ee6e284b00f798a52774a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222100110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "9dc1480b05a58080697f554f2003e17546996044e49437c8e36163cfb30425b0",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222101001",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8be755aadeb6e23be9a225cdc108af458df66cb5a31832e16e2e088eed79c96a",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222101010",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "ddefc542611c32e5b3503e1c317cb74ff85a109c28ab27778e174309378dcded",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222101100",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6d1d792ec526eb616323aa3be35ce53121ed70b8471932bd6ae85b26568dc94c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222101112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "ddc41afd472bafbda1c4c404043c4d85ad6cec1c641eaf858274195e8ce799d7",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222101211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "8bc3759b0912a54e1b9e84342951db71f9d909918e48f4ed1ca19f72f4447393",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222110001",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5d2f2d8b1b15051c75cb5bca705849bc4a41bdd9c3bae4b8c76a36e8058ce641",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222110010",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "36d2f98091d60b8426b6f1da581fd9bc8d61efba54a73d15a6f28bbc7fb4e208",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222110100",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "073bd0b0863e2c02eb55a089af0b77686686add9b6dc01023ca3047a5e9071b4",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222110112",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "e784f5d788d2fbc2a358287ad95a91fffab7b55de1adcd5c1b47c65034bcda1c",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222110211",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "d64a0f6f16690c04841b7020e1cdae916fe8a1e5015ddaa842717c1c288acf89",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222112011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "25629d9e62f66761f9bdda1c354aea402a9c2728164a91fa6cf9ad63e41f62e8",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222112101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "b05273c88f6a07e6385a482bbdcdb36ef0461beadaed4b7641b4f9751987a536",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222112110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c7628901051649b8343524a189d4afadecc531c6e82a7edfc4cef4dc7f9ac825",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222121011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "c130440521c2b7a59f2f22ce9b05c2c092cf8dcd391d92e713278e2607ac54f6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222121101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "3c7ef14650a6f20ac0be1806accf05cd804b521b6a6ac5d62060f41a6dcd46ac",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222121110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "430bf1124951af2398788d836041100301176145e3a5c19ad4f5749620864031",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222211011",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "5d07a7a616f50768a2c9d802a2a60253c745807150a676dfb33b98a38bafce10",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222211101",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "9e122d90d705565da6f7628eb7dbeb66460a66674cd086022f323c03fc07bba6",
+      "batch_token_id": 63
+    },
+    {
+      "board": "222211110",
+      "kind": "terminal",
+      "single_token_id": 63,
+      "expected_token_id": 63,
+      "single_score_sha256": "6b62cef7a60f7df92b192609a3c05b812e19228cfb3d257e5ad1a6d1a200c58d",
+      "batch_token_id": 63
+    }
+  ],
+  "seconds": 174.21005704000345
+}

@@ -1,220 +1,67 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neural Life | Verified model replay</title><style>
-/* Neural Micromachines — midnight blue and copper palette. No remote assets or fonts. */
-:root {
-  color-scheme: light;
-  --bg: #f8f5f1;
-  --card: #fffdf9;
-  --ink: #16283d;
-  --ink-raised: #253c54;
-  --text: #24364c;
-  --muted: #645a52;
-  --line: #ded4c7;
-  --lavender: #ffbe8a;
-  --soft-lavender: #f9e9db;
-  --live: #9e431f;
-  --live-cell: #b9552b;
-  --orange: #315b86;
-  --brass: #a7c5e3;
-  --brass-ink: #285078;
-  --rose: #973d5d;
-  --rose-light: #f8e3e9;
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
-  font-family: var(--sans);
-  font-size: 16px;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  color: var(--text);
-  background:
-    radial-gradient(ellipse at 100% 0%, #f6f0e8 0, transparent 42rem),
-    var(--bg);
-  font: 15px/1.65 var(--sans);
-}
-main { max-width: 1160px; margin: 0 auto; padding: 22px 32px 44px; }
-a { color: var(--live); text-underline-offset: 3px; }
-a:hover { color: var(--ink); }
-p { margin: 8px 0; }
-h1, h2, h3 {
-  color: var(--ink);
-  font-family: var(--serif);
-  font-weight: 500;
-  letter-spacing: -.025em;
-}
-h1 { font-size: clamp(42px, 6vw, 70px); line-height: 1.04; margin: 12px 0 16px; }
-h2 { font-size: clamp(24px, 2.9vw, 30px); line-height: 1.18; margin: 0 0 6px; }
-h3 { font-size: 19px; margin: 13px 0 4px; }
-.eyebrow { font-size: 11px; line-height: 1.55; letter-spacing: .145em; text-transform: uppercase; color: var(--live); font-weight: 750; }
-.muted { color: var(--muted); }
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural Micromachines: contracts into neural weights</title>
+<meta name="description" content="Write a behavioral contract, compile it into the weights of a real pretrained model, check the result, run it, then edit or undo.">
+<meta name="claude:search" content="A website for a contract-to-weights compiler. Visitors edit a behavioral contract, compile it into neural weights, see the check and hashes, run the model, and undo. Minimal dark navy design with copper accents, and templates for Tic-Tac-Toe, bounded logic and 4x4 Sudoku.">
+<meta name="theme-color" content="#0a1424">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<link rel="modulepreload" href="dom.mjs"><link rel="modulepreload" href="family-pattern.mjs">
+<script type="module" src="workbench.mjs"></script>
+<script type="module" src="gallery.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#workbench">Skip to the workbench</a>
+<header class="top">
+  <a class="brand" href="index.html">Neural Micromachines</a><span class="draft" id="draft-notice">Private draft</span>
+  <nav aria-label="Main"><a href="#templates">Templates</a><a href="#evidence">Evidence</a><a href="live.html">Life Lab</a><a href="sat.html">SAT Lab</a></nav>
+</header>
+<main>
+<section class="hero">
+  <h1>Provable superintelligence in narrow domains, without millions of dollars in training. <span>One contract at a time.</span></h1>
+  <p>Say exactly how a model should behave. The compiler writes it into neural weights, and a check confirms it.</p>
+</section>
 
-.site-navigation {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 16px; flex-wrap: wrap; margin: 0 0 18px;
-}
-.site-mark { color: var(--ink); display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: 12px; letter-spacing: .12em; font-weight: 850; text-transform: uppercase; }
-.site-mark::before {
-  content: ""; width: 20px; height: 20px; flex: 0 0 20px;
-  background:
-    radial-gradient(circle at 25% 25%, var(--ink) 0 3px, transparent 3.5px),
-    radial-gradient(circle at 75% 25%, var(--live) 0 3px, transparent 3.5px),
-    radial-gradient(circle at 25% 75%, var(--live) 0 3px, transparent 3.5px),
-    radial-gradient(circle at 75% 75%, var(--lavender) 0 3px, transparent 3.5px);
-}
-.site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
-.site-links a {
-  color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 650; line-height: 1.35;
-  padding: 7px 12px; border-radius: 7px; border: 1px solid transparent;
-}
-.site-links a[aria-current="page"] { color: var(--ink); background: var(--soft-lavender); border-color: #ecc4a7; }
-.site-links a:hover { border-color: var(--line); background: var(--card); }
+<section id="workbench" aria-labelledby="wb-title">
+  <h2 id="wb-title" class="sr">Compiler workbench</h2>
+  <div class="bar"><div class="switch" role="radiogroup" aria-label="Contract family" id="wb-family"></div><p class="mode" id="wb-mode"></p></div>
+  <div class="bench">
+    <div class="work">
+      <section class="contract" aria-label="Contract" id="contract"></section>
+      <section class="model" aria-label="Model" id="model"></section>
+    </div>
+    <div class="rail" role="tablist" aria-label="The five steps" id="rail"></div>
+    <div class="detail" role="tabpanel" id="detail" tabindex="-1"></div>
+  </div>
+  <p class="sr" role="status" id="wb-live"></p>
+  <noscript><p>The workbench needs JavaScript. The <a href="life-replay.html">Life replay</a> shows recorded model output.</p></noscript>
+</section>
 
-header {
-  position: relative; overflow: hidden; isolation: isolate;
-  display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap;
-  padding: clamp(28px, 5vw, 54px); color: #fbf7f2; background: var(--ink);
-  border-radius: 20px; box-shadow: 0 8px 24px #16283d10; border: 1px solid #384d63;
-}
-header::before {
-  content: ""; position: absolute; z-index: -1; inset: 0;
-  background: radial-gradient(ellipse at 100% 0%, #263e5b 0%, transparent 64%),
-    radial-gradient(circle at 79% 24%, #ffbe8a60 0 2px, transparent 2.5px),
-    radial-gradient(circle at 87% 38%, #ffbe8a80 0 3px, transparent 3.5px),
-    radial-gradient(circle at 95% 52%, #ffbe8a50 0 2px, transparent 2.5px);
-}
-header::after {
-  content: ""; position: absolute; z-index: -1; right: -4rem; top: -8rem; width: 26rem; height: 26rem;
-  border: 1px solid #ffbe8a20; border-radius: 50%;
-  box-shadow: 0 0 0 38px #ffbe8a0b, 0 0 0 76px #ffbe8a08;
-  pointer-events: none;
-}
-header > div:first-of-type { flex: 1 1 530px; max-width: 760px; min-width: 0; }
-header h1 { color: #fdfcfa; }
-header .eyebrow { color: var(--lavender); }
-header .muted { color: #ebe3d9; max-width: 66ch; }
-header .pill { color: #f1e9df; border-color: #9a7866; background: #263e57; }
-header .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-header .hero-actions .pill { flex-shrink: 0; }
-header a:hover { color: var(--ink); }
+<section id="templates" aria-labelledby="tp-title">
+  <h2 id="tp-title">Templates</h2>
+  <p class="intro">Each is one contract, compiled into the same small language model. No solver runs beside it.</p>
+  <div id="gallery"></div>
+  <p class="next" id="upcoming"></p>
+</section>
 
-.pill {
-  display: inline-flex; align-items: center; gap: 6px; align-self: center; border: 1px solid var(--line);
-  border-radius: 999px; padding: 6px 12px; font-size: 12px; line-height: 1.4; color: var(--muted);
-  background: var(--card); white-space: normal; text-decoration: none;
-}
-.metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin: 22px 0; }
-.metric, .card { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 19px; min-width: 0; box-shadow: 0 2px 9px #16283d05; }
-.metric { border-top: 3px solid var(--lavender); padding: 18px 20px 20px; }
-.metric strong { display: block; color: var(--ink); font: 500 clamp(25px,4vw,35px)/1.12 var(--serif); letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
-.metric span { display: block; font-size: 12px; margin-top: 7px; color: var(--muted); line-height: 1.4; }
-section { margin: 20px 0; }
-section.card { padding: clamp(20px, 3vw, 30px); }
-section.card > h2 { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
-section.card > .eyebrow + h2 { padding-bottom: 6px; border-bottom: 0; }
-.stage { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
-.stage > * { min-width: 0; }
-.stage > article.card { padding: 20px; border-top: 3px solid #eeddc8; }
-.stage > article.card:nth-child(2) { border-top-color: var(--brass); }
-.stage > article.card:last-child { border-top-color: var(--live-cell); }
-.stage .card h2 { font-size: clamp(22px,2.8vw,26px); }
-.stage .card > p { font-size: 13px; }
-section.card .stage > div {
-  border: 1px solid var(--line); border-top: 3px solid #eeddc8;
-  padding: 13px; border-radius: 12px; background: #fdfbf8; text-align: center; min-width: 0;
-}
-section.card .stage > div:nth-child(2) { border-top-color: var(--brass); }
-section.card .stage > div:last-child { border-top-color: var(--live-cell); }
-section.card .stage .eyebrow { font-size: 10px; letter-spacing: .11em; min-height: 2.9em; display: flex; align-items: center; justify-content: center; }
-#forkOriginal, #forkEdited { max-width: 244px; }
-.grid {
-  display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 6px;
-  margin: 18px auto 14px; padding: 10px; max-width: 250px;
-  background: #f6f1eb; border: 1px solid #eee4d9; border-radius: 11px;
-}
-.cell { aspect-ratio: 1; border-radius: 4px; border: 1px solid #e3d8cb; background: #fcfaf8; padding: 0; min-width: 0; }
-.cell.live { background: var(--live-cell); border-color: #963b18; box-shadow: inset 0 0 0 1px #d0b08b38; }
-.grid.plain .cell.live, .plain .cell.live { background: #7498bc; border-color: #315b86; box-shadow: none; }
-.cell.invalid { background: repeating-linear-gradient(135deg,#edd3dc,#edd3dc 5px,#faf3f6 5px,#faf3f6 10px); border-color: #d6a8b7; }
-button.cell:not(:disabled) { cursor: pointer; touch-action: manipulation; }
-button.cell:not(:disabled):hover { border-color: var(--live); box-shadow: inset 0 0 0 2px #ffbe8a70; }
-button.cell:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-
-.controls {
-  display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
-  margin: 16px 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px;
-  background: #f9f5f0;
-}
-header + .controls { margin-top: 20px; }
-.controls > * { min-width: 0; }
-.button, input[type=text], select {
-  color: var(--ink); background: var(--card); border: 1px solid #dcd0c1;
-  padding: 9px 14px; border-radius: 8px; font: 650 14px/1.45 var(--sans);
-  max-width: 100%;
-}
-.button { text-decoration: none; display: inline-flex; justify-content: center; align-items: center; cursor: pointer; }
-.button:hover, select:hover, input[type=text]:hover { border-color: var(--live); }
-.button.primary { background: var(--ink); border-color: var(--ink); color: #fdfbf9; font-weight: 750; }
-.button.primary:hover { color: #fdfbf9; background: #264664; }
-header .button.primary { background: var(--lavender); border-color: var(--lavender); color: var(--ink); }
-header .button.primary:hover { background: #ffd6b5; border-color: #ffd6b5; color: var(--ink); }
-header .button { background: transparent; color: #fdfaf6; border-color: #a68474; }
-header .button.secondary:hover { background: #314f6c; color: #fff; }
-.button:disabled, button.cell:disabled { opacity: .55; cursor: not-allowed; }
-input[type=text] { min-width: 9ch; }
-input[type=range] { flex: 1 1 140px; min-width: 100px; accent-color: var(--live); cursor: pointer; }
-input[type=checkbox] { width: 17px; height: 17px; accent-color: var(--live); flex: 0 0 17px; }
-label { display: inline-flex; color: var(--ink); align-items: center; gap: 7px; font-size: 13px; font-weight: 650; }
-:focus-visible { outline: 3px solid var(--live); outline-offset: 3px; }
-header :focus-visible { outline-color: var(--lavender); }
-progress { width: 100%; accent-color: var(--live); height: 10px; }
-progress[hidden] { display: none; }
-
-.status { color: #8d391a; font-weight: 700; }
-.warn { color: var(--brass-ink); font-weight: 650; }
-#runStatus.warn, #loadStatus.warn, #ruleStatus.warn { color: var(--rose); }
-.raw {
-  font: 12px/1.6 var(--mono); color: #495c73; overflow-wrap: anywhere; margin: 10px 0 0;
-  background: #f9f5f0; border-radius: 7px; border: 1px solid #f0e9e0; padding: 7px 9px;
-}
-.raw:empty { display: none; }
-.note { max-width: 95ch; font-size: 13px; color: #7c5e50; margin: 14px 0 0; line-height: 1.6; }
-#explanation { border-left: 3px solid var(--lavender); padding: 4px 12px; margin-left: 2px; }
-.row { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
-footer { color: var(--muted); font-size: 13px; margin: 28px 0 0; padding: 18px 0 0; border-top: 1px solid #e2d8cc; line-height: 1.65; }
-footer strong { color: var(--ink); }
-@media (max-width: 780px) {
-  main { padding: 16px 16px 32px; }
-  header { padding: 28px 23px; gap: 17px; }
-  .site-navigation { gap: 8px; }
-  .site-links a { padding: 6px 9px; font-size: 12px; }
-  .metrics { grid-template-columns: repeat(2,minmax(0,1fr)); margin: 17px 0; }
-  .stage, .stage[style] { grid-template-columns: minmax(0,1fr) !important; gap: 12px; }
-  .stage .card { padding: 16px; }
-  .grid { max-width: 225px; }
-  .controls { padding: 10px; gap: 8px; }
-  .controls .button { padding: 8px 10px; font-size: 13px; }
-  section.card { padding: 17px; }
-  section.card .stage .eyebrow { min-height: 1.5em; }
-}
-@media (max-width: 380px) {
-  main { padding: 12px 11px 28px; }
-  .site-links { width: 100%; }
-  .site-links a { padding: 6px 8px; }
-  header { padding: 23px 18px; }
-  .metric { padding: 13px; }
-}
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
-
-</style><main><nav class="site-navigation" aria-label="Demonstration navigation"><a class="site-mark" href="index.html?theme=copper-1">Neural Micromachines</a><div class="site-links"><a href="index.html?theme=copper-1" aria-current="page">Life Replay</a><a href="live.html?theme=copper-1">Life Lab</a><a href="sat.html?theme=copper-1">SAT Lab</a><a href="sat-replay.html?theme=copper-1">SAT Replay</a></div></nav><header><div><div class="eyebrow">Certified weight-space synthesis · Recorded model execution</div><h1>Neural Life</h1><p class="muted">We synthesized a compact neural circuit from Conway’s Game of Life rules and attached it to a frozen language model. The combined model computes and emits the next board.</p></div><div class="hero-actions"><span class="pill">Recorded demonstration</span><a class="button primary" href="live.html?theme=copper-1">Try the live model →</a><a class="button secondary" href="sat.html?theme=copper-1">Try bounded logic →</a></div></header><section class="metrics"><div class="metric"><strong id="coeff"></strong><span>nonzero local terms</span></div><div class="metric"><strong>512/512</strong><span>local neighborhoods verified</span></div><div class="metric"><strong id="boards"></strong><span>actual generated boards</span></div><div class="metric"><strong id="weights"></strong><span>original checkpoint preserved</span></div></section><div class="controls"><label for="case">Starting pattern</label><select id="case"></select><button class="button" id="prev">‹</button><button class="button primary" id="play">Play</button><button class="button" id="next">›</button><input type="range" id="step" min="1" max="4" value="1" aria-label="Generation"><span id="stepNo" class="pill"></span></div><section class="stage"><article class="card"><div class="eyebrow">Input</div><h2>Previous state</h2><div class="grid" id="input"></div><p class="muted">This is the board supplied to both arms.</p><p class="raw" id="rawInput"></p></article><article class="card"><div class="eyebrow">Unmodified model</div><h2>Plain output</h2><div class="grid plain" id="plain"></div><p id="plainCheck"></p><p class="raw" id="rawPlain"></p></article><article class="card"><div class="eyebrow">Checked neural component</div><h2>Attached output</h2><div class="grid" id="attached"></div><p id="attachedCheck" class="status"></p><p class="raw" id="rawAttached"></p></article></section><p class="note" id="explanation"></p><section style="margin-top:30px" class="card"><div class="eyebrow">Actual counterfactual continuation · one-cell edit</div><h2>One cell changes the future</h2><p class="muted">At generation four, one cell in a copy of the actual emitted glider was flipped. Both branches were fed back through the same checked component and the frozen model emitted their next two generations. This is a recorded execution, not a simulation or a prerecorded model answer supplied to inference.</p><div class="controls"><button class="button" id="forkSeed">Edit point</button><button class="button" id="forkOne">Next generation</button><button class="button" id="forkTwo">Second generation</button><span class="pill" id="forkStep"></span></div><div class="stage" style="grid-template-columns:repeat(2,minmax(0,1fr))"><article class="card"><h2>Original branch</h2><div class="grid" id="forkOriginal"></div><p class="raw" id="forkRawA"></p></article><article class="card"><h2>One-cell edited branch</h2><div class="grid" id="forkEdited"></div><p class="raw" id="forkRawB"></p></article></div><p class="status" id="forkCheck"></p></section><footer><p>Research demonstration by Dana Edwards. New neural weights were synthesized directly from a mathematical behavioral contract, checked against every possible local neighborhood, and attached to the model as a neural computational module. The module participates in the model’s forward computation under an explicit binary-token interface. The original checkpoint remains intact; no gradient training was required. <strong>Watch the recorded 15-second demo:</strong> <a style="color:var(--live)" href="neural-life.gif">animated replay</a>.</p><strong>Scope:</strong> 5×5 wrapping board, one binary cell per token, explicit authorized request. Recorded actual model outputs; this page is a replay, not live inference or live synthesis. The independent rule evaluator is not used to choose output tokens. The newly synthesized module has its own weights; the original checkpoint is retained unchanged. Ordinary software is more efficient for ordinary Game of Life simulation. No private synthesis engine or methods included.</footer></main><script>
-const data={"model":"SmolLM2-135M","labels":["glider","blinker","block","empty","edge-wrap","mixed"],"initial":["0100000100111000000000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","1010001001001111001001100"],"summary":{"attached_boards":24,"attached_cells":600,"attached_s":27.4942377940024,"cell_count":600,"generation_count":24,"max_norm":1114.8358154296875,"min_margin":16.595169067382812,"plain_free_pipeline_survivors":4,"plain_paired_boards":4,"plain_paired_cells":517,"plain_paired_s":26.564589219997288,"total_exact":28,"total_boards":28,"total_cells":700},"coefficients":21,"inactive":249,"controls":2,"sameWeights":true,"runs":[{"input":["0100000100111000000000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","1010001001001111001001100"],"attached":["0000010100011000100000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","1011001001011001000010111"],"plain":["0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","1000100000000000000000000","1000000000000000000000000"],"oracle":["0000010100011000100000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","1011001001011001000010111"]},{"input":["0000010100011000100000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","1011001001011001000010111"],"attached":["0000000100101000110000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000001011001000010100"],"plain":["0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","1000100000000000000000000","1011001001011001000010111"],"oracle":["0000000100101000110000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000001011001000010100"]},{"input":["0000000100101000110000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000001011001000010100"],"attached":["0000001000001100110000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000000110001010001000"],"plain":["0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","1000100000000000000000000","0000000000000000000000000"],"oracle":["0000001000001100110000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000000110001010001000"]},{"input":["0000001000001100110000000","0000000100001000010000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000000110001010001000"],"attached":["0000000100000100111000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000000110001010001000"],"plain":["0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","0000000000000000000000000","1000100000000000000000000","0000000000000000000000000"],"oracle":["0000000100000100111000000","0000000000011100000000000","0000001100011000000000000","0000000000000000000000000","1000100000000000000010001","0000000000110001010001000"]}],"fork":{"initial":["0000000100000100111000000","0000000100001100111000000"],"runs":[{"input":["0000000100000100111000000","0000000100001100111000000"],"attached":["0000000000010100011000100","0000000110000000101000100"],"oracle":["0000000000010100011000100","0000000110000000101000100"]},{"input":["0000000000010100011000100","0000000110000000101000100"],"attached":["0000000000000100101000110","0011000000000100010000100"],"oracle":["0000000000000100101000110","0011000000000100010000100"]}]}};
-const $=id=>document.getElementById(id);const labels=data.labels;
-for(let i=0;i<labels.length;i++){let el=document.createElement('option');el.value=i;el.textContent=labels[i].replace(/-/g,' ');$('case').appendChild(el)}
-$('coeff').textContent=data.coefficients;$('boards').textContent=data.summary.total_exact+'/'+data.summary.total_boards;$('weights').textContent=data.sameWeights?'Yes':'No';
-let timer=null;function renderGrid(id,s){let el=$(id);el.replaceChildren();for(let i=0;i<25;i++){let c=document.createElement('div');c.className='cell '+(s[i]==='1'?'live':s[i]==='0'?'':'invalid');c.setAttribute('aria-label',s[i]==='1'?'live':s[i]==='0'?'dead':'invalid');el.appendChild(c)}}
-function draw(){let i=+$('case').value||0,k=+$('step').value-1,g=data.runs[k],p=g.plain[i],a=g.attached[i],o=g.oracle[i],s=g.input[i];renderGrid('input',s);renderGrid('plain',p);renderGrid('attached',a);$('rawInput').textContent='#'+s+'=';$('rawPlain').textContent=p;$('rawAttached').textContent=a;$('plainCheck').textContent=p===o?'✓ exact match':'Mismatch with independent reference';$('plainCheck').className=p===o?'status':'warn';$('attachedCheck').textContent=a===o?'✓ 25/25 cells verified':'Mismatch';$('stepNo').textContent='Generation '+(k+1)+' / '+data.runs.length;$('prev').disabled=k===0;$('next').disabled=k===data.runs.length-1;$('explanation').textContent='Actual frozen '+data.model+' output. '+(k>0?'The input is the previous attached model’s emitted board, not a reference replacement. ':'Both arms receive the registered starting board. ')+'At this step, the independent comparison is performed after emission.'}
-function stop(){if(timer){clearInterval(timer);timer=null;}$('play').textContent='Play'}$('play').onclick=()=>{if(timer){stop();return}if(+$('step').value===data.runs.length)$('step').value=1;draw();$('play').textContent='Pause';timer=setInterval(()=>{let v=+$('step').value;if(v===data.runs.length){stop();return}$('step').value=v+1;draw()},900)};$('case').onchange=()=>{stop();$('step').value=1;draw()};$('step').oninput=()=>{stop();draw()};$('prev').onclick=()=>{stop();$('step').value=+$('step').value-1;draw()};$('next').onclick=()=>{stop();$('step').value=+$('step').value+1;draw()};draw();
-function showFork(k){let f=data.fork, [a,b]=k===0?f.initial:f.runs[k-1].attached;renderGrid('forkOriginal',a);renderGrid('forkEdited',b);$('forkRawA').textContent=a;$('forkRawB').textContent=b;$('forkStep').textContent=k===0?'Edited seed':'Generation +'+k;$('forkCheck').textContent=k===0?'Exactly one cell differs':'✓ Both actual emitted outputs matched the independent reference';if(k===0)$('forkEdited').children[12].style.outline='3px solid var(--orange)'};$('forkSeed').onclick=()=>showFork(0);$('forkOne').onclick=()=>showFork(1);$('forkTwo').onclick=()=>showFork(2);showFork(0);
-</script></html>
+<section id="evidence" aria-labelledby="ev-title">
+  <h2 id="ev-title">Evidence</h2>
+  <p class="intro">What each claim rests on, and what it leaves out.</p>
+  <div id="claims"></div>
+  <details class="claim"><summary>Model identity and how to recheck the files</summary>
+    <div><dl class="ids" id="identity"></dl>
+    <p>With Python 3.12 or later, from the repository folder:</p>
+    <pre tabindex="0" role="region" aria-label="Commands">python3 evidence/tictactoe/path_check.py evidence/tictactoe/observations.json
+cd evidence/sudoku &amp;&amp; python3 recount.py &amp;&amp; python3 verify_cases.py</pre>
+    <p>The first walks every legal human reply, using the recorded model moves. The second rescores all 300 Sudoku answers from raw output. Neither loads a model.</p></div>
+  </details>
+</section>
+</main>
+<footer><p>Research by Dana Edwards. Each guarantee covers its stated contract, model file and runtime. It says nothing about general intelligence or other models. Base model: <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M">SmolLM2-135M</a> by Hugging Face TB, Apache 2.0.</p>
+<p><a href="live.html">Life Lab</a><a href="life-replay.html">Life replay</a><a href="sat.html">SAT Lab</a><a href="sat-replay.html">SAT replay</a></p></footer>
+</body>
+</html>

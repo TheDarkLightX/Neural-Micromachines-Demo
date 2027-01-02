@@ -1,0 +1,6 @@
+{
+  "cases": 112,
+  "complete_boards": 288,
+  "all_counts_and_categories_verified": true,
+  "method": "independent direct row permutation enumeration, no model"
+}

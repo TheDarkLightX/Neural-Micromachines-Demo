@@ -1,0 +1,83 @@
+{
+ "schema": "recorded-logic-outputs/1",
+ "note": "Decoded answers from real model generations. Full token traces stay private because they show the compiled machine at work.",
+ "language": {
+  "variables": [
+   "x",
+   "y"
+  ],
+  "range": [
+   0,
+   3
+  ],
+  "constraints": [
+   "x + y = s",
+   "x * y REL p"
+  ],
+  "REL": [
+   "eq",
+   "le",
+   "ge"
+  ],
+  "qualified": [
+   "eq",
+   "le"
+  ],
+  "answer": "first witness in order of x then y, or UNSAT"
+ },
+ "outputs": [
+  {
+   "relation": "eq",
+   "s": 1,
+   "p": 9,
+   "model_sha256": "5f6580d1bdf49a261f935087adf408b5c62d8574415c2a7522a165d20b6a9de9",
+   "seconds": 17.139962307999667,
+   "status": "UNSAT"
+  },
+  {
+   "relation": "eq",
+   "s": 4,
+   "p": 3,
+   "model_sha256": "5f6580d1bdf49a261f935087adf408b5c62d8574415c2a7522a165d20b6a9de9",
+   "seconds": 8.770765321001818,
+   "status": "SAT",
+   "x": 1,
+   "y": 3
+  },
+  {
+   "relation": "le",
+   "s": 1,
+   "p": 9,
+   "model_sha256": "01f8c59eb4e980b881428c6ab17b245cfc67b71e15f74dc19cc705173a76ea80",
+   "seconds": 4.762989777998882,
+   "status": "SAT",
+   "x": 0,
+   "y": 1
+  },
+  {
+   "relation": "le",
+   "s": 6,
+   "p": 8,
+   "model_sha256": "01f8c59eb4e980b881428c6ab17b245cfc67b71e15f74dc19cc705173a76ea80",
+   "seconds": 9.910126400998706,
+   "status": "UNSAT"
+  },
+  {
+   "relation": "le",
+   "s": 7,
+   "p": 0,
+   "model_sha256": "01f8c59eb4e980b881428c6ab17b245cfc67b71e15f74dc19cc705173a76ea80",
+   "seconds": 1.3551493489976565,
+   "status": "INVALID"
+  }
+ ],
+ "proof": {
+  "model_sha256": "01f8c59eb4e980b881428c6ab17b245cfc67b71e15f74dc19cc705173a76ea80",
+  "source": "accepted",
+  "frames": "accepted",
+  "weight_tables": "accepted",
+  "numerical_certificate": "refused",
+  "refusal": "Two rounding constants could not be proved equal across blocks. The thresholds were not relaxed.",
+  "note": "The full source-to-table chain applies to the edited (<=) model. The earlier (=) model has accepted frames and tables, but its source step was tested, not proved."
+ }
+}

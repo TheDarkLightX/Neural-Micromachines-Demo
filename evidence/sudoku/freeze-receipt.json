@@ -1,0 +1,20 @@
+{
+  "schema": "sudoku100-frozen-v1",
+  "seed_dev": 2027010201,
+  "seed_benchmark": 2027010202,
+  "old_excluded": 8132,
+  "newly_unique": 112,
+  "dev_cases": 12,
+  "benchmark_cases": 100,
+  "categories": {
+    "latent_unsat": 25,
+    "direct_conflict_unsat": 25,
+    "ambiguous_sat": 25,
+    "unique_sat": 25
+  },
+  "benchmark_sha256": "33cf6868aa4c9fe5351ca0ee8e3f36c3f6c25bc98662aefcc6321ad9da24d90e",
+  "development_sha256": "eafaa6914b9452fdcab6872dec04a6f0683ba5d326690064ee45a9f93c4e5657",
+  "model_contract_sha256": "15a02348773e3a1015948a2b3f0c48b7c8847970d3342d9893ae86faf99aa7b9",
+  "edited_model_sha256": "19d29737ad01cba6ef4bc278ff806f8a2c35bdc751befdf9a6aff0ee612831d6",
+  "scope": "frozen after original model and contract; no model inference used"
+}

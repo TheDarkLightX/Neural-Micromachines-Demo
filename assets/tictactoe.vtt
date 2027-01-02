@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00.000 --> 00:03.400
+Superintelligent tic-tac-toe. Think you can beat it?
+
+00:03.500 --> 00:07.350
+We start with a contract: play the perfect move, and never lose.
+
+00:07.420 --> 00:11.800
+A compiler turns those rules into new weights for a real language model.
+
+00:11.880 --> 00:15.650
+Here it plays second. It generates its own moves, then wins.
+
+00:15.710 --> 00:21.150
+Change one rule, recompile, and the same board produces a different optimal move.
+
+00:21.210 --> 00:27.600
+Every possible legal human path was checked: 782 games, zero losses.
+
+00:27.670 --> 00:32.000
+Programmable AI. Proven unbeatable at this game.

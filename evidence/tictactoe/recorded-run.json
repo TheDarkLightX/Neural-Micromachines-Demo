@@ -1,0 +1,183 @@
+{
+ "schema": "recorded-workbench-run/1",
+ "note": "Field projection of one real run of the private local workbench over its HTTP API on a CPU host. Values are copied unchanged; internal file names and compiler internals are left out.",
+ "contract": {
+  "domain": {
+   "board_columns": 3,
+   "board_rows": 3,
+   "cells": {
+    "O": 2,
+    "X": 1,
+    "empty": 0
+   },
+   "encoding": "row-major ASCII trits",
+   "exact_length": 9
+  },
+  "objective": {
+   "draw": 0,
+   "loss": -1,
+   "strategy": "perfect_play",
+   "tie_break": "lowest_index",
+   "win": 1
+  },
+  "output": {
+   "O_wins": "O",
+   "X_wins": "X",
+   "draw": "=",
+   "illegal": "!",
+   "ongoing_move_symbols": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  "prompt": {
+   "activation_token": "<reponame>",
+   "fresh_context": true,
+   "trit_tokens": "individual_token_ids"
+  },
+  "rules": {
+   "full_board_without_line": "draw",
+   "line_outcome": "maker_wins",
+   "stop_on_first_line": true,
+   "winning_triples": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     4,
+     8
+    ],
+    [
+     1,
+     4,
+     7
+    ],
+    [
+     2,
+     4,
+     6
+    ],
+    [
+     2,
+     5,
+     8
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8
+    ]
+   ]
+  },
+  "schema": "ttt-declarative-contract/1",
+  "turn": {
+   "alternating": true,
+   "first": "X"
+  }
+ },
+ "original": {
+  "receipt": {
+   "source_contract_sha256": "ccd84f65a754135d0eebfa5a3f6f2f8decfb5511215877e71524426b2a6e084f",
+   "base_model_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+   "full_model_sha256": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb",
+   "all_policy_entries": 19683,
+   "wrong_policy_entries": 0,
+   "pretrained_scalars_unchanged": 134515008
+  },
+  "opening": {
+   "board": "000000000",
+   "model_token_id": 32,
+   "symbol": "0",
+   "move": 0,
+   "elapsed_seconds": 11.863,
+   "full_model_sha256": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb"
+  }
+ },
+ "edit": {
+  "field": "objective.tie_break",
+  "from": "lowest_index",
+  "to": "highest_index",
+  "steps": [
+   {
+    "stage": "compile",
+    "label": "compile",
+    "seconds": 18.55
+   },
+   {
+    "stage": "verify",
+    "label": "check compiled weights",
+    "seconds": 3.66
+   },
+   {
+    "stage": "materialize",
+    "label": "write standalone model",
+    "seconds": 5.917
+   },
+   {
+    "stage": "verify-stock",
+    "label": "check the finished model",
+    "seconds": 3.818
+   }
+  ],
+  "receipt": {
+   "source_contract_sha256": "dad385ba8976a404d505562bb3f65d6ca9ac2ee9adb98b878ee8c6442f64436d",
+   "base_model_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+   "full_model_sha256": "571269c654530c4ab3a43e68616c964d945e0f30d67e0b7345b9096c85e38bb4",
+   "all_policy_entries": 19683,
+   "wrong_policy_entries": 0,
+   "pretrained_scalars_unchanged": 134515008
+  },
+  "opening": {
+   "board": "000000000",
+   "model_token_id": 40,
+   "symbol": "8",
+   "move": 8,
+   "elapsed_seconds": 10.139,
+   "full_model_sha256": "571269c654530c4ab3a43e68616c964d945e0f30d67e0b7345b9096c85e38bb4"
+  }
+ },
+ "undo": {
+  "opening": {
+   "board": "000000000",
+   "model_token_id": 32,
+   "symbol": "0",
+   "move": 0,
+   "elapsed_seconds": 8.137,
+   "full_model_sha256": "e8f90067833a3a35c8c9cba62b06e05532cba3bf05e49cc45406d93185bd04cb"
+  }
+ },
+ "second_checkpoint": {
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "receipt": {
+   "source_contract_sha256": "dad385ba8976a404d505562bb3f65d6ca9ac2ee9adb98b878ee8c6442f64436d",
+   "base_model_sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+   "full_model_sha256": "3febc501d5a59987b9cbd9e23d0fb02ad45fbd49f745be09caebfd892ea0ed29",
+   "all_policy_entries": 19683,
+   "wrong_policy_entries": 0,
+   "pretrained_scalars_unchanged": 134515008
+  },
+  "prompts": 78,
+  "wrong_tokens": 0
+ }
+}

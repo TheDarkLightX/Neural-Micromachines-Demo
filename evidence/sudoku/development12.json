@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "kind": "ambiguous_sat",
+    "puzzle": "0021010400121200",
+    "clues": 8,
+    "solution_count": 2,
+    "expected_first": "3421213443121243",
+    "direct_conflict": false
+  },
+  {
+    "id": 2,
+    "kind": "latent_unsat",
+    "puzzle": "0400000400200030",
+    "clues": 4,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": false
+  },
+  {
+    "id": 3,
+    "kind": "direct_conflict_unsat",
+    "puzzle": "0000010130000003",
+    "clues": 4,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": true
+  },
+  {
+    "id": 4,
+    "kind": "latent_unsat",
+    "puzzle": "0100000200000210",
+    "clues": 4,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": false
+  },
+  {
+    "id": 5,
+    "kind": "ambiguous_sat",
+    "puzzle": "0002000001030014",
+    "clues": 5,
+    "solution_count": 3,
+    "expected_first": "1342243141233214",
+    "direct_conflict": false
+  },
+  {
+    "id": 6,
+    "kind": "direct_conflict_unsat",
+    "puzzle": "0000010200331004",
+    "clues": 6,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": true
+  },
+  {
+    "id": 7,
+    "kind": "direct_conflict_unsat",
+    "puzzle": "0004400042024300",
+    "clues": 7,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": true
+  },
+  {
+    "id": 8,
+    "kind": "unique_sat",
+    "puzzle": "3004410200001423",
+    "clues": 9,
+    "solution_count": 1,
+    "expected_first": "3214413223411423",
+    "direct_conflict": false
+  },
+  {
+    "id": 9,
+    "kind": "latent_unsat",
+    "puzzle": "0000400202010300",
+    "clues": 5,
+    "solution_count": 0,
+    "expected_first": null,
+    "direct_conflict": false
+  },
+  {
+    "id": 10,
+    "kind": "ambiguous_sat",
+    "puzzle": "0010002442010002",
+    "clues": 7,
+    "solution_count": 2,
+    "expected_first": "2413132442313142",
+    "direct_conflict": false
+  },
+  {
+    "id": 11,
+    "kind": "unique_sat",
+    "puzzle": "0400000040103040",
+    "clues": 5,
+    "solution_count": 1,
+    "expected_first": "2431132442133142",
+    "direct_conflict": false
+  },
+  {
+    "id": 12,
+    "kind": "unique_sat",
+    "puzzle": "0124243112000010",
+    "clues": 10,
+    "solution_count": 1,
+    "expected_first": "3124243112434312",
+    "direct_conflict": false
+  }
+]
