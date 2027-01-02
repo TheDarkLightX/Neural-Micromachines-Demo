@@ -1,0 +1,33 @@
+{
+  "reachable_exact": 434,
+  "reachable_cases": 434,
+  "benchmark_exact": 100,
+  "benchmark_cases": 100,
+  "terminal": {
+    "mask": 4095,
+    "edge": 12,
+    "token_id": 17,
+    "margin": 41.16717529296875,
+    "finite": true,
+    "legal": true
+  },
+  "showcase_score": {
+    "AI": 3,
+    "Human": 1
+  },
+  "observed_all_human_paths": {
+    "paths": 3024,
+    "terminal_difference_counts": {
+      "2": 600,
+      "4": 2424
+    },
+    "ai_masks": 434,
+    "min_difference": 2
+  },
+  "ordinary_no_mark": {
+    "logits": 4276224,
+    "changed_bits": 0,
+    "changed_top1": 0
+  },
+  "model_sha256": "b194ae1e04cbc95fb0fa3886cec9a8feabafb0474c88486be2fe83cb5832cfec"
+}

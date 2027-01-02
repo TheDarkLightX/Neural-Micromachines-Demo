@@ -1,0 +1,1066 @@
+{
+  "base_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696",
+  "base_state_before": "58ce9e9c64cd3216a4a09ed1d7dccd1e7585242fd1bfffca9c0e0c5c7e30ab35",
+  "ordinary_logits_before": [
+    "dde56838a1f59b67c1d35796b89283ff084b2c078f22425a0725402dff84b0eb",
+    "af28b59e0d85c52de54a53b7e85cf535aa76be2709c8cf8eab3013a4fd746dc7",
+    "e4c0213ca9b44e6811a5acc7fe47edce28a6d3a0b9a6e99ce8c2cf8fd2752e1f"
+  ],
+  "formulas_sha256": "9acdbbf6580fa3b4aa67a5e703075bf88d5e771cff44c09af12d292905747ea6",
+  "extended_formulas_sha256": "207965b53ce1fd249ea6d2734c0f98eef311edb318ebde147ba2a7f144c7ea97",
+  "head_sha256": "ed8b64b9cbb768cd864ee3a6c0e27166dab9b50beb176308ef1be0d88c519b0d",
+  "runtime": {
+    "torch": "2.7.1+cpu",
+    "transformers": "5.3.0",
+    "python": "3.12.16"
+  },
+  "head_parameters": 4,
+  "load_control_seconds": 10.437421287999314,
+  "cases": [
+    {
+      "id": "pigeonhole-4-into-3",
+      "variables": 12,
+      "clauses": 34,
+      "actual": {
+        "status": "UNSAT",
+        "witness": null,
+        "assignments_evaluated": 4096
+      },
+      "independent": {
+        "status": "UNSAT",
+        "witness": null,
+        "solutions": 0
+      },
+      "match": true,
+      "seconds": 0.03715142000146443
+    },
+    {
+      "id": "pigeonhole-3-into-3",
+      "variables": 9,
+      "clauses": 21,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "assignments_evaluated": 512
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "solutions": 6
+      },
+      "match": true,
+      "seconds": 0.003700843997648917
+    },
+    {
+      "id": "tseitin-10-vertex-even",
+      "variables": 15,
+      "clauses": 40,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 32768
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 64
+      },
+      "match": true,
+      "seconds": 0.12487758100178326
+    },
+    {
+      "id": "tseitin-10-vertex-odd",
+      "variables": 15,
+      "clauses": 40,
+      "actual": {
+        "status": "UNSAT",
+        "witness": null,
+        "assignments_evaluated": 32768
+      },
+      "independent": {
+        "status": "UNSAT",
+        "witness": null,
+        "solutions": 0
+      },
+      "match": true,
+      "seconds": 0.1739331829958246
+    },
+    {
+      "id": "complete-graph-4-three-colors",
+      "variables": 12,
+      "clauses": 34,
+      "actual": {
+        "status": "UNSAT",
+        "witness": null,
+        "assignments_evaluated": 4096
+      },
+      "independent": {
+        "status": "UNSAT",
+        "witness": null,
+        "solutions": 0
+      },
+      "match": true,
+      "seconds": 0.021011523997003678
+    },
+    {
+      "id": "empty-formula",
+      "variables": 16,
+      "clauses": 0,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 65536
+      },
+      "match": true,
+      "seconds": 0.282780695000838
+    },
+    {
+      "id": "empty-clause",
+      "variables": 16,
+      "clauses": 1,
+      "actual": {
+        "status": "UNSAT",
+        "witness": null,
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "UNSAT",
+        "witness": null,
+        "solutions": 0
+      },
+      "match": true,
+      "seconds": 0.2879394920018967
+    },
+    {
+      "id": "tautology-and-unit",
+      "variables": 16,
+      "clauses": 3,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 32768
+      },
+      "match": true,
+      "seconds": 0.291693065999425
+    },
+    {
+      "id": "random16-64-0",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "solutions": 2
+      },
+      "match": true,
+      "seconds": 0.5362220949973562
+    },
+    {
+      "id": "random16-64-1",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 6
+      },
+      "match": true,
+      "seconds": 0.22822863700275775
+    },
+    {
+      "id": "random16-64-2",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "solutions": 4
+      },
+      "match": true,
+      "seconds": 0.2436828889985918
+    },
+    {
+      "id": "random16-64-3",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 5
+      },
+      "match": true,
+      "seconds": 0.23946667000564048
+    },
+    {
+      "id": "random16-64-4",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 38
+      },
+      "match": true,
+      "seconds": 0.2420066720005707
+    },
+    {
+      "id": "random16-64-5",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "solutions": 3
+      },
+      "match": true,
+      "seconds": 0.23783154400007334
+    },
+    {
+      "id": "random16-64-6",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "solutions": 11
+      },
+      "match": true,
+      "seconds": 0.23499722899578046
+    },
+    {
+      "id": "random16-64-7",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "solutions": 1
+      },
+      "match": true,
+      "seconds": 0.235179868999694
+    },
+    {
+      "id": "planted16-64-0",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "solutions": 13
+      },
+      "match": true,
+      "seconds": 0.22998694900161354
+    },
+    {
+      "id": "planted16-64-1",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "solutions": 4
+      },
+      "match": true,
+      "seconds": 0.34980318500311114
+    },
+    {
+      "id": "planted16-64-2",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 6
+      },
+      "match": true,
+      "seconds": 0.3102513030025875
+    },
+    {
+      "id": "planted16-64-3",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "solutions": 6
+      },
+      "match": true,
+      "seconds": 0.3067752169954474
+    },
+    {
+      "id": "subdivided-tseitin-16-edge-even",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 64
+      },
+      "match": true,
+      "seconds": 0.3264976420032326
+    },
+    {
+      "id": "subdivided-tseitin-16-edge-odd",
+      "variables": 16,
+      "clauses": 64,
+      "actual": {
+        "status": "UNSAT",
+        "witness": null,
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "UNSAT",
+        "witness": null,
+        "solutions": 0
+      },
+      "match": true,
+      "seconds": 0.3035507839958882
+    },
+    {
+      "id": "last-witness-16",
+      "variables": 16,
+      "clauses": 16,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "solutions": 1
+      },
+      "match": true,
+      "seconds": 0.23923901800299063
+    },
+    {
+      "id": "first-witness-16",
+      "variables": 16,
+      "clauses": 16,
+      "actual": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments_evaluated": 65536
+      },
+      "independent": {
+        "status": "SAT",
+        "witness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "solutions": 1
+      },
+      "match": true,
+      "seconds": 0.24251555999944685
+    }
+  ],
+  "base_state_after": "58ce9e9c64cd3216a4a09ed1d7dccd1e7585242fd1bfffca9c0e0c5c7e30ab35",
+  "ordinary_logits_after": [
+    "dde56838a1f59b67c1d35796b89283ff084b2c078f22425a0725402dff84b0eb",
+    "af28b59e0d85c52de54a53b7e85cf535aa76be2709c8cf8eab3013a4fd746dc7",
+    "e4c0213ca9b44e6811a5acc7fe47edce28a6d3a0b9a6e99ce8c2cf8fd2752e1f"
+  ],
+  "unchanged": true
+}

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.180 --> 00:00:04.724
+Can you find a solution that satisfies every rule? Or prove that none exists?
+
+00:00:05.044 --> 00:00:11.060
+Three guests, three rooms. Each guest needs their own room. The model finds a valid arrangement.
+
+00:00:11.380 --> 00:00:16.436
+Add one guest. Now no arrangement works. The model correctly says impossible.
+
+00:00:16.756 --> 00:00:22.239
+We integrated a tiny Boolean logic head into Qwen, with just four fixed coefficients.
+
+00:00:22.559 --> 00:00:28.831
+In a harder test, sixteen switches mean over 65,000 settings. The model checks every one.
+
+00:00:29.151 --> 00:00:36.255
+24 out of 24 test cases were exact. Every witness checked, and the original weights stayed unchanged.
+
+00:00:36.575 --> 00:00:40.863
+Programmable AI. Exact answers to bounded logic problems.

@@ -1,0 +1,25 @@
+{
+  "mac": {
+    "original_graph_sha256": "ef44e7212e61685f213e8182273f97963461b039608c681af058e9e4c0d35ae5",
+    "reconstruction_exact": true,
+    "operations": {
+      "Add": 238,
+      "Sub": 53,
+      "Mul": 134,
+      "Relu": 104
+    }
+  },
+  "add": {
+    "original_graph_sha256": "c37040e437ad52439b36965fb1d69941a24f63f1da5171f67926cf5bc9001d39",
+    "reconstruction_exact": true,
+    "operations": {
+      "Scan": 1,
+      "Add": 3,
+      "Sub": 3,
+      "Relu": 2,
+      "Mul": 1,
+      "Identity": 2
+    }
+  },
+  "coefficient_mutation_control": "invalid output refused"
+}

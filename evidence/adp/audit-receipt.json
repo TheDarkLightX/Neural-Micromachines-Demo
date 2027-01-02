@@ -1,0 +1,18 @@
+{
+  "unit": {
+    "neural_local_cells": 78608,
+    "whole_charts": 961,
+    "chart_cells": 16641,
+    "exhaustive_candidate_tree_evaluations": 334921,
+    "seconds": 1.5031979640043573,
+    "status": "PASS"
+  },
+  "weighted": {
+    "neural_local_cells": 78608,
+    "whole_charts": 961,
+    "chart_cells": 16641,
+    "exhaustive_candidate_tree_evaluations": 334921,
+    "seconds": 2.5421057700004894,
+    "status": "PASS"
+  }
+}

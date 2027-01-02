@@ -23,6 +23,29 @@ for (const t of T.templates) for (const u of [t.video?.src, t.video?.poster, t.v
 // 2. The SAT files still match their published checksums.
 for (const line of read('SAT-SHA256SUMS').trim().split('\n')) { const [h, f] = line.split(/\s+/); ok(sha(readFileSync(join(root, f))) === h, `SAT-SHA256SUMS: ${f} differs`); }
 
+// 2b. The newly released recordings and evidence remain unchanged.
+for (const line of read('DEMO-SHA256SUMS').trim().split('\n')) {
+  const [h, f] = line.split(/\s+/);
+  ok(sha(readFileSync(join(root, f))) === h, `DEMO-SHA256SUMS: ${f} differs`);
+}
+const data = p => JSON.parse(read('evidence/' + p));
+const nim = data('nim/benchmark-summary.json');
+ok(nim.scores.typed_edited.winning === 100 && nim.scores.natural_base.winning === 0 && data('nim/reachable-replay.json').actual_observed_policy_tree.terminals.ai_win === 196, 'Nim scores differ');
+const dots = data('dots/replay-summary.json');
+ok(dots.benchmark_exact === 100 && dots.reachable_exact === 434 && dots.observed_all_human_paths.paths === 3024 && dots.observed_all_human_paths.min_difference === 2, 'Dots results differ');
+const circuit = data('circuit/proof-summary.json');
+ok(circuit.edited_exact_100 === 100 && circuit.base_typed_raw === 0 && circuit.base_typed_constrained === 17 && circuit.observed_paths === 1329 && circuit.observed_losses === 0, 'Circuit Claim results differ');
+const loop = data('contract-loop/recorded-run.json').observations;
+ok(loop.before.result.status === 'UNSAT' && loop.after.result.status === 'SAT' && loop.after.result.x === 1 && loop.after.result.y === 2 && loop.undo.full_model_sha256 === loop.before.full_model_sha256 && loop.undo.result.status === 'UNSAT' && loop.before.status === 'experimental-numeric-refused', 'Contract edit/undo recording differs');
+const mul = data('multiplication/extended-receipt.json'), biggest = mul.cases.find(c=>c.operand_digits.every(d=>d===32000));
+ok(biggest?.match && biggest.output_digits === 64000 && Math.round(biggest.seconds * 1000) === 14337 && mul.unchanged, 'Multiplication evidence differs');
+const graph = data('graph/receipt.json');
+ok(graph.graphs === 120 && graph.distance_values === 296960 && graph.head_parameters === 7 && graph.cases.reduce((n,c)=>n+c.matched,0) === 296960 && graph.unchanged, 'Graph results differ');
+const sat = data('qwen-sat/receipt.json');
+ok(sat.cases.length === 24 && sat.cases.every(c=>c.match) && sat.head_parameters === 4 && sat.unchanged, 'Typed SAT results differ');
+const adp = data('adp/qwen-receipt.json');
+ok(adp.cases.length === 20 && adp.cases.every(c=>c.exact && c.actual.score===c.witness_cost) && adp.head_parameters === 180 && adp.unchanged, 'Neural ADP results differ');
+
 // 3. The small move index is exactly the full recording.
 const obs = JSON.parse(read('evidence/tictactoe/observations.json')), idx = JSON.parse(read('evidence/tictactoe/moves.json')), run = JSON.parse(read('evidence/tictactoe/recorded-run.json'));
 ok(Object.keys(idx.moves).length + Object.keys(idx.final).length === obs.observations.length, 'moves.json: wrong size');

@@ -1,0 +1,30 @@
+{
+  "base_natural": {
+    "strict_optimal": 34,
+    "strict_legal": 81,
+    "generous_optimal": 95,
+    "generous_legal": 95,
+    "cases": 100
+  },
+  "base_typed": {
+    "optimal": 0,
+    "legal": 0,
+    "exact_lowest_tie": 0,
+    "cases": 100
+  },
+  "compiled_typed": {
+    "optimal": 100,
+    "legal": 100,
+    "exact_lowest_tie": 100,
+    "cases": 100
+  },
+  "observed_paths": {
+    "paths": 3024,
+    "terminal_difference_counts": {
+      "2": 600,
+      "4": 2424
+    },
+    "ai_masks": 434,
+    "min_difference": 2
+  }
+}

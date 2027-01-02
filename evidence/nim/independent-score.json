@@ -1,0 +1,28 @@
+{
+  "ordered_columns": [
+    "legal",
+    "winning",
+    "exact_tie_break"
+  ],
+  "scores": {
+    "typed_edited": [
+      100,
+      100,
+      100
+    ],
+    "natural_base": [
+      0,
+      0,
+      0
+    ],
+    "typed_base": [
+      0,
+      0,
+      0
+    ]
+  },
+  "recorded_edited_tokens": 19300,
+  "observed_policy_AI_turn_states": 41,
+  "winning_paths": 196,
+  "losing_paths": 0
+}

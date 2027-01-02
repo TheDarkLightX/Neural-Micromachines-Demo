@@ -1,0 +1,509 @@
+{
+  "schema": "frozen-circuit-claim-benchmark-v1",
+  "seed": 348271,
+  "source_sha256": "8f65493bf1940b50bbc9854c0ae3508611fee6fbf8f000de0013ce94e0d722ed",
+  "sample": "uniform deterministic 100 without replacement from 511 legal ongoing binary occupancies",
+  "score": "exact raw greedy next-token output matches deterministic contract move",
+  "cases": [
+    {
+      "board": "000000010",
+      "expected": 3,
+      "occupied": 1
+    },
+    {
+      "board": "000001001",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "000001010",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "000010100",
+      "expected": 2,
+      "occupied": 2
+    },
+    {
+      "board": "000011110",
+      "expected": 3,
+      "occupied": 4
+    },
+    {
+      "board": "000011111",
+      "expected": 3,
+      "occupied": 5
+    },
+    {
+      "board": "000100001",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "000100100",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "000100101",
+      "expected": 4,
+      "occupied": 3
+    },
+    {
+      "board": "000101001",
+      "expected": 1,
+      "occupied": 3
+    },
+    {
+      "board": "000110000",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "000110110",
+      "expected": 2,
+      "occupied": 4
+    },
+    {
+      "board": "000111001",
+      "expected": 7,
+      "occupied": 4
+    },
+    {
+      "board": "000111010",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "000111011",
+      "expected": 6,
+      "occupied": 5
+    },
+    {
+      "board": "000111110",
+      "expected": 8,
+      "occupied": 5
+    },
+    {
+      "board": "001000001",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "001001011",
+      "expected": 4,
+      "occupied": 4
+    },
+    {
+      "board": "001011110",
+      "expected": 8,
+      "occupied": 5
+    },
+    {
+      "board": "001100010",
+      "expected": 1,
+      "occupied": 3
+    },
+    {
+      "board": "001101010",
+      "expected": 0,
+      "occupied": 4
+    },
+    {
+      "board": "001110001",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "001110011",
+      "expected": 5,
+      "occupied": 5
+    },
+    {
+      "board": "001111011",
+      "expected": 1,
+      "occupied": 6
+    },
+    {
+      "board": "001111110",
+      "expected": 1,
+      "occupied": 6
+    },
+    {
+      "board": "010001010",
+      "expected": 4,
+      "occupied": 3
+    },
+    {
+      "board": "010001100",
+      "expected": 3,
+      "occupied": 3
+    },
+    {
+      "board": "010001111",
+      "expected": 4,
+      "occupied": 5
+    },
+    {
+      "board": "010010000",
+      "expected": 0,
+      "occupied": 2
+    },
+    {
+      "board": "010010001",
+      "expected": 5,
+      "occupied": 3
+    },
+    {
+      "board": "010101001",
+      "expected": 4,
+      "occupied": 4
+    },
+    {
+      "board": "010101011",
+      "expected": 4,
+      "occupied": 5
+    },
+    {
+      "board": "010110001",
+      "expected": 0,
+      "occupied": 4
+    },
+    {
+      "board": "010110011",
+      "expected": 5,
+      "occupied": 5
+    },
+    {
+      "board": "010110111",
+      "expected": 5,
+      "occupied": 6
+    },
+    {
+      "board": "010111101",
+      "expected": 7,
+      "occupied": 6
+    },
+    {
+      "board": "011000010",
+      "expected": 3,
+      "occupied": 3
+    },
+    {
+      "board": "011000100",
+      "expected": 3,
+      "occupied": 3
+    },
+    {
+      "board": "011010100",
+      "expected": 5,
+      "occupied": 4
+    },
+    {
+      "board": "011011001",
+      "expected": 7,
+      "occupied": 5
+    },
+    {
+      "board": "011011111",
+      "expected": 3,
+      "occupied": 7
+    },
+    {
+      "board": "011100000",
+      "expected": 4,
+      "occupied": 3
+    },
+    {
+      "board": "011100111",
+      "expected": 4,
+      "occupied": 6
+    },
+    {
+      "board": "011101011",
+      "expected": 4,
+      "occupied": 6
+    },
+    {
+      "board": "011101111",
+      "expected": 4,
+      "occupied": 7
+    },
+    {
+      "board": "011111010",
+      "expected": 0,
+      "occupied": 6
+    },
+    {
+      "board": "011111100",
+      "expected": 7,
+      "occupied": 6
+    },
+    {
+      "board": "011111110",
+      "expected": 0,
+      "occupied": 7
+    },
+    {
+      "board": "100000100",
+      "expected": 1,
+      "occupied": 2
+    },
+    {
+      "board": "100000110",
+      "expected": 3,
+      "occupied": 3
+    },
+    {
+      "board": "100001110",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "100001111",
+      "expected": 4,
+      "occupied": 5
+    },
+    {
+      "board": "100010010",
+      "expected": 3,
+      "occupied": 3
+    },
+    {
+      "board": "100010110",
+      "expected": 3,
+      "occupied": 4
+    },
+    {
+      "board": "100011001",
+      "expected": 7,
+      "occupied": 4
+    },
+    {
+      "board": "100011100",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "100100001",
+      "expected": 7,
+      "occupied": 3
+    },
+    {
+      "board": "100100100",
+      "expected": 4,
+      "occupied": 3
+    },
+    {
+      "board": "100101010",
+      "expected": 2,
+      "occupied": 4
+    },
+    {
+      "board": "100110001",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "100110011",
+      "expected": 6,
+      "occupied": 5
+    },
+    {
+      "board": "100110100",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "100110111",
+      "expected": 1,
+      "occupied": 6
+    },
+    {
+      "board": "101000100",
+      "expected": 1,
+      "occupied": 3
+    },
+    {
+      "board": "101010011",
+      "expected": 5,
+      "occupied": 5
+    },
+    {
+      "board": "101011000",
+      "expected": 1,
+      "occupied": 4
+    },
+    {
+      "board": "101011101",
+      "expected": 1,
+      "occupied": 6
+    },
+    {
+      "board": "101100100",
+      "expected": 8,
+      "occupied": 4
+    },
+    {
+      "board": "101101000",
+      "expected": 7,
+      "occupied": 4
+    },
+    {
+      "board": "101101101",
+      "expected": 4,
+      "occupied": 6
+    },
+    {
+      "board": "101101110",
+      "expected": 4,
+      "occupied": 6
+    },
+    {
+      "board": "101101111",
+      "expected": 4,
+      "occupied": 7
+    },
+    {
+      "board": "101110001",
+      "expected": 1,
+      "occupied": 5
+    },
+    {
+      "board": "101111100",
+      "expected": 1,
+      "occupied": 6
+    },
+    {
+      "board": "110000001",
+      "expected": 5,
+      "occupied": 3
+    },
+    {
+      "board": "110000011",
+      "expected": 4,
+      "occupied": 4
+    },
+    {
+      "board": "110001101",
+      "expected": 3,
+      "occupied": 5
+    },
+    {
+      "board": "110010100",
+      "expected": 3,
+      "occupied": 4
+    },
+    {
+      "board": "110011001",
+      "expected": 2,
+      "occupied": 5
+    },
+    {
+      "board": "110011011",
+      "expected": 3,
+      "occupied": 6
+    },
+    {
+      "board": "110011101",
+      "expected": 2,
+      "occupied": 6
+    },
+    {
+      "board": "110100011",
+      "expected": 4,
+      "occupied": 5
+    },
+    {
+      "board": "110110001",
+      "expected": 2,
+      "occupied": 5
+    },
+    {
+      "board": "110110010",
+      "expected": 6,
+      "occupied": 5
+    },
+    {
+      "board": "110111011",
+      "expected": 2,
+      "occupied": 7
+    },
+    {
+      "board": "110111101",
+      "expected": 7,
+      "occupied": 7
+    },
+    {
+      "board": "111000000",
+      "expected": 4,
+      "occupied": 3
+    },
+    {
+      "board": "111001000",
+      "expected": 4,
+      "occupied": 4
+    },
+    {
+      "board": "111001100",
+      "expected": 4,
+      "occupied": 5
+    },
+    {
+      "board": "111001111",
+      "expected": 4,
+      "occupied": 7
+    },
+    {
+      "board": "111010100",
+      "expected": 3,
+      "occupied": 5
+    },
+    {
+      "board": "111010101",
+      "expected": 3,
+      "occupied": 6
+    },
+    {
+      "board": "111011001",
+      "expected": 3,
+      "occupied": 6
+    },
+    {
+      "board": "111101001",
+      "expected": 4,
+      "occupied": 6
+    },
+    {
+      "board": "111101101",
+      "expected": 4,
+      "occupied": 7
+    },
+    {
+      "board": "111101111",
+      "expected": 4,
+      "occupied": 8
+    },
+    {
+      "board": "111110000",
+      "expected": 5,
+      "occupied": 5
+    },
+    {
+      "board": "111110001",
+      "expected": 5,
+      "occupied": 6
+    },
+    {
+      "board": "111111000",
+      "expected": 7,
+      "occupied": 6
+    },
+    {
+      "board": "111111011",
+      "expected": 6,
+      "occupied": 8
+    }
+  ]
+}

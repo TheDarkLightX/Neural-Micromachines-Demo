@@ -1,0 +1,310 @@
+{
+  "kind": "actual stock model gameplay; predeclared worst-case legal human script",
+  "ai_first": true,
+  "score": {
+    "AI": 3,
+    "Human": 1
+  },
+  "history": [
+    {
+      "move": 1,
+      "player": "AI",
+      "edge": 0,
+      "before_mask": 0,
+      "after_mask": 1,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "Human",
+      "model_receipt": {
+        "mask": 0,
+        "edge": 0,
+        "token_id": 32,
+        "margin": 33.08924102783203,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 2,
+      "player": "Human",
+      "edge": 1,
+      "before_mask": 1,
+      "after_mask": 3,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "AI"
+    },
+    {
+      "move": 3,
+      "player": "AI",
+      "edge": 2,
+      "before_mask": 3,
+      "after_mask": 7,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "Human",
+      "model_receipt": {
+        "mask": 3,
+        "edge": 2,
+        "token_id": 34,
+        "margin": 15.263099670410156,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 4,
+      "player": "Human",
+      "edge": 3,
+      "before_mask": 7,
+      "after_mask": 15,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "AI"
+    },
+    {
+      "move": 5,
+      "player": "AI",
+      "edge": 10,
+      "before_mask": 15,
+      "after_mask": 1039,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "Human",
+      "model_receipt": {
+        "mask": 15,
+        "edge": 10,
+        "token_id": 72,
+        "margin": 20.611961364746094,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 6,
+      "player": "Human",
+      "edge": 4,
+      "before_mask": 1039,
+      "after_mask": 1055,
+      "new_boxes": [],
+      "scores": {
+        "AI": 0,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "next_turn": "AI"
+    },
+    {
+      "move": 7,
+      "player": "AI",
+      "edge": 9,
+      "before_mask": 1055,
+      "after_mask": 1567,
+      "new_boxes": [
+        2
+      ],
+      "scores": {
+        "AI": 1,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        "AI",
+        null
+      ],
+      "next_turn": "AI",
+      "model_receipt": {
+        "mask": 1055,
+        "edge": 9,
+        "token_id": 41,
+        "margin": 9.024345397949219,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 8,
+      "player": "AI",
+      "edge": 5,
+      "before_mask": 1567,
+      "after_mask": 1599,
+      "new_boxes": [],
+      "scores": {
+        "AI": 1,
+        "Human": 0
+      },
+      "owners": [
+        null,
+        null,
+        "AI",
+        null
+      ],
+      "next_turn": "Human",
+      "model_receipt": {
+        "mask": 1567,
+        "edge": 5,
+        "token_id": 37,
+        "margin": 10.974266052246094,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 9,
+      "player": "Human",
+      "edge": 11,
+      "before_mask": 1599,
+      "after_mask": 3647,
+      "new_boxes": [
+        3
+      ],
+      "scores": {
+        "AI": 1,
+        "Human": 1
+      },
+      "owners": [
+        null,
+        null,
+        "AI",
+        "Human"
+      ],
+      "next_turn": "Human"
+    },
+    {
+      "move": 10,
+      "player": "Human",
+      "edge": 6,
+      "before_mask": 3647,
+      "after_mask": 3711,
+      "new_boxes": [],
+      "scores": {
+        "AI": 1,
+        "Human": 1
+      },
+      "owners": [
+        null,
+        null,
+        "AI",
+        "Human"
+      ],
+      "next_turn": "AI"
+    },
+    {
+      "move": 11,
+      "player": "AI",
+      "edge": 7,
+      "before_mask": 3711,
+      "after_mask": 3839,
+      "new_boxes": [
+        0
+      ],
+      "scores": {
+        "AI": 2,
+        "Human": 1
+      },
+      "owners": [
+        "AI",
+        null,
+        "AI",
+        "Human"
+      ],
+      "next_turn": "AI",
+      "model_receipt": {
+        "mask": 3711,
+        "edge": 7,
+        "token_id": 39,
+        "margin": 4.187126159667969,
+        "finite": true,
+        "legal": true
+      }
+    },
+    {
+      "move": 12,
+      "player": "AI",
+      "edge": 8,
+      "before_mask": 3839,
+      "after_mask": 4095,
+      "new_boxes": [
+        1
+      ],
+      "scores": {
+        "AI": 3,
+        "Human": 1
+      },
+      "owners": [
+        "AI",
+        "AI",
+        "AI",
+        "Human"
+      ],
+      "next_turn": null,
+      "model_receipt": {
+        "mask": 3839,
+        "edge": 8,
+        "token_id": 40,
+        "margin": 12.78118896484375,
+        "finite": true,
+        "legal": true
+      }
+    }
+  ],
+  "final_board": "\u25cf\u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u25cf\n\u2502 AI\u2502 AI\u2502 \n\u25cf\u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u25cf\n\u2502 AI\u2502  H\u2502 \n\u25cf\u2500\u2500\u2500\u25cf\u2500\u2500\u2500\u25cf\nScore AI 3 : 1 Human",
+  "human_script": [
+    1,
+    3,
+    4,
+    11,
+    6
+  ]
+}

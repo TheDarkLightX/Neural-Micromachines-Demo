@@ -1,0 +1,608 @@
+{
+  "cases": 100,
+  "optimal": 34,
+  "legal": 81,
+  "rows": [
+    {
+      "id": 1,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 2,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 3,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 4,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 5,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 6,
+      "answer": 10,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 7,
+      "answer": null,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 8,
+      "answer": 1,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 9,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 10,
+      "answer": 10,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 11,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 12,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 13,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 14,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 15,
+      "answer": 1,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 16,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 17,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 18,
+      "answer": null,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 19,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 20,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 21,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 22,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 23,
+      "answer": 10,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 24,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 25,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 26,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 27,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 28,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 29,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 30,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 31,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 32,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 33,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 34,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 35,
+      "answer": null,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 36,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 37,
+      "answer": 10,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 38,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 39,
+      "answer": 1,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 40,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 41,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 42,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 43,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 44,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 45,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 46,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 47,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 48,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 49,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 50,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 51,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 52,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 53,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 54,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 55,
+      "answer": 1,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 56,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 57,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 58,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 59,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 60,
+      "answer": 1,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 61,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 62,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 63,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 64,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 65,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 66,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 67,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 68,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 69,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 70,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 71,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 72,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 73,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 74,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 75,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 76,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 77,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 78,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 79,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 80,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 81,
+      "answer": 0,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 82,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 83,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 84,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 85,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 86,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 87,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 88,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 89,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 90,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 91,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 92,
+      "answer": null,
+      "optimal": false,
+      "legal": false
+    },
+    {
+      "id": 93,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 94,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 95,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 96,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 97,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 98,
+      "answer": 0,
+      "optimal": true,
+      "legal": true
+    },
+    {
+      "id": 99,
+      "answer": 0,
+      "optimal": false,
+      "legal": true
+    },
+    {
+      "id": 100,
+      "answer": 1,
+      "optimal": false,
+      "legal": true
+    }
+  ],
+  "scope": "single first-answer supplementary score; same frozen natural prompt outputs as primary"
+}

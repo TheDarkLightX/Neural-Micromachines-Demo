@@ -7,6 +7,17 @@
 <meta name="description" content="Write a behavioral contract, compile it into the weights of a real pretrained model, check the result, run it, then edit or undo.">
 <meta name="claude:search" content="A website for a contract-to-weights compiler. Visitors edit a behavioral contract, compile it into neural weights, see the check and hashes, run the model, and undo. Minimal dark navy design with copper accents, and templates for Tic-Tac-Toe, bounded logic and 4x4 Sudoku.">
 <meta name="theme-color" content="#0a1424">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neural Micromachines — Tiny models punching above their weight">
+<meta property="og:description" content="Real neural weights, exact bounded tasks. Explore actual recorded results, reproducible evidence and the contract workbench.">
+<meta property="og:url" content="https://thedarklightx.github.io/Neural-Micromachines-Demo/">
+<meta property="og:image" content="https://thedarklightx.github.io/Neural-Micromachines-Demo/assets/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="100/100 frozen 4×4 Sudoku puzzles and a 64,000-digit exact product with typed neural weights; bounded measured experiments.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thedarklightx.github.io/Neural-Micromachines-Demo/assets/share-card.png">
+
 <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
@@ -17,7 +28,7 @@
 <body>
 <a class="skip" href="#workbench">Skip to the workbench</a>
 <header class="top">
-  <a class="brand" href="index.html">Neural Micromachines</a><span class="draft" id="draft-notice">Private draft</span>
+  <a class="brand" href="index.html">Neural Micromachines</a>
   <nav aria-label="Main"><a href="#templates">Templates</a><a href="#evidence">Evidence</a><a href="live.html">Life Lab</a><a href="sat.html">SAT Lab</a></nav>
 </header>
 <main>
@@ -43,7 +54,7 @@
 
 <section id="templates" aria-labelledby="tp-title">
   <h2 id="tp-title">Templates</h2>
-  <p class="intro">Each is one contract, compiled into the same small language model. No solver runs beside it.</p>
+  <p class="intro">Tiny models punching above their weight. Real model outputs from bounded contracts: standard SmolLM2 checkpoints and typed Qwen3.5 neural heads. Recorded results are labeled; the browser does not invent model answers.</p>
   <div id="gallery"></div>
   <p class="next" id="upcoming"></p>
 </section>
@@ -61,7 +72,7 @@ cd evidence/sudoku &amp;&amp; python3 recount.py &amp;&amp; python3 verify_cases
   </details>
 </section>
 </main>
-<footer><p>Research by Dana Edwards. Each guarantee covers its stated contract, model file and runtime. It says nothing about general intelligence or other models. Base model: <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M">SmolLM2-135M</a> by Hugging Face TB, Apache 2.0.</p>
+<footer><p>Research by Dana Edwards. Each guarantee covers its stated contract, model file and runtime. It says nothing about general intelligence or other models. Base models: <a href="https://huggingface.co/HuggingFaceTB/SmolLM2-135M">SmolLM2-135M</a> by Hugging Face TB and <a href="https://huggingface.co/Qwen/Qwen3.5-0.8B">Qwen3.5-0.8B</a> by Qwen, Apache 2.0.</p>
 <p><a href="live.html">Life Lab</a><a href="life-replay.html">Life replay</a><a href="sat.html">SAT Lab</a><a href="sat-replay.html">SAT replay</a></p></footer>
 </body>
 </html>

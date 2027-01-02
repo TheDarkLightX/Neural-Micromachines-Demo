@@ -1,0 +1,9 @@
+{
+  "paths": 3024,
+  "terminal_difference_counts": {
+    "2": 600,
+    "4": 2424
+  },
+  "ai_masks": 434,
+  "min_difference": 2
+}

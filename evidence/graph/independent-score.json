@@ -1,0 +1,10 @@
+{
+  "graphs": 120,
+  "all_pairs_distances": 296960,
+  "neural_cells": 16220160,
+  "unreachable_values": 90389,
+  "all_match": true,
+  "recorded_base_hash_unchanged": true,
+  "recorded_ordinary_controls_unchanged": 4,
+  "median_head_seconds": 0.00639200000296114
+}

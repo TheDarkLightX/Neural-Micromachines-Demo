@@ -1,0 +1,4367 @@
+{
+  "base_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "benchmark_sha256": "0976ddeb5ccfe363fa8bc8b270405b025e58d759397de9cae8f663fd067a3718",
+  "chosen_prompt": "direct",
+  "model_load_s": 3.2958073830013745,
+  "natural_optimal": 95,
+  "natural_legal": 95,
+  "natural_wall_s": 132.75795287499932,
+  "typed_optimal": 0,
+  "typed_legal": 0,
+  "typed_wall_s": 3.8458771420009725,
+  "natural": [
+    {
+      "mask": 804,
+      "bits": "001001001100",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        7,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 1,
+      "choices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 4 6 7 10 11\n\nThe following example shows the same game with a different set of",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 3276,
+      "bits": "001100110011",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5
+      ],
+      "chosen_edge": 0,
+      "occupied": 6,
+      "id": 2,
+      "choices": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 4 5 8 9\n\nThe following example shows the same game with a different set of rules.\n\nThe following",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 2661,
+      "bits": "101001100101",
+      "value": 4,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 3,
+      "choices": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 4 7 8 10\n\nThe following example shows the same game with a different set of rules.\n\nThe",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 513,
+      "bits": "100000000100",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 4,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 1881,
+      "bits": "100110101110",
+      "value": 2,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 5,
+      "choices": [
+        1,
+        2,
+        5,
+        7,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 5 7 11\n\nThe following is a sample solution.\n\n#include <stdio.h>\n#",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 3051,
+      "bits": "110101111101",
+      "value": 3,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 6,
+      "choices": [
+        10,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 10\n\nThe following is a sample game of this type.\n\nThe game is played on a 2x2 grid with 12",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 3287,
+      "bits": "111010110011",
+      "value": -1,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 8,
+      "id": 7,
+      "choices": [],
+      "legal": false,
+      "optimal": false,
+      "raw_completion": " 111010110011\n\nThe following is a sample solution.\n\n#include <stdio.h>",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 4053,
+      "bits": "101010111111",
+      "value": -2,
+      "optimal_edges": [
+        1,
+        3,
+        5
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 8,
+      "choices": [
+        1,
+        3,
+        5
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 5\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 640,
+      "bits": "000000010100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 9,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 8 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 2975,
+      "bits": "111110011101",
+      "value": 3,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 9,
+      "id": 10,
+      "choices": [
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 10 11 12\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 1584,
+      "bits": "000011000110",
+      "value": 4,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 4,
+      "id": 11,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 6 7 8 11\n\nThe following example shows the same game with a different set of rules",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 256,
+      "bits": "000000001000",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 1,
+      "id": 12,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 528,
+      "bits": "000010000100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 13,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 5 6 7 8 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 3298,
+      "bits": "010001110011",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 6,
+      "id": 14,
+      "choices": [
+        0,
+        2,
+        3,
+        4,
+        8,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 3 4 8 9\n\nThe following example shows the same game with a different set of rules.\n\nThe game",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 3201,
+      "bits": "100000010011",
+      "value": 0,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 15,
+      "choices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 4 5 6 8 9\n\nThe following example shows the same game with a different set of rules.",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 2052,
+      "bits": "001000000001",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 16,
+      "choices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 4 5 6 7 8 9 10\n\nThe following example shows the same game with a",
+      "batch_wall_s": 23.1276233949975
+    },
+    {
+      "mask": 2081,
+      "bits": "100001000001",
+      "value": 0,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 3,
+      "id": 17,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10\n\nThe following example shows the same game",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 2015,
+      "bits": "111110111110",
+      "value": -1,
+      "optimal_edges": [
+        5,
+        11
+      ],
+      "chosen_edge": 5,
+      "occupied": 10,
+      "id": 18,
+      "choices": [],
+      "legal": false,
+      "optimal": false,
+      "raw_completion": " 111110111110\n\nThe following example shows the same game with a different edge-index ordering.\n\n",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 160,
+      "bits": "000001010000",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        8,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 19,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 6 8 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 2320,
+      "bits": "000010001001",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        2,
+        5,
+        6,
+        7
+      ],
+      "chosen_edge": 0,
+      "occupied": 3,
+      "id": 20,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 5 6 7 9 10\n\nThe following example shows the same game with a different set",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 793,
+      "bits": "100110001100",
+      "value": -2,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 21,
+      "choices": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 5 6 7 10 11\n\nThe following example shows the same game with a different set of rules.",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 1331,
+      "bits": "110011001010",
+      "value": 4,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 6,
+      "id": 22,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 3007,
+      "bits": "111111011101",
+      "value": 3,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 10,
+      "id": 23,
+      "choices": [
+        10,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 10\n\nThe following is a sample game of this type.\n\nThe game is played on a 2x2 grid. The player with",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 436,
+      "bits": "001011011000",
+      "value": -2,
+      "optimal_edges": [
+        1,
+        3,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 5,
+      "id": 24,
+      "choices": [
+        0,
+        1,
+        3,
+        6,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 6 9 10 11\n\nThe following example shows the same game with a different set of rules.",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 3566,
+      "bits": "011101111011",
+      "value": 0,
+      "optimal_edges": [
+        0
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 25,
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 1635,
+      "bits": "110001100110",
+      "value": 4,
+      "optimal_edges": [
+        8
+      ],
+      "chosen_edge": 8,
+      "occupied": 6,
+      "id": 26,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 7 8 11\n\nThe following example shows the same game with a different set of rules",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 3902,
+      "bits": "011111001111",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 9,
+      "id": 27,
+      "choices": [
+        0,
+        6,
+        7
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 6 7\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 3953,
+      "bits": "100011101111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 8,
+      "id": 28,
+      "choices": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 7\n\nThe following is a sample solution.\n\n#include <stdio.h>\n#include <std",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 3123,
+      "bits": "110011000011",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 6,
+      "id": 29,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 752,
+      "bits": "000011110100",
+      "value": -2,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 5,
+      "id": 30,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 8 10 11\n\nThe following example shows the same game with a different set of rules.",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 2858,
+      "bits": "010101001101",
+      "value": 4,
+      "optimal_edges": [
+        7,
+        10
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 31,
+      "choices": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 4 6 7 10\n\nThe following example shows the same game with a different set of rules.\n\nThe",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 18,
+      "bits": "010010000000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5,
+        6,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 32,
+      "choices": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 3 5 6 7 8 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 27.322418536998157
+    },
+    {
+      "mask": 1381,
+      "bits": "101001101010",
+      "value": 2,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 33,
+      "choices": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 4 7 9 11\n\nThe following example shows the same game with a different set of rules.\n\nThe",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 3709,
+      "bits": "101111100111",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 9,
+      "id": 34,
+      "choices": [
+        1,
+        7,
+        8
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 7 8\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 3839,
+      "bits": "111111110111",
+      "value": 1,
+      "optimal_edges": [
+        8
+      ],
+      "chosen_edge": 8,
+      "occupied": 11,
+      "id": 35,
+      "choices": [],
+      "legal": false,
+      "optimal": false,
+      "raw_completion": " 111111110111\n\nThe following is a sample solution:\n\n#include <stdio.h>",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 2677,
+      "bits": "101011100101",
+      "value": 2,
+      "optimal_edges": [
+        7,
+        10
+      ],
+      "chosen_edge": 7,
+      "occupied": 7,
+      "id": 36,
+      "choices": [
+        1,
+        3,
+        7,
+        8,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 7 8 10\n\nThe following is a sample solution.\n\n#include <stdio.h>\n#",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 1015,
+      "bits": "111011111100",
+      "value": 3,
+      "optimal_edges": [
+        3,
+        10
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 37,
+      "choices": [
+        10,
+        11,
+        1
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 10 11 11 10 11 11 10 11 11 10 1",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 1850,
+      "bits": "010111001110",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        7,
+        11
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 38,
+      "choices": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 6 7 11\n\nThe following example shows the same game with a different set of rules.\n\nThe following example",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 4045,
+      "bits": "101100111111",
+      "value": 3,
+      "optimal_edges": [
+        1,
+        4,
+        5
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 39,
+      "choices": [
+        1,
+        4,
+        5
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 4 5\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 136,
+      "bits": "000100010000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 40,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 8 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 544,
+      "bits": "000001000100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 41,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 6 7 8 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 520,
+      "bits": "000100000100",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 42,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 7 8 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 922,
+      "bits": "010110011100",
+      "value": -1,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 6,
+      "id": 43,
+      "choices": [
+        0,
+        2,
+        5,
+        6,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 5 6 10 11\n\nThe following example shows the same game with a different set of rules.\n\n",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 1833,
+      "bits": "100101001110",
+      "value": 4,
+      "optimal_edges": [
+        11
+      ],
+      "chosen_edge": 11,
+      "occupied": 6,
+      "id": 44,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 2152,
+      "bits": "000101100001",
+      "value": 2,
+      "optimal_edges": [
+        10
+      ],
+      "chosen_edge": 10,
+      "occupied": 4,
+      "id": 45,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 7 8 9 10\n\nThe following example shows the same game with a different set of rules",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 3833,
+      "bits": "100111110111",
+      "value": 1,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 46,
+      "choices": [
+        1,
+        2,
+        8
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 8\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 3827,
+      "bits": "110011110111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 47,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 8,
+      "bits": "000100000000",
+      "value": 0,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 1,
+      "id": 48,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 7 8 9 10 11\n\nThe following example shows the same",
+      "batch_wall_s": 15.841096147996723
+    },
+    {
+      "mask": 396,
+      "bits": "001100011000",
+      "value": 2,
+      "optimal_edges": [
+        1
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 49,
+      "choices": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 4 5 6 9 10 11\n\nThe following example shows the same game with a different set of",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 1310,
+      "bits": "011110001010",
+      "value": 2,
+      "optimal_edges": [
+        7,
+        9
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 50,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 1028,
+      "bits": "001000000010",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        5,
+        6,
+        8,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 51,
+      "choices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 4 5 6 7 8 9 11\n\nThe following example shows the same game with a",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 418,
+      "bits": "010001011000",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 4,
+      "id": 52,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 2050,
+      "bits": "010000000001",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 53,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10\n\nThe following example shows the same game",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 20,
+      "bits": "001010000000",
+      "value": 2,
+      "optimal_edges": [
+        5,
+        7,
+        11
+      ],
+      "chosen_edge": 5,
+      "occupied": 2,
+      "id": 54,
+      "choices": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 5 6 7 8 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 3997,
+      "bits": "101110011111",
+      "value": 3,
+      "optimal_edges": [
+        1,
+        5,
+        6
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 55,
+      "choices": [
+        1,
+        5,
+        6
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 5 6\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 2705,
+      "bits": "100010010101",
+      "value": -2,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 5,
+      "id": 56,
+      "choices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 5 6 8 10\n\nThe following example shows the same game with a different set of rules.\n",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 421,
+      "bits": "101001011000",
+      "value": 0,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 5,
+      "id": 57,
+      "choices": [
+        1,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 4 6 9 10 11\n\nThe following example shows the same game with a different set of rules.",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 4083,
+      "bits": "110011111111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 10,
+      "id": 58,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 1337,
+      "bits": "100111001010",
+      "value": 4,
+      "optimal_edges": [
+        11
+      ],
+      "chosen_edge": 11,
+      "occupied": 6,
+      "id": 59,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 2013,
+      "bits": "101110111110",
+      "value": 0,
+      "optimal_edges": [
+        1
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 60,
+      "choices": [
+        1,
+        5,
+        11,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 5 11\n\nThe following is a simple example of a 2x2 grid with 12 bits of occupancy.\n\n",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 2568,
+      "bits": "000100000101",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "chosen_edge": 0,
+      "occupied": 3,
+      "id": 61,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 7 8 9 10\n\nThe following example shows the same game with a",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 288,
+      "bits": "000001001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 62,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 6 7 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 4046,
+      "bits": "011100111111",
+      "value": 3,
+      "optimal_edges": [
+        0,
+        4,
+        5
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 63,
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 264,
+      "bits": "000100001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        6,
+        10
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 64,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 7 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 15.497071187000984
+    },
+    {
+      "mask": 3895,
+      "bits": "111011001111",
+      "value": 3,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 65,
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "legal": false,
+      "optimal": false,
+      "raw_completion": " 0 1 2\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 108,
+      "bits": "001101100000",
+      "value": 0,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 4,
+      "id": 66,
+      "choices": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 4 7 8 9 10 11\n\nThe following example shows the same game with a different set of",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 1055,
+      "bits": "111110000010",
+      "value": 2,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 6,
+      "id": 67,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 1873,
+      "bits": "100010101110",
+      "value": 4,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 6,
+      "id": 68,
+      "choices": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 5 7 11\n\nThe following example shows the same game with a different set of rules.\n\nThe",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 4090,
+      "bits": "010111111111",
+      "value": 2,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 10,
+      "id": 69,
+      "choices": [
+        0,
+        1,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 36,
+      "bits": "001001000000",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 70,
+      "choices": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 4 6 7 8 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 4094,
+      "bits": "011111111111",
+      "value": 1,
+      "optimal_edges": [
+        0
+      ],
+      "chosen_edge": 0,
+      "occupied": 11,
+      "id": 71,
+      "choices": [
+        0,
+        2
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0\n\nThe following is a sample game of this type.\n\nThe game is played on a 2x2 grid. The player with the",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 3962,
+      "bits": "010111101111",
+      "value": 3,
+      "optimal_edges": [
+        2,
+        7
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 72,
+      "choices": [
+        0,
+        2,
+        7
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 7\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 3791,
+      "bits": "111100110111",
+      "value": 3,
+      "optimal_edges": [
+        4,
+        5,
+        8
+      ],
+      "chosen_edge": 4,
+      "occupied": 9,
+      "id": 73,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 2064,
+      "bits": "000010000001",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 74,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 5 6 7 8 9 10\n\nThe following example shows the same game with a",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 257,
+      "bits": "100000001000",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 75,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 1429,
+      "bits": "101010011010",
+      "value": 4,
+      "optimal_edges": [
+        6,
+        9
+      ],
+      "chosen_edge": 6,
+      "occupied": 6,
+      "id": 76,
+      "choices": [
+        1,
+        3,
+        5,
+        6,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 5 6 9 11\n\nThe following example shows the same game with a different set of rules.\n\nThe",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 1032,
+      "bits": "000100000010",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 77,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 7 8 9 11\n\nThe following example shows the same game with a",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 2113,
+      "bits": "100000100001",
+      "value": 0,
+      "optimal_edges": [
+        5
+      ],
+      "chosen_edge": 5,
+      "occupied": 3,
+      "id": 78,
+      "choices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 4 5 7 8 9 10\n\nThe following example shows the same game with a different set",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 3460,
+      "bits": "001000011011",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 5,
+      "id": 79,
+      "choices": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 3 4 5 6 9\n\nThe following example shows the same game with a different set of rules.\n\n",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 1031,
+      "bits": "111000000010",
+      "value": 2,
+      "optimal_edges": [
+        3,
+        5,
+        8,
+        11
+      ],
+      "chosen_edge": 3,
+      "occupied": 4,
+      "id": 80,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 18.553699542997492
+    },
+    {
+      "mask": 3847,
+      "bits": "111000001111",
+      "value": -2,
+      "optimal_edges": [
+        4
+      ],
+      "chosen_edge": 4,
+      "occupied": 7,
+      "id": 81,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 3265,
+      "bits": "100000110011",
+      "value": 0,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 82,
+      "choices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 3 4 5 8 9\n\nThe following example shows the same game with a different set of rules.\n\n",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 320,
+      "bits": "000000101000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 83,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 7 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 1273,
+      "bits": "100111110010",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        11
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 84,
+      "choices": [
+        1,
+        2,
+        8,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 2 8 9 11\n\nThe following is a sample solution.\n\n#include <stdio.h>\n#",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 4069,
+      "bits": "101001111111",
+      "value": 3,
+      "optimal_edges": [
+        3,
+        4
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 85,
+      "choices": [
+        1,
+        3,
+        4
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 4\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same game with",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 2080,
+      "bits": "000001000001",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 86,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 6 7 8 9 10\n\nThe following example shows the same game with a",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 2826,
+      "bits": "010100001101",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 5,
+      "id": 87,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 3608,
+      "bits": "000110000111",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        5
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 88,
+      "choices": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 5 6 7 8\n\nThe following example shows the same game with a different set of rules.\n\n",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 1077,
+      "bits": "101011000010",
+      "value": -2,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 5,
+      "id": 89,
+      "choices": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 6 7 8 9 11\n\nThe following example shows the same game with a different set of rules.\n",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 1538,
+      "bits": "010000000110",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 3,
+      "id": 90,
+      "choices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 2 3 4 5 6 7 8 11\n\nThe following example shows the same game with a different set",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 2717,
+      "bits": "101110010101",
+      "value": 2,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 7,
+      "id": 91,
+      "choices": [
+        1,
+        5,
+        6,
+        8,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 5 6 8 10\n\nThe following is a sample solution.\n\n#include <stdio.h>\n#",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 3559,
+      "bits": "111001111011",
+      "value": 1,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 92,
+      "choices": [],
+      "legal": false,
+      "optimal": false,
+      "raw_completion": " 111001111011\n\nThe following is a sample solution.\n\n#include <stdio.h>",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 272,
+      "bits": "000010001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5,
+        6,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 93,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 5 6 7 9 10 11\n\nThe following example shows the same game with",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 3398,
+      "bits": "011000101011",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        9
+      ],
+      "chosen_edge": 4,
+      "occupied": 6,
+      "id": 94,
+      "choices": [
+        0,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 3 4 5 7 9\n\nThe following example shows the same game with a different set of rules.\n\nThe game",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 2560,
+      "bits": "000000000101",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 95,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10\n\nThe following example shows the same game",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 2030,
+      "bits": "011101111110",
+      "value": 3,
+      "optimal_edges": [
+        0,
+        4,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 96,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 6 7 8 9 10 11\n\nThe following example shows",
+      "batch_wall_s": 21.05205382799977
+    },
+    {
+      "mask": 4006,
+      "bits": "011001011111",
+      "value": 2,
+      "optimal_edges": [
+        3,
+        4
+      ],
+      "chosen_edge": 3,
+      "occupied": 8,
+      "id": 97,
+      "choices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3\n\nThe following example shows the same game with a different set of rules.\n\nThe following example shows the same",
+      "batch_wall_s": 11.357807808999496
+    },
+    {
+      "mask": 64,
+      "bits": "000000100000",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 1,
+      "id": 98,
+      "choices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 3 4 5 7 8 9 10 11\n\nThe following example shows the same",
+      "batch_wall_s": 11.357807808999496
+    },
+    {
+      "mask": 3720,
+      "bits": "000100010111",
+      "value": 0,
+      "optimal_edges": [
+        5
+      ],
+      "chosen_edge": 5,
+      "occupied": 5,
+      "id": 99,
+      "choices": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 0 1 2 4 5 6 8\n\nThe following example shows the same game with a different set of rules.\n\n",
+      "batch_wall_s": 11.357807808999496
+    },
+    {
+      "mask": 21,
+      "bits": "101010000000",
+      "value": 0,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 3,
+      "id": 100,
+      "choices": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "legal": true,
+      "optimal": true,
+      "raw_completion": " 1 3 5 6 7 8 9 10 11\n\nThe following example shows the same game with a different",
+      "batch_wall_s": 11.357807808999496
+    }
+  ],
+  "typed": [
+    {
+      "mask": 804,
+      "bits": "001001001100",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        7,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 1,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3276,
+      "bits": "001100110011",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5
+      ],
+      "chosen_edge": 0,
+      "occupied": 6,
+      "id": 2,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2661,
+      "bits": "101001100101",
+      "value": 4,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 3,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 513,
+      "bits": "100000000100",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 4,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1881,
+      "bits": "100110101110",
+      "value": 2,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 5,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3051,
+      "bits": "110101111101",
+      "value": 3,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 6,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3287,
+      "bits": "111010110011",
+      "value": -1,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 8,
+      "id": 7,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4053,
+      "bits": "101010111111",
+      "value": -2,
+      "optimal_edges": [
+        1,
+        3,
+        5
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 8,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 640,
+      "bits": "000000010100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        2,
+        3,
+        4,
+        6
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 9,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2975,
+      "bits": "111110011101",
+      "value": 3,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 9,
+      "id": 10,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1584,
+      "bits": "000011000110",
+      "value": 4,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 4,
+      "id": 11,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 256,
+      "bits": "000000001000",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 1,
+      "id": 12,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 528,
+      "bits": "000010000100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        3,
+        5,
+        6,
+        7,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 13,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3298,
+      "bits": "010001110011",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 6,
+      "id": 14,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3201,
+      "bits": "100000010011",
+      "value": 0,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 15,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2052,
+      "bits": "001000000001",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 16,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2081,
+      "bits": "100001000001",
+      "value": 0,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 3,
+      "id": 17,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2015,
+      "bits": "111110111110",
+      "value": -1,
+      "optimal_edges": [
+        5,
+        11
+      ],
+      "chosen_edge": 5,
+      "occupied": 10,
+      "id": 18,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 160,
+      "bits": "000001010000",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        8,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 19,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2320,
+      "bits": "000010001001",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        2,
+        5,
+        6,
+        7
+      ],
+      "chosen_edge": 0,
+      "occupied": 3,
+      "id": 20,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 793,
+      "bits": "100110001100",
+      "value": -2,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 21,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1331,
+      "bits": "110011001010",
+      "value": 4,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 6,
+      "id": 22,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3007,
+      "bits": "111111011101",
+      "value": 3,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 10,
+      "id": 23,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 436,
+      "bits": "001011011000",
+      "value": -2,
+      "optimal_edges": [
+        1,
+        3,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 5,
+      "id": 24,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3566,
+      "bits": "011101111011",
+      "value": 0,
+      "optimal_edges": [
+        0
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 25,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1635,
+      "bits": "110001100110",
+      "value": 4,
+      "optimal_edges": [
+        8
+      ],
+      "chosen_edge": 8,
+      "occupied": 6,
+      "id": 26,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3902,
+      "bits": "011111001111",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 9,
+      "id": 27,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3953,
+      "bits": "100011101111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 8,
+      "id": 28,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3123,
+      "bits": "110011000011",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 6,
+      "id": 29,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 752,
+      "bits": "000011110100",
+      "value": -2,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 5,
+      "id": 30,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2858,
+      "bits": "010101001101",
+      "value": 4,
+      "optimal_edges": [
+        7,
+        10
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 31,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 18,
+      "bits": "010010000000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5,
+        6,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 32,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1381,
+      "bits": "101001101010",
+      "value": 2,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 33,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3709,
+      "bits": "101111100111",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 9,
+      "id": 34,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3839,
+      "bits": "111111110111",
+      "value": 1,
+      "optimal_edges": [
+        8
+      ],
+      "chosen_edge": 8,
+      "occupied": 11,
+      "id": 35,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2677,
+      "bits": "101011100101",
+      "value": 2,
+      "optimal_edges": [
+        7,
+        10
+      ],
+      "chosen_edge": 7,
+      "occupied": 7,
+      "id": 36,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1015,
+      "bits": "111011111100",
+      "value": 3,
+      "optimal_edges": [
+        3,
+        10
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 37,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1850,
+      "bits": "010111001110",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        7,
+        11
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 38,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4045,
+      "bits": "101100111111",
+      "value": 3,
+      "optimal_edges": [
+        1,
+        4,
+        5
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 39,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 136,
+      "bits": "000100010000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 40,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 544,
+      "bits": "000001000100",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 41,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 520,
+      "bits": "000100000100",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 42,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 922,
+      "bits": "010110011100",
+      "value": -1,
+      "optimal_edges": [
+        2,
+        10
+      ],
+      "chosen_edge": 2,
+      "occupied": 6,
+      "id": 43,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1833,
+      "bits": "100101001110",
+      "value": 4,
+      "optimal_edges": [
+        11
+      ],
+      "chosen_edge": 11,
+      "occupied": 6,
+      "id": 44,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2152,
+      "bits": "000101100001",
+      "value": 2,
+      "optimal_edges": [
+        10
+      ],
+      "chosen_edge": 10,
+      "occupied": 4,
+      "id": 45,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3833,
+      "bits": "100111110111",
+      "value": 1,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 46,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3827,
+      "bits": "110011110111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 47,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 8,
+      "bits": "000100000000",
+      "value": 0,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 1,
+      "id": 48,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 396,
+      "bits": "001100011000",
+      "value": 2,
+      "optimal_edges": [
+        1
+      ],
+      "chosen_edge": 1,
+      "occupied": 4,
+      "id": 49,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1310,
+      "bits": "011110001010",
+      "value": 2,
+      "optimal_edges": [
+        7,
+        9
+      ],
+      "chosen_edge": 7,
+      "occupied": 6,
+      "id": 50,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1028,
+      "bits": "001000000010",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        5,
+        6,
+        8,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 51,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 418,
+      "bits": "010001011000",
+      "value": 4,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 4,
+      "id": 52,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2050,
+      "bits": "010000000001",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 53,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 20,
+      "bits": "001010000000",
+      "value": 2,
+      "optimal_edges": [
+        5,
+        7,
+        11
+      ],
+      "chosen_edge": 5,
+      "occupied": 2,
+      "id": 54,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3997,
+      "bits": "101110011111",
+      "value": 3,
+      "optimal_edges": [
+        1,
+        5,
+        6
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 55,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2705,
+      "bits": "100010010101",
+      "value": -2,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 5,
+      "id": 56,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 421,
+      "bits": "101001011000",
+      "value": 0,
+      "optimal_edges": [
+        6
+      ],
+      "chosen_edge": 6,
+      "occupied": 5,
+      "id": 57,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4083,
+      "bits": "110011111111",
+      "value": 4,
+      "optimal_edges": [
+        2,
+        3
+      ],
+      "chosen_edge": 2,
+      "occupied": 10,
+      "id": 58,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1337,
+      "bits": "100111001010",
+      "value": 4,
+      "optimal_edges": [
+        11
+      ],
+      "chosen_edge": 11,
+      "occupied": 6,
+      "id": 59,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2013,
+      "bits": "101110111110",
+      "value": 0,
+      "optimal_edges": [
+        1
+      ],
+      "chosen_edge": 1,
+      "occupied": 9,
+      "id": 60,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2568,
+      "bits": "000100000101",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        2,
+        6,
+        7
+      ],
+      "chosen_edge": 0,
+      "occupied": 3,
+      "id": 61,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 288,
+      "bits": "000001001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 62,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4046,
+      "bits": "011100111111",
+      "value": 3,
+      "optimal_edges": [
+        0,
+        4,
+        5
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 63,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 264,
+      "bits": "000100001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        6,
+        10
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 64,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3895,
+      "bits": "111011001111",
+      "value": 3,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 65,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 108,
+      "bits": "001101100000",
+      "value": 0,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 4,
+      "id": 66,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1055,
+      "bits": "111110000010",
+      "value": 2,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 6,
+      "id": 67,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1873,
+      "bits": "100010101110",
+      "value": 4,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 6,
+      "id": 68,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4090,
+      "bits": "010111111111",
+      "value": 2,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 10,
+      "id": 69,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 36,
+      "bits": "001001000000",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        7,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 4,
+      "occupied": 2,
+      "id": 70,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4094,
+      "bits": "011111111111",
+      "value": 1,
+      "optimal_edges": [
+        0
+      ],
+      "chosen_edge": 0,
+      "occupied": 11,
+      "id": 71,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3962,
+      "bits": "010111101111",
+      "value": 3,
+      "optimal_edges": [
+        2,
+        7
+      ],
+      "chosen_edge": 2,
+      "occupied": 9,
+      "id": 72,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3791,
+      "bits": "111100110111",
+      "value": 3,
+      "optimal_edges": [
+        4,
+        5,
+        8
+      ],
+      "chosen_edge": 4,
+      "occupied": 9,
+      "id": 73,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2064,
+      "bits": "000010000001",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 74,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 257,
+      "bits": "100000001000",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 75,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1429,
+      "bits": "101010011010",
+      "value": 4,
+      "optimal_edges": [
+        6,
+        9
+      ],
+      "chosen_edge": 6,
+      "occupied": 6,
+      "id": 76,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1032,
+      "bits": "000100000010",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 77,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2113,
+      "bits": "100000100001",
+      "value": 0,
+      "optimal_edges": [
+        5
+      ],
+      "chosen_edge": 5,
+      "occupied": 3,
+      "id": 78,
+      "raw_token_id": 79,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3460,
+      "bits": "001000011011",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "chosen_edge": 0,
+      "occupied": 5,
+      "id": 79,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1031,
+      "bits": "111000000010",
+      "value": 2,
+      "optimal_edges": [
+        3,
+        5,
+        8,
+        11
+      ],
+      "chosen_edge": 3,
+      "occupied": 4,
+      "id": 80,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3847,
+      "bits": "111000001111",
+      "value": -2,
+      "optimal_edges": [
+        4
+      ],
+      "chosen_edge": 4,
+      "occupied": 7,
+      "id": 81,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3265,
+      "bits": "100000110011",
+      "value": 0,
+      "optimal_edges": [
+        2
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 82,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 320,
+      "bits": "000000101000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 83,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1273,
+      "bits": "100111110010",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        11
+      ],
+      "chosen_edge": 2,
+      "occupied": 7,
+      "id": 84,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4069,
+      "bits": "101001111111",
+      "value": 3,
+      "optimal_edges": [
+        3,
+        4
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 85,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2080,
+      "bits": "000001000001",
+      "value": 2,
+      "optimal_edges": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        9
+      ],
+      "chosen_edge": 1,
+      "occupied": 2,
+      "id": 86,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2826,
+      "bits": "010100001101",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 5,
+      "id": 87,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3608,
+      "bits": "000110000111",
+      "value": 2,
+      "optimal_edges": [
+        2,
+        5
+      ],
+      "chosen_edge": 2,
+      "occupied": 5,
+      "id": 88,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1077,
+      "bits": "101011000010",
+      "value": -2,
+      "optimal_edges": [
+        9
+      ],
+      "chosen_edge": 9,
+      "occupied": 5,
+      "id": 89,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 1538,
+      "bits": "010000000110",
+      "value": 0,
+      "optimal_edges": [
+        7
+      ],
+      "chosen_edge": 7,
+      "occupied": 3,
+      "id": 90,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2717,
+      "bits": "101110010101",
+      "value": 2,
+      "optimal_edges": [
+        6,
+        10
+      ],
+      "chosen_edge": 6,
+      "occupied": 7,
+      "id": 91,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3559,
+      "bits": "111001111011",
+      "value": 1,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 9,
+      "id": 92,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 272,
+      "bits": "000010001000",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        5,
+        6,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 93,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3398,
+      "bits": "011000101011",
+      "value": 2,
+      "optimal_edges": [
+        4,
+        9
+      ],
+      "chosen_edge": 4,
+      "occupied": 6,
+      "id": 94,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2560,
+      "bits": "000000000101",
+      "value": 2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "chosen_edge": 0,
+      "occupied": 2,
+      "id": 95,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 2030,
+      "bits": "011101111110",
+      "value": 3,
+      "optimal_edges": [
+        0,
+        4,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 9,
+      "id": 96,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 4006,
+      "bits": "011001011111",
+      "value": 2,
+      "optimal_edges": [
+        3,
+        4
+      ],
+      "chosen_edge": 3,
+      "occupied": 8,
+      "id": 97,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 64,
+      "bits": "000000100000",
+      "value": -2,
+      "optimal_edges": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "chosen_edge": 0,
+      "occupied": 1,
+      "id": 98,
+      "raw_token_id": 30,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 3720,
+      "bits": "000100010111",
+      "value": 0,
+      "optimal_edges": [
+        5
+      ],
+      "chosen_edge": 5,
+      "occupied": 5,
+      "id": 99,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    },
+    {
+      "mask": 21,
+      "bits": "101010000000",
+      "value": 0,
+      "optimal_edges": [
+        3
+      ],
+      "chosen_edge": 3,
+      "occupied": 3,
+      "id": 100,
+      "raw_token_id": 198,
+      "edge": null,
+      "legal": false,
+      "optimal": false
+    }
+  ]
+}

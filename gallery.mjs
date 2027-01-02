@@ -1,9 +1,17 @@
 import {$, h, redraw, s} from './dom.mjs';
-import {templates, upcoming, claims, identity} from './templates.mjs';
+import {templates, upcoming, claims, identity, modelRepositoriesPublic} from './templates.mjs';
 // Recordings and posters load only when their section is close to the screen.
 const near = (el, then) => { const o = new IntersectionObserver(([e]) => { if (e.isIntersecting) { o.disconnect(); then(); } }, {rootMargin: '500px'}); o.observe(el); };
 
 const panels = {
+  facts(t) {
+    const f = t.facts;
+    return {left: h('div', {class: 'logic fact-panel'},
+      h('p', {class: 'soft small'}, f.eyebrow),
+      h('p', {class: 'fact-number'}, f.number),
+      h('p', {class: 'soft'}, f.label),
+      h('dl', {class: 'fact-list'}, f.rows.map(([k,v]) => h('div', {}, h('dt', {},k),h('dd', {},v))))), extra: []};
+  },
   logic() {
     const file = 'evidence/logic/recorded-outputs.json', root = h('div', {class: 'logic'}), side = h('div', {class: 'extra'});
     near(root, async () => {
@@ -45,9 +53,10 @@ $('gallery').append(...templates.map(t => {
     h('h3', {id: t.id + '-t'}, t.title.split(/(Tic-Tac-Toe:?)/).map(x => /^Tic/.test(x) ? h('span', {class: 'nb'}, x) : x)), h('p', {}, t.summary),
     t.stats && h('dl', {class: 'stats'}, t.stats.map(([n, x]) => h('div', {}, h('dt', {}, n), h('dd', {}, x)))),
     t.note && h('p', {class: 'small'}, t.note), extra, t.action && h('p', {}, h('a', {class: 'button primary', href: '#workbench', 'data-family': t.action.family}, t.action.text)),
+    t.modelRepo && (modelRepositoriesPublic ? h('p', {}, h('a', {class: 'button quiet', href: t.modelRepo}, 'Model and reproducibility files')) : h('p', {class: 'small'}, 'Model repository release pending. Evidence files are available below.')),
     h('details', {}, h('summary', {}, 'Evidence files'), h('div', {class: 'files'}, t.links.map(([n, u]) => h('a', {href: u}, n))))));
 }));
-$('upcoming').append('In preparation: ', h('b', {}, upcoming.join(', ')));
+if (upcoming.length) $('upcoming').append('In preparation: ', h('b', {}, upcoming.join(', '))); else $('upcoming').hidden = true;
 $('claims').append(...claims.map(([c, e, n]) => h('details', {class: 'claim'}, h('summary', {}, c), h('dl', {}, h('div', {}, h('dt', {}, 'Evidence'), h('dd', {}, e)), h('div', {}, h('dt', {}, 'Not covered'), h('dd', {}, n))))));
 $('identity').append(...identity.flatMap(([k, v]) => [h('dt', {}, k), h('dd', {}, v)]));
 if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView();

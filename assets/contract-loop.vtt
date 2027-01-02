@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.180 --> 00:00:03.975
+Programmable AI. Start with a contract, not a training run.
+
+2
+00:00:04.295 --> 00:00:08.817
+Specify two integers from zero to two, with sum three and product one.
+
+3
+00:00:09.137 --> 00:00:15.815
+The ideal weight proof passes. The numerical certificate is refused, so this is experimental inference.
+
+4
+00:00:16.135 --> 00:00:19.868
+The actual model returns unsatisfiable. No solution.
+
+5
+00:00:20.188 --> 00:00:24.540
+Edit the bounds to three, and the product to at least one. Compile again.
+
+6
+00:00:24.860 --> 00:00:28.977
+Same query. New model. It returns satisfiable: one and two.
+
+7
+00:00:29.297 --> 00:00:33.756
+Undo. The exact original checkpoint comes back, and so does its answer.
+
+8
+00:00:34.076 --> 00:00:38.727
+Specify. Synthesize. Verify. Execute. Edit and undo.

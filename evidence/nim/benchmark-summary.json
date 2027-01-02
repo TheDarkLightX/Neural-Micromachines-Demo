@@ -1,0 +1,29 @@
+{
+  "frozen_panel_sha256": "d76b195ee0b67cfa79ce424e14dc4609040edd60bce4be9a752d4ba3c92d0ec4",
+  "actual_edited_raw_sha256": "8a1931193a6c1350439535b94f7e804c8ddf875de8e807c6a74ffbef35d94245",
+  "actual_base_raw_sha256": "498e1dab606984b3435de0fe2d495b4994209f305b4bf33eaf8d6fa845dba75f",
+  "scores": {
+    "typed_edited": {
+      "legal": 100,
+      "winning": 100,
+      "exact_tie_break": 100
+    },
+    "natural_base": {
+      "legal": 0,
+      "winning": 0,
+      "exact_tie_break": 0
+    },
+    "typed_base": {
+      "legal": 0,
+      "winning": 0,
+      "exact_tie_break": 0
+    }
+  },
+  "edited_tokens": 19300,
+  "edited_wrong_tokens": 0,
+  "original_typed_first_correct": 0,
+  "edited_min_argmax_margin": 15.750923156738281,
+  "edited_elapsed_seconds": 137.11386127199876,
+  "original_elapsed_seconds": 229.6015982109966,
+  "scope": "Same frozen positions; edited teacher-forced full token trace, original typed free-greedy and original natural free-greedy. No cached runtime theorem, same-schedule accuracy for original not measured. Natural prompt interface differs. Stored raw records independently checked."
+}

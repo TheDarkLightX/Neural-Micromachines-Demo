@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.180 --> 00:00:04.575
+Superintelligent Dots and Boxes. Try to win more squares than the model.
+
+2
+00:00:04.895 --> 00:00:10.847
+The contract defines a two by two board, a point for each completed box, and an extra turn.
+
+3
+00:00:11.167 --> 00:00:16.543
+We synthesize and verify a winning policy, then compile it into real neural weights.
+
+4
+00:00:16.863 --> 00:00:21.065
+Watch. The model chooses its own edges, and starts to claim boxes.
+
+5
+00:00:21.385 --> 00:00:27.027
+The human completes one box, but the programmed model takes the remaining two. 3–1.
+
+6
+00:00:27.347 --> 00:00:33.705
+Every legal human response was checked. All 3,024 paths lead to an AI win.
+
+7
+00:00:34.025 --> 00:00:38.162
+Programmable AI. Proven unbeatable on this board, moving first.

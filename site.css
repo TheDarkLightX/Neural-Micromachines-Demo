@@ -75,3 +75,12 @@ footer{margin-top:112px;padding-block:28px 48px;font-size:14px;color:var(--soft)
 @media(max-width:620px){.top,main,footer{padding-inline:18px}nav{margin-left:0;width:100%;gap:20px}.hero{padding:22px 0 30px}.hero p,.intro{font-size:17px;margin-top:14px}.contract,.model,.detail,.logic{padding:24px 18px}.bench{margin-inline:-10px}.rail button,.rail button:first-child{padding:14px 6px 12px;grid-template-rows:28px auto;min-height:0;justify-content:center;justify-items:center;font-size:13px;font-weight:400}.rail svg{height:18px;align-self:center}h1 span{display:block}.rail i{display:none}.play{flex-direction:column;gap:20px}.ttt{width:100%;max-width:300px}#templates,#evidence{padding-top:84px}.claim>dl{grid-template-columns:1fr}.boards{gap:8px}.boards figcaption{white-space:normal;font-size:14px}}
 @media(max-width:359px){nav{gap:14px}.switch span{padding:0 9px;font-size:14px}.rail button,.rail button:first-child{font-size:12px;letter-spacing:-.02em;padding-inline:2px}.rail svg{height:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Recorded-result panels use the existing gallery well and typography. */
+.fact-panel{gap:10px;min-height:366px}
+.fact-number{font-size:clamp(28px,4vw,46px);line-height:1.1;font-weight:500;letter-spacing:-.04em;color:var(--copper);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.fact-list{display:grid;gap:0;margin-top:10px}
+.fact-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.fact-list>div:last-child{border:0}.fact-list dt{color:var(--soft)}.fact-list dd{text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.stats dt{overflow-wrap:anywhere}
+@media(max-width:620px){.stats{gap:10px}.stats dt{font-size:clamp(18px,5vw,27px)}.fact-list>div{gap:8px}}

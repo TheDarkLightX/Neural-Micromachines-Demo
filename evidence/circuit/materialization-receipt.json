@@ -1,0 +1,14 @@
+{
+  "source_sha256": "8f65493bf1940b50bbc9854c0ae3508611fee6fbf8f000de0013ce94e0d722ed",
+  "prefix_sha256": "c312ef5c5321a1f3e0d809b564a4d68fe90fb9d1fa6d5b1ae8e69b12d5dd68ac",
+  "base_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "full_model_sha256": "f76a0649cab010c142e7ec258e6c19f9587fdd1f4722d60e66bca154f362e908",
+  "model_config_sha256": "5debfe1b3e8994a9a4b613d178ef1c938cf4198ca7f9a8458b6b2da869bb2f0a",
+  "all_tensor_bits_verified": true,
+  "pretrained_tensors": 272,
+  "pretrained_scalars_unchanged": 134515008,
+  "added_tensors": 45,
+  "total_checked_tensors": 317,
+  "added_blocks": 5,
+  "materialization": "stock safetensors streamed without model allocation"
+}

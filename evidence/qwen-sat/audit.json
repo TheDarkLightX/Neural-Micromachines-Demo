@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "cases": 24,
+  "distinct_formula_encodings": 23,
+  "sat": 19,
+  "unsat": 5,
+  "assignments": 1319424,
+  "base_state_unchanged": true,
+  "ordinary_logit_controls": 3,
+  "head_parameters": 4
+}

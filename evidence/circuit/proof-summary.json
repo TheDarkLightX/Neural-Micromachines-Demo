@@ -1,0 +1,31 @@
+{
+  "source_sha256": "8f65493bf1940b50bbc9854c0ae3508611fee6fbf8f000de0013ce94e0d722ed",
+  "full_model_sha256": "f76a0649cab010c142e7ec258e6c19f9587fdd1f4722d60e66bca154f362e908",
+  "actual_stock_receipt_sha256": "f04c822ef8b3af56dc1947ee7219634b10d43019d3c02c71ae5e14725ddc111d",
+  "benchmark_receipt_sha256": "783b27e96e0dcbe0f0c0cd1b748efb9167569ef5cc042300aa5f5ba367845167",
+  "transcript_sha256": "02bdae6bf6627efbf7ff2902d4b9cb51ee13138f86e6d780bf713fdf7eeb80d2",
+  "single_generation": 294,
+  "batch_binary": 512,
+  "ai_turn_states": 236,
+  "wrong": 0,
+  "observed_paths": 1329,
+  "observed_losses": 0,
+  "edited_exact_100": 100,
+  "base_typed_raw": 0,
+  "base_typed_constrained": 17,
+  "base_natural_raw": 0,
+  "base_natural_constrained": 17,
+  "ordinary_prompts_bitwise": 12,
+  "lean_native_observed": {
+    "passed": true,
+    "axioms": "propext plus each generated native_decide axiom",
+    "source_sha256": "1e33d955a21b933db173ac06b598f26b729197d8bb138f3704332ee618d3428c",
+    "receipt_sha256": "fb3978628f7fff24597b92dc54f8565d65e64b059181e9c06cbd35423525fc71"
+  },
+  "lean_kernel_chunk_attempt": {
+    "status": "timeout",
+    "exit": 124,
+    "scope": "no axiom-free claim"
+  },
+  "nexus_siftprove": "standalone CLI/MCP not available; no official run or receipt"
+}

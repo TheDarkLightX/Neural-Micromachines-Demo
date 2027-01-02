@@ -3,7 +3,7 @@
 Write a behavioral contract, compile it into neural weights, check the result, run the model, then edit or undo. Research by Dana Edwards.
 
 - **Workbench** (`index.html`): two contract families. *Pattern rule* compiles, checks and runs in the browser with the published runtime. *Tic-Tac-Toe* replays a real recorded run on the public page, and runs live when the page is served by the private local workbench.
-- **Templates**: Tic-Tac-Toe, bounded logic and a 4×4 Sudoku benchmark, with recorded model output in `evidence/`.
+- **Templates**: Tic-Tac-Toe, bounded logic, 4×4 Sudoku, Nim, Dots & Boxes, Circuit Claim, contract edit/undo, and Qwen3.5 typed heads for exact arithmetic, graph reasoning, Boolean SAT and neural ADP. Actual recordings and measured qualification panels have matching evidence in `evidence/`. The new Qwen heads are typed custom compositions, not ordinary-chat abilities.
 - **Earlier labs**: [Life Lab](live.html), [SAT Lab](sat.html), [Life replay](life-replay.html), [SAT replay](sat-replay.html).
 
 The compiler behind the recorded results is private and is not in this repository. Each guarantee covers its stated contract, model file and runtime.
@@ -14,7 +14,13 @@ The compiler behind the recorded results is private and is not in this repositor
 python3 -m http.server 8000        # then open http://localhost:8000
 node tests/check.mjs               # links, checksums, recordings, all 262,144 pattern contracts
 node tests/check.mjs --release     # also fails while draft markers remain
+# Optional browser regression with Playwright and installed Chromium:
+python tests/check-gallery.py
 ```
+
+The additional recorded evidence and media are pinned in `DEMO-SHA256SUMS`.
+
+Model repository links are gated in `templates.mjs` until the verified repositories are publicly accessible.
 
 To add a game or video, see [ADDING-TEMPLATES.md](ADDING-TEMPLATES.md). Inter is used under the SIL Open Font License (`assets/inter-LICENSE.txt`).
 

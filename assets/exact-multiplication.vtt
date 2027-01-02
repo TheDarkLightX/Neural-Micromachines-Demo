@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.180 --> 00:00:04.873
+Exact multiplication. Two numbers, each 32,000 digits long.
+
+2
+00:00:05.193 --> 00:00:14.367
+A reported Opus five point six example used 1,000 digits. This is 32 times the operand length, not a like-for-like test.
+
+3
+00:00:14.687 --> 00:00:19.849
+Our custom Qwen derivative adds just 109 fixed neural coefficients.
+
+4
+00:00:20.169 --> 00:00:25.289
+Two fresh operands. No stored answers. The typed route invokes the neural weights.
+
+5
+00:00:25.609 --> 00:00:31.476
+The 64,000-digit product took 14.3 seconds on a warmed-up CPU.
+
+6
+00:00:31.796 --> 00:00:39.412
+Every digit matched an independent integer reference. Original weights and three ordinary logit controls stayed identical.
+
+7
+00:00:39.732 --> 00:00:43.572
+Programmable AI. Exact computation in neural weights.

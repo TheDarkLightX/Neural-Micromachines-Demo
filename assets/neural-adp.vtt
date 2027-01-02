@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.150 --> 00:00:04.715
+What if a tiny A I could change its exact scoring rule by editing just two numbers?
+
+00:00:04.895 --> 00:00:09.589
+To align two sequences, you can match letters, substitute a letter, or leave a gap.
+
+00:00:09.769 --> 00:00:15.059
+Here, changing A to C costs one. Raise substitution to three, and two gaps cost less.
+
+00:00:15.239 --> 00:00:20.146
+We kept the same alignment rules, editing just two of one hundred eighty neural coefficients.
+
+00:00:20.326 --> 00:00:25.787
+A real Qwen three point five derivative aligned over four thousand symbols on each side.
+
+00:00:25.967 --> 00:00:33.562
+The same input produced exact scores of seven hundred seventeen and nine hundred eighty eight. Both optimal alignments checked.
+
+00:00:33.742 --> 00:00:39.289
+All twenty tests passed. The original weights and three ordinary output checks stayed identical.
+
+00:00:39.469 --> 00:00:43.211
+Programmable A I. Exact skills, one contract at a time.

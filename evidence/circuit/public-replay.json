@@ -1,0 +1,707 @@
+{
+  "raw_correct": 100,
+  "constrained_correct": 100,
+  "total": 100,
+  "cases": [
+    {
+      "board": "000000010",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "000001001",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "000001010",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "000010100",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "000011110",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "000011111",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "000100001",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "000100100",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "000100101",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "000101001",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "000110000",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "000110110",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "000111001",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "000111010",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "000111011",
+      "raw_token": 38,
+      "symbol": "6",
+      "constrained_digit": 6,
+      "expected": 6
+    },
+    {
+      "board": "000111110",
+      "raw_token": 40,
+      "symbol": "8",
+      "constrained_digit": 8,
+      "expected": 8
+    },
+    {
+      "board": "001000001",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "001001011",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "001011110",
+      "raw_token": 40,
+      "symbol": "8",
+      "constrained_digit": 8,
+      "expected": 8
+    },
+    {
+      "board": "001100010",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "001101010",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "001110001",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "001110011",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "001111011",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "001111110",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "010001010",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "010001100",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "010001111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "010010000",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "010010001",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "010101001",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "010101011",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "010110001",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "010110011",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "010110111",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "010111101",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "011000010",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "011000100",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "011010100",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "011011001",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "011011111",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "011100000",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "011100111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "011101011",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "011101111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "011111010",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "011111100",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "011111110",
+      "raw_token": 32,
+      "symbol": "0",
+      "constrained_digit": 0,
+      "expected": 0
+    },
+    {
+      "board": "100000100",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "100000110",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "100001110",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "100001111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "100010010",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "100010110",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "100011001",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "100011100",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "100100001",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "100100100",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "100101010",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "100110001",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "100110011",
+      "raw_token": 38,
+      "symbol": "6",
+      "constrained_digit": 6,
+      "expected": 6
+    },
+    {
+      "board": "100110100",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "100110111",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "101000100",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "101010011",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "101011000",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "101011101",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "101100100",
+      "raw_token": 40,
+      "symbol": "8",
+      "constrained_digit": 8,
+      "expected": 8
+    },
+    {
+      "board": "101101000",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "101101101",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "101101110",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "101101111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "101110001",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "101111100",
+      "raw_token": 33,
+      "symbol": "1",
+      "constrained_digit": 1,
+      "expected": 1
+    },
+    {
+      "board": "110000001",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "110000011",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "110001101",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "110010100",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "110011001",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "110011011",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "110011101",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "110100011",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "110110001",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "110110010",
+      "raw_token": 38,
+      "symbol": "6",
+      "constrained_digit": 6,
+      "expected": 6
+    },
+    {
+      "board": "110111011",
+      "raw_token": 34,
+      "symbol": "2",
+      "constrained_digit": 2,
+      "expected": 2
+    },
+    {
+      "board": "110111101",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "111000000",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111001000",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111001100",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111001111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111010100",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "111010101",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "111011001",
+      "raw_token": 35,
+      "symbol": "3",
+      "constrained_digit": 3,
+      "expected": 3
+    },
+    {
+      "board": "111101001",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111101101",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111101111",
+      "raw_token": 36,
+      "symbol": "4",
+      "constrained_digit": 4,
+      "expected": 4
+    },
+    {
+      "board": "111110000",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "111110001",
+      "raw_token": 37,
+      "symbol": "5",
+      "constrained_digit": 5,
+      "expected": 5
+    },
+    {
+      "board": "111111000",
+      "raw_token": 39,
+      "symbol": "7",
+      "constrained_digit": 7,
+      "expected": 7
+    },
+    {
+      "board": "111111011",
+      "raw_token": 38,
+      "symbol": "6",
+      "constrained_digit": 6,
+      "expected": 6
+    }
+  ]
+}
